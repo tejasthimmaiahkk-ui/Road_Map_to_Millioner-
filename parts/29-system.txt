@@ -1,0 +1,94 @@
+# system | Your system | A system that runs on bad days too | The path | path
+Goals tell you where. Systems take you there on a rainy Tuesday when nothing feels like it. This part turns the whole site into a few hours a week.
+
+## sy-week | weekplan | A week that pays in
+Look at someone's calendar and you can guess where they'll be in ten years. Four kinds of hours count: earning today, building for later, people, and recovery. Most weeks have only the first, and what's left over of the last.
+You don't need twenty free hours. Five to seven are enough, if they lie at a fixed time and are used for the one thing that counts now.
+Divide your week in the demo and let ten years run.
+!! Build your week
+1. Enter sleep, job and family first. They're fixed.
+2. Find two blocks of two hours. Same days, same time.
+3. In those blocks only the dial that counts now: skill, customers or product.
+4. One hour for people: two messages, one conversation.
+5. Fifteen minutes on Sunday: what worked, what's next?
+| Stage | Main use of the blocks |
+| Little money, little skill | Learn one skill that someone pays for |
+| Skill, no savings | More pay, or first customers |
+| Savings and customers | Repeatable work, first owned thing |
+| Business runs | Hand over, invest, health |
+% judgement | From research on habits and long experience of many people.
+^ ln-focus, eq-when, nw-mentor
+? What if my week is already full? | Write down three days in quarter hours. Nearly everyone finds five hours in the phone.
+? What if I can't keep it up? | Halve it. One hour kept for a year beats ten hours kept for three weeks.
+= Time block | A fixed appointment with yourself for one task.
+= Keystone habit | A habit that pulls other good ones along with it.
+
+## sy-rule | autopilot flip | Decide once, not every month
+Willpower is a poor plan, because it's tired by evening. Rules that run by themselves aren't. The best known one: on the day your pay arrives, a fixed part goes elsewhere before you see it.
+Newer research has made the effect smaller than people thought. Automatic saving raises the long-run saving rate by less than one percent of income, because people change jobs or take the money out again. It's a good start, and raising the share yourself is what does the work.
+For everything else, there's the "if, then" plan. It has been tested in 642 studies, with small to medium gains.
+Set the rules in the demo and compare twenty years.
+| If | Then |
+| My pay arrives | 20% goes to savings the same day |
+| I get a raise | Half of it is added to that |
+| I want something above [amount] | I wait seven days |
+| Prices fall by 20% | I change nothing for three months |
+| It's Tuesday, 7 in the evening | I write to two people |
+| I've missed a week | I start again on the next one, without punishment |
+!! Set it up in thirty minutes
+1. A standing order for the day after pay day.
+2. A second account that you don't see in your daily app.
+3. A date in June and December: raise the share by two points.
+4. Three "if, then" sentences on paper, where you see them.
+% mixed | Many studies, modest effects. Automatic rules help beginners most.
+@ If, then plans, review of 642 tests | https://kops.uni-konstanz.de/handle/123456789/69905
+@ Nudges and retirement saving, NBER | https://www.nber.org/brd/20242/nudges-and-retirement-saving
+^ iv-behave, eq-four
+? What if my income changes every month? | Then percentages, never amounts. And take out the tax first.
+? What if I have to take the money out again? | Then the emergency buffer was too small. Fill that one first.
+= Automation of savings | A transfer that happens without a decision.
+= If-then plan | A sentence that links a situation to an action: "If it's X, I do Y."
+= Standing order | An instruction to a bank to transfer the same sum regularly.
+
+## sy-myths | myths | Sentences everybody repeats
+Many sentences about wealth travel around the world without anyone ever having checked them. Some are wrong, some half true, some have no source at all. Test yourself in the demo first.
+- "Millionaires have seven streams of income": we looked for the study behind it, and found only pages that quote each other. Most people became wealthy with one strong source and spread afterwards.
+- "Seventy percent of families lose their wealth by the second generation": goes back to a small study of family businesses in one American state in 1987. It says nothing about wealth.
+- "Get up at five": there's no solid evidence that the hour itself makes anyone rich. Enough sleep does count.
+- "Nine of ten startups fail in the first year": of new American firms, about one in five closes in the first year and about half within five.
+- "Follow your passion": interest often grows with ability. Start with what someone needs and you do fairly well.
+- "The rich inherited everything": some did. Of billionaires, a 2026 count says 62 percent built it themselves and 8 percent inherited everything, the rest is mixed. Even "built it themselves" often includes good schools and a safe home.
+!! Check any sentence about money
+1. Who says it, and what do they sell?
+2. Which figure is in it, from where and when?
+3. Who isn't being counted?
+4. Would it still be true if it had been said about poor people?
+% mixed | For two of these sentences we couldn't find an original source. That doesn't prove them wrong, only unproven.
+@ On the 70 percent claim, FFI Practitioner | https://ffipractitioner.org/a-renewed-call-for-accurate-research-about-family-wealth-longevity/
+@! How billionaires got there, 24/7 Wall St. | https://247wallst.com/personal-finance/2026/09/15/only-8-of-billionaires-fully-inherited-their-money-heres-how-the-rest-got-rich/
+^ lu-survive, m-who
+? What if a myth motivates me? | Then use the energy and not the figure. Don't plan with something that isn't true.
+? What if something on this site turns out wrong? | Possible. That's why there are sources and dates here. Trust the newer, better source.
+= Zombie statistic | A figure that's repeated again and again although nobody knows where it comes from.
+
+## sy-review | review | Four times a year, two hours
+Without a look in the mirror, people do for years what once was right. The review is the most important appointment in the system. Two hours, a quiet place, paper.
+Fill in the page in the demo. It works out what deserves your attention next.
+!! The quarterly page
+1. Net worth: one figure, compared with last time.
+2. Income, saving rate, months of buffer.
+3. What did I start, finish, stop?
+4. Whom did I help? Whom have I neglected?
+5. How's my body, how do I sleep?
+6. What was luck, what was skill?
+7. One main thing for the next quarter. Only one.
+| Every | Look at |
+| Week, 15 minutes | Did I keep my blocks? |
+| Month, 30 minutes | In, out, set aside |
+| Quarter, 2 hours | The page above, the signs of the AI future |
+| Year, half a day | Number, mix, insurance, tax, the letter from later |
+% judgement | Common practice in companies, moved to a single life.
+^ af-signs, ju-result, ju-kill
+? What if nothing has moved? | Look at the last twelve months, not at the last three. If there's nothing there either, change the route and not your effort.
+? What if I don't like looking at the figures? | Then do it with a friend, each with their own page. It's over in twenty minutes.
+= Quarterly review | A fixed appointment every three months at which you compare your plan with what happened.

@@ -1,0 +1,148 @@
+# network | Networking | Networking without the cringe | Networking | skills
+Jobs, customers, partners and warnings travel through people. This is a skill with rules that can be learned, and shy people can be very good at it, because the best part of it is listening and keeping small promises.
+
+## nw-ties | weakties | Why acquaintances matter most
+Your close friends know what you know. An acquaintance lives in another circle and hears of other jobs, prices and problems. In the seventies the sociologist Mark Granovetter called this the strength of weak ties.
+It has been tested on 20 million people. LinkedIn changed at random whom it suggested as contacts, for five years. The people who moved to a new job most often did so through moderately weak ties: someone with about ten contacts in common, whom they rarely wrote to. The very weakest ties helped less, and so did the closest.
+- In digital work: weak ties helped more
+- In work with little software: strong ties helped more, because trust and recommendation count
+- For hard times: close people, always. A network isn't a replacement for friends.
+~ It's all about who you know. | It's about how many different circles you touch, and whether people there know what you're good at.
+% strong | A very large experiment, for jobs on one platform. For customers and investors the evidence is thinner and points the same way.
+@ Causal test of weak ties, Science 2022 | https://pubmed.ncbi.nlm.nih.gov/36107999/
+^ lu-surface, st-country
+? What if I have no useful contacts at all? | You have more than you think: classmates, relatives, old neighbours, people from work, club and gym. Each stands in a circle you don't know.
+? What if I only have online contacts? | They count. The experiment was about exactly those.
+= Weak tie | Someone you know a little and see rarely. Often the source of new information.
+= Strong tie | A close person: family, good friend, long partner at work.
+
+## nw-bridge | bridges | Stand between two groups
+Picture two groups that never talk: nurses and programmers, farmers and exporters, artists and engineers. Whoever knows both sees solutions on one side for problems on the other.
+A sociologist looked at 673 managers in a large company. Those whose contacts spanned separate groups were paid better, judged better and promoted more often, and their ideas were rated as better. They weren't always cleverer. They heard more different things.
+For someone with no money this is the cheapest advantage there is. You need one foot in a second world.
+!! Build one bridge
+1. Name the group you belong to by work or study.
+2. Pick a second group with money and problems that yours never meets.
+3. Go to three of their events or read their forum for a month. Only listen.
+4. Write down five complaints you hear.
+5. Tell your own group about them and ask who could solve one.
+% mixed | The link between bridges and success has been found many times. Capable people may also build more bridges.
+@ Burt: structural holes and good ideas | https://snap.stanford.edu/class/cs224w-readings/Burt04StructureHole.pdf
+^ ea-stack, pr-choose
+? What if I belong to neither group? | Beginners in two worlds are rare as well. After a year in each, you're the translator.
+? What if AI translates between fields? | It explains the words. It doesn't know who is angry about what this week, and nobody owes it a favour.
+= Structural hole | A gap between two groups that don't talk. The person who bridges it hears things first.
+= Broker | Someone who connects people or groups that didn't know each other.
+
+## nw-map | netmap | Draw your own map
+Most networks have one shape: thirty people who all know one another. That feels warm, and it lets no news in.
+Draw yours in the demo. Add people from different circles and watch how many strangers come within one introduction. Then look for the one person whose loss would cut off half of it.
+| Role | What they give you | One name? |
+| Insider | Knows how the field really works | |
+| Connector | Knows everyone and likes introducing | |
+| Peer | Is where you are, shares openly | |
+| Senior | Is ten years ahead | |
+| Customer | Tells you what hurts | |
+| Truth teller | Says when you're wrong | |
+!! Your map on one page
+1. Write down everyone you've spoken to in the last two years, about fifty names.
+2. Give each circle a colour: family, study, work, hobby, online.
+3. Mark who knows whom. Count the circles.
+4. Fill in the table above. Empty rows are your work for this quarter.
+5. Choose five people you'd like to hear from, and write to one a week.
+% judgement | The roles are a practical list. That variety beats size is well supported.
+^ nw-ties, nw-give
+? What if I forget people's names and stories? | Keep a simple list: name, how you met, what they care about, when you last spoke. It isn't cold. It's how you remember to ask about the exam.
+? What if a contact list with AI does all that? | Let it remind you. Write yourself. People notice a message that was sent to four hundred others.
+= Network density | How many of your contacts know one another. High density feels safe and brings little news.
+
+## nw-ask | askgame | Asking works better than you think
+In a set of experiments, people had to ask strangers for a favour: a phone, a questionnaire, a walk to the gym. They overestimated by about half how many people they'd have to ask. We think of what it costs the other person to say yes. We forget how awkward it feels for them to say no.
+A good request is small, clear and easy to refuse. "Could I pick your brain?" is none of these. "Could you tell me in fifteen minutes how you got your first three clients?" is all three.
+- Small: fifteen minutes, one question, one name
+- Clear: what you want and why this person
+- Easy to refuse: "If it doesn't suit you, no problem at all"
+$ Asking for a short talk | Hello [name], I read your piece on [topic] and tried [one thing from it]. // I'm working on [your aim in one line]. Would you have 15 minutes in the next two weeks for one question: [the question]? // If it doesn't suit you, that's completely fine. Thank you either way.
+$ Asking for a name | Thank you, that helped me with [what exactly]. // Is there one other person you'd talk to about [topic] if you were me?
+% mixed | Several experiments, mostly small favours face to face. Large favours have been studied less.
+@ Flynn: if you want something, ask for it | https://gsb.stanford.edu/insights/francis-flynn-if-you-want-something-ask-it
+^ lu-surface, sp-write
+? What if they say no? | Say thank you and mean it. You've lost nothing, and now they know your name.
+? What if I feel like a beggar? | Most people like to be asked about what they know. Do something with the answer and tell them. That's the payment.
+? What if I ask for the wrong thing? | Then ask for advice before you ask for help, and for help before you ask for money.
+= Warm introduction | Being introduced by someone both sides trust. Far more likely to be answered than a cold message.
+= Cold message | A message to someone who doesn't know you.
+
+## nw-message | coldmsg | A message that gets an answer
+People with something to give receive dozens of requests. They read the first line on a phone and decide within seconds. Long praise, a life story and "let me know how we can work together" all end in the bin.
+Build one in the demo and watch what each sentence does.
+| Line | Job | Example |
+| 1 | Why you, exactly | I used your checklist for site inspections |
+| 2 | Who I am, in one fact | I run quality checks at a small tile works |
+| 3 | One small question | Did you ever get suppliers to fill it in themselves? |
+| 4 | A way out | A one line answer would already help |
+!w Machines now write smooth messages to thousands of people. Smooth is therefore worthless. One detail that only you could know is worth more than perfect grammar.
+!! Follow up without being a pest
+1. Wait a week.
+2. Add something: a result, a link they'd like, a shorter question.
+3. After the second silence, stop. Come back in six months with news.
+% judgement | From many people's practice. Published answer rates come mostly from sales companies, so none are given here.
+^ sl-pipeline, nw-ask
+? What if my English isn't good? | Short sentences and one clear question beat elegant language.
+? What if they answer after three months? | Answer within a day, as if no time had passed.
+= Follow-up | A second message that adds something, sent after some days of silence.
+
+## nw-room | room | How to walk into a room
+Nobody enjoys the first ten minutes. Come early: the room is small, and people who arrive later join you. Look for a pair standing open like a V, or for someone alone who studies the coffee machine.
+Then ask questions that aren't "What do you do?" Two honest conversations are a good evening. Forty cards are paper.
+- Opening: "What brought you here tonight?"
+- Going deeper: "What's the hardest part of that at the moment?"
+- Leaving: "I'll let you meet the others. May I send you that link we talked about?"
+!! Before, during, after
+1. Before: look up three people who'll be there and prepare one question for each.
+2. During: two real conversations. Note one fact about each person as soon as you're alone.
+3. After: within a day, send what you promised. One line is enough.
+4. A month later: ask how that one thing went.
+% judgement | Practice and good manners. The part on early arrival and open groups comes from people who do this for a living.
+^ sp-listen, nw-give
+? What if I'm shy? | Take a task: welcome guests, hold the microphone, take the photos. A role answers the question of why you're talking to people.
+? What if small talk bores me? | Skip it after one minute. "What are you working on that you can't stop thinking about?" works on almost everyone.
+? What if there are no events near me? | Start one: six people, one table, one question, once a month. The host knows everyone after a year.
+= Small talk | The first minutes of a talk with a stranger, in which both check whether it's safe to go on.
+
+## nw-give | giveback | Give first, but keep count of your hours
+The strongest networkers give without a bill: a name, a link, an honest opinion, praise in front of the boss. Something comes back, but rarely from the person you helped and rarely when you expect it.
+There's a limit. People who give everything to everyone end up exhausted and poor. Give what costs you five minutes and saves the other person five hours. Protect the rest.
+~ Always give, never ask. | Give often, ask clearly, and stop giving to those who only take. All three together work.
+!! Five small gifts a week
+1. Introduce two people who should know each other. Ask both first.
+2. Tell someone exactly what you learned from them.
+3. Pass on a job or a customer that isn't right for you.
+4. Recommend someone in public, with a reason.
+5. Answer one beginner's question well.
+$ Introducing two people | [A], meet [B]. [B] solved [problem] for [who] last year. // [B], [A] is starting on the same thing in [place]. // I think twenty minutes would help you both. I'll leave you to it.
+% mixed | Studies on givers at work find them both at the top and at the bottom. The difference is boundaries.
+^ co-people, nw-ask
+? What if someone never gives back? | After three times, turn friendly and brief. No drama needed.
+? What if I have nothing to give? | Attention, a summary, a test of their product, a photo of their talk. People who are far ahead are rarely offered useful feedback.
+= Double opt-in introduction | Asking both people before you connect them.
+
+## nw-mentor | mentor | Mentors, and how far a circle carries you
+Nobody becomes a mentor because a stranger asked "Will you be my mentor?" It happens because you asked a good question, did something with the answer and came back with the result. The fourth time, they ask you.
+Where you grow up matters for this. A study of 21 billion friendships found that poor children who grew up with many friends from richer families earned about 20 percent more as adults. You can't choose that as a child. You can choose which rooms you enter now.
+Better than one great mentor: four or five peers who meet every second week, show numbers and say what they'll do until next time.
+!! A circle that lasts
+1. Four to six people, at a similar stage, not rivals.
+2. Every two weeks, an hour, fixed day.
+3. Each has ten minutes: what I said I'd do, what I did, where I'm stuck.
+4. Nothing leaves the room.
+5. Whoever is absent three times gives up their seat, without bad feeling.
+% strong | The study on friendships is very large, though it shows a link and can't prove every cause. The advice on circles is judgement.
+@ Chetty and others: social capital | https://www.nber.org/papers/w30313
+^ st-country, sy-week
+? What if my family doesn't understand what I'm doing? | They don't have to. Keep them as family and find other people for that conversation.
+? What if a mentor gives bad advice? | Ask three. Where they agree, listen. Where they differ, ask what each has seen that the others haven't.
+? What if AI is my mentor? | Good for practice and for explaining at midnight. It won't open a door, vouch for you or notice that you've stopped sleeping.
+= Mentor | Someone further ahead who gives you advice over a longer time.
+= Sponsor | Someone who speaks for you when you're not in the room. Rarer and worth more than a mentor.
+= Mastermind group | A small circle of peers who report to each other regularly.

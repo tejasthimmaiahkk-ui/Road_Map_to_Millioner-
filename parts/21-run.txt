@@ -1,0 +1,84 @@
+# run | Running a business | Keeping a business alive | Running a business | skills
+Starting is exciting. Running it is a set of plain habits with money, customers and people. Most firms that die had a product somebody liked. They ran out of cash, or out of their owner.
+
+## ru-cash | cashflow | Profit is an opinion, cash is a fact
+You finish a job in March. You send the bill in April. They pay in June. Rent and wages are due every month until then. On paper it's a profit, and in the bank there's a hole. Growing makes the hole bigger, because every new job wants money in advance.
+Move the payment dates in the demo until the account survives.
+!! Thirteen weeks on one page
+1. Three lines a week: in, out, what's left.
+2. Enter only what's certain, on the date when it'll really arrive.
+3. Find the lowest week. That's your danger date.
+4. Fix it now: advance payments, sooner bills, later purchases, a credit line before you need it.
+5. Update it every Monday. It takes ten minutes.
+- Bill at once: on the day of delivery, not at the end of the month
+- Half in advance: normal for new customers and custom work
+- Remind on day one: friendly, by phone, and to the person who pays
+- Tax money: into a separate account on the day it comes in. It was never yours.
+$ First reminder | Hello [name], invoice [number] for [amount] was due yesterday. // Could you tell me which day it will be paid? If something's missing on our side, I'll send it today.
+% strong | Running out of money is among the most named reasons in every survey of failed firms, though founders name several at once.
+>> Buyers must by law pay micro and small firms within 45 days, with interest after that. Claims go through the official MSME ODR portal, and only firms with a valid Udyam registration can file one. Register before you need it.
+@! MSME payment rules and the ODR portal | https://yourstory.com/2026/09/msme-odr-portal-small-businesses-recover-delayed-payments
+^ ne-trade, rt-kill
+? What if my largest customer always pays late? | Price it in, ask for part payments, and don't let them grow above a third of your sales.
+? What if I can't pay everyone? | Call before the due date, name a date you'll keep, and pay wages and taxes first. Get advice early, not after three warnings.
+= Cash flow | Money coming in and going out, with dates.
+= Working capital | Money tied up in stock and unpaid bills.
+= Receivables | Money that customers still owe you.
+
+## ru-units | unitecon | Does one customer pay for the next?
+Forget the total for a moment and look at a single customer. What do they bring over their whole time with you, after the costs of serving them? What did it cost to win them? If the first is less than the second, every new customer makes you poorer, and advertising makes it happen faster.
+A common rule of thumb: a customer should bring three times what it cost to win them, and pay it back within a year.
+| Number | How to find it |
+| Margin per customer and month | Price minus everything you only pay because of them |
+| Time they stay | 1 divided by the share who leave each month |
+| Value of a customer | Margin times months |
+| Cost of winning one | All selling and advertising, your hours included, divided by new customers |
+~ We'll make it up in volume. | If you lose a little on each one, you'll lose a lot on many.
+% judgement | The arithmetic is certain. "Three times" is a rule of thumb from software firms.
+^ pr-math, sv-price
+? What if I don't know the numbers yet? | Guess them, write down the guess, and correct it with the first twenty customers.
+? What if AI makes serving a customer nearly free? | It does for your rivals as well, so prices fall. What stays is whether people come to you without expensive advertising.
+= Unit economics | Income and cost of a single customer or a single piece sold.
+= Customer value | What a customer brings over their whole time with you, after costs.
+
+## ru-delegate | handover | Handing over without chaos
+The owner does everything because "nobody does it as well". That's true, and it's the ceiling. Someone who does it 80 percent as well, for a fifth of what your hour is worth, sets you free for the work that only you can do.
+Handing over fails when you give away the task and keep the picture of the result in your head.
+!! The five steps of a handover
+1. Do it once and record it. Screen, voice or checklist.
+2. They watch and write the instructions in their own words.
+3. They do it, you watch.
+4. They do it, you check the result.
+5. They own it. You look at one number a week.
+| Hand over first | Keep for now | Never hand over blindly |
+| Bookings, bills, deliveries | Selling, key customers | Bank access |
+| Repeated questions | Hiring | Your name and promises |
+| Anything with a checklist | Prices | Final checks on safety |
+- To a machine: tasks with a clear input, a clear result and a cheap check
+- To a person: everything where judgement, trust or responsibility counts
+% judgement | From many owners and management books.
+^ sv-productize, le-four
+? What if they make mistakes? | They will. Set a limit: "Up to [amount], decide yourself and tell me later."
+? What if I hand it to an AI agent? | Same five steps. And someone with a name stays responsible for the result.
+? What if I miss doing it? | Common. Keep one hour a week with the craft you love.
+= Delegation | Giving someone both the task and the right to decide.
+= Responsibility | Who answers for the result. It needs one name, also when a machine did the work.
+
+## ru-hire | hirebelief | Choosing people
+A pleasant chat tells you whether you'd like to have dinner with someone. It says little about how they'll work. Much better: the same questions for everyone, scored one by one, and a paid sample of the real work.
+In the demo you choose from twenty applicants with different methods. Count how often you catch one of the best.
+!! Hire like this
+1. Write down what must be done after six months. Not traits, results.
+2. Five questions about real situations, the same for each, scored from 1 to 5 straight away.
+3. A paid task of two to four hours that resembles the work.
+4. Speak with two people who've worked with them. Ask: "What were they like on a bad day?"
+5. Agree on a trial period and give feedback in the first week.
+- First hire: someone who takes over what steals your time, not a friend who thinks like you
+- Before that: try it with freelancers and tools. A salary is a promise.
+!w Labour law, insurance and minimum pay apply from the first employee, in nearly every country. Look them up before you promise anything.
+% strong | A century of research on selection: structured interviews and work samples predict best, unstructured chats are weak. All methods are far from perfect.
+^ ju-calib, su-who
+? What if I notice after a month that it was wrong? | Talk at once, clearly, with an example. If nothing changes in four weeks, part fairly. Waiting is unkind to both.
+? What if I can't pay good people? | Offer what large firms can't: responsibility, learning, a say, sensible hours, a share.
+= Structured interview | The same questions and the same scale for every applicant.
+= Work sample | A short paid piece of the real work, used to choose someone.

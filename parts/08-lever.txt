@@ -1,0 +1,72 @@
+# lever | Leverage | Leverage | How wealth grows | engine
+One person with bare hands can do one person's work. Leverage is everything that makes one decision or one hour of yours count more than once. It multiplies what you do, mistakes included.
+
+## le-four | fourlevers | Four levers
+- People: Others work with you. Old, powerful and difficult. It needs leading, paying and trust.
+- Capital: Money works for you. Quiet and scalable, and someone must trust you with it or you must have it.
+- Code: Programs and machines work for you. Copies cost nearly nothing. AI belongs here, and makes this lever available to people who can't program.
+- Media: Words, sound and pictures work for you. One good text can be read a million times.
+The first two need permission: someone has to join you or fund you. The last two don't. That's why a young person without money usually begins there.
+Place the levers in the demo and see how much one hour moves. Then add a mistake and see that it moves just as far.
+% judgement | A useful way to sort things, known from many authors. That code and media cost almost nothing to copy is a fact.
+^ am-company, le-margin
+? What if I'm not technical? | You don't need to write code. You need to know exactly what should happen, and to check whether it did. That's the part that AI can't do for you.
+? What if I hate being seen? | Media doesn't need your face. Guides, tools, data and newsletters carry a name and nothing more.
+? What if I grow a team too early? | Then the lever pushes you. Wages are due every month. Hire when the work already hurts and is already paid for.
+= Leverage | Anything that multiplies the effect of your work, money or decisions, in both directions.
+= Automation | Letting a machine or program do a repeated task.
+
+## le-margin | nearzero flip | The second copy
+A haircut costs the same work each time. A video lesson costs a lot once and nearly nothing afterwards. This difference, the cost of __one more__, decides which businesses can grow large with few people.
+Compare the two in the demo. At ten customers, the service wins: it earns from the first day. At ten thousand, the product has left it far behind. In the middle lies a valley where many products die, because the first copy was expensive and nobody came.
+A common route walks around this valley: sell the service first, learn what people really need, and turn the repeated part into a product paid for by the service.
+~ Digital products are passive income. | The copy is free. Finding buyers, answering them and keeping it up to date isn't.
+% strong | Basic economics, visible in every price list. Where the lines cross depends on your numbers.
+^ sv-productize, pr-choose
+? What if I can't afford the first copy? | Sell it before you build it. If ten people pay in advance, it's financed and tested at once.
+? What if copies are free for everybody? | Then price falls towards zero for anything that is easy to imitate. The next topic but one is about that.
+= Marginal cost | The cost of making one more.
+= Fixed cost | A cost that is the same however much you sell.
+= Break-even | The point at which income covers all costs.
+
+## le-debt | debtlever | Borrowed money
+If you buy something for 100 with 20 of your own, a rise of 10 percent makes you 50 percent richer, before interest. A fall of 20 percent leaves you with nothing. The bank still wants its 80.
+In the demo, the same bumpy investment runs with and without borrowed money. With a little debt the good runs get better. With a lot, some runs end at zero, and no later recovery helps, because you're no longer in it.
+Good debt has four signs: it buys something that earns more than it costs, the payment is safe in a bad year, the rate is fixed or bearable if it rises, and nobody can demand it all back tomorrow.
+| Kind | Usually |
+| Card, app loan, shopping in instalments | Bad: high rate for things that are used up |
+| Study with clear pay afterwards | Can be good, if the monthly payment is small |
+| Home you can afford | Reasonable, if you stay for years |
+| Loan for a tested machine or shop | Can be good. The asset pays the loan |
+| Loan to buy shares or coins | Dangerous. Prices fall faster than you can pay |
+!w Never borrow against the home your family lives in to fund an untested idea.
+% strong | Mathematics plus a long history of crashes. The one thing that people underrate every time is the forced sale at the bottom.
+^ rk-debt, rk-ruin
+? What if everybody says property only rises? | People said it in Japan in 1990 and in America in 2006. Calculate what happens if it falls by a third and you lose your job in the same year.
+? What if I never borrow? | Then you grow more slowly and can't be forced to sell. For most people it's a fair trade.
+= Loan to value | How large the loan is compared with the thing it bought.
+= Margin call | A demand to pay in money at once because the thing you borrowed against has fallen.
+= Interest | The price of borrowed money.
+
+## le-moat | moat flip | Why good profits disappear
+You open the first tea stall at a busy corner and earn well. A month later there are four. Profit attracts others, until nobody earns more than wages. This isn't bad luck. It's how markets work.
+Some profits last, because something keeps others out. People call it a moat. Choose the ones you have in the demo and watch how long your extra profit survives.
+- Switching costs: Leaving you would be a nuisance.
+- Network: It gets better with every person who uses it.
+- Brand and trust: People pay not to have to worry.
+- Scale: You're cheaper because you're bigger.
+- Special access: A licence, a location, data or a skill that few have.
+- Speed: You improve faster than others copy. Weak alone, and honest: many small firms live from it.
+AI makes copying cheaper. So moats built on "it was hard to make" are shrinking, and those built on trust, relations, data and place are gaining.
+!! Check an idea for a moat
+1. Imagine that a rich, clever rival starts tomorrow.
+2. Write down what they'd have after three months, and what they still wouldn't have.
+3. If the second list is empty, plan to earn quickly and move on, or choose something else.
+4. If it isn't, spend part of every week making that list longer.
+% strong | That competition eats profit is among the best supported ideas in economics. How AI changes each moat is a forecast.
+^ am-keep, sv-niche
+? What if I have no moat? | Almost no beginner has one. Start with a small group that you understand better than anyone does. That's a puddle, and it can become a moat.
+? What if my rival is much larger? | Do what doesn't pay for them: a small niche, personal service, a language, a region.
+= Moat | Something that keeps rivals from taking your profit.
+= Network effect | Something becomes more useful the more people use it, like a messenger.
+= Commodity | A thing that is the same from every seller, so that only the price counts.

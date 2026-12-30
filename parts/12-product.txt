@@ -1,0 +1,94 @@
+# product | Products, software, audience | Products, software and audience | Routes to wealth | routes
+Here you do the work once and sell it many times. AI tools have made building much cheaper, so more people are building than ever before. That moves the difficulty from "can I make it?" to "does anyone want it, and will they find it?".
+
+## pr-choose | ideascore | Choose the problem, not the idea
+Ideas are free and usually wrong. Problems are real, and people already pay to get rid of them, with money, time or anger. Start there.
+Score your idea on six questions. Honest scores sink most ideas in five minutes, which is far cheaper than in a year.
+- Pain: Do they lose sleep or money over it, or is it just nice to have?
+- Often: Does it come back every week?
+- Paying already: What do they spend on it today?
+- Reach: Can you find a hundred of them without advertising?
+- Edge: Why you? What do you know that others don't?
+- Staying: Would they still pay when AI can do half of it?
+!! Ten conversations before one line of code
+1. Find ten people who have the problem. Not friends.
+2. Ask about the last time it happened: what did you do, what did it cost?
+3. Never describe your idea. People are polite, and politeness costs you a year.
+4. Write down the exact words they use.
+5. If fewer than three have already tried to solve it, choose another problem.
+$ The question that finds the truth | When did this last happen to you? // What did you do then? // What have you already tried or paid for?
+% mixed | Asking about past behaviour and not about opinions is well founded. The scores are a thinking aid.
+^ sl-questions, od-base
+? What if someone steals my idea? | They're busy with their own. What's hard is doing it for three years, and nobody steals that.
+? What if there are already five rivals? | That proves the market. Ask what their customers complain about.
+? What if there are no rivals at all? | Usually it means that others have looked and found no money there. Find out what they learned.
+= Problem interview | A conversation in which you only ask about someone's real experience with a problem.
+= Early adopter | A customer who takes something unfinished because the problem hurts so much.
+
+## pr-test | smoketest flip | Sell it before you build it
+The most expensive way to learn that nobody wants something is to build it first. Go through the ladder in the demo. Each step costs a little more and tells you a little more. You climb only when the last step said yes.
+The strongest proof is money or another real cost: a payment in advance, a signed letter, a day of their time. "Great idea, let me know when it's ready" is worth nothing.
+!! The two-week test
+1. Write one page: who it's for, the result, the price.
+2. Show it to twenty people from the group and ask them to buy today, at a discount for early buyers.
+3. Say openly that it isn't ready and when it will be, and return the money if you stop.
+4. Three or more pay: build the smallest version that keeps the promise.
+5. Nobody pays: ask why, change one thing, and try once more. Then drop it.
+% judgement | Good practice in new firms. Studies on testing methods in startups are positive but few.
+^ ju-kill, sl-offer
+? What if it needs to exist to be understood? | Do it by hand first. Deliver the result yourself behind the scenes. If they love it, automate it.
+? What if they pay and I can't deliver? | Return the money fast and explain why. You lose an idea and keep your name.
+= Minimum viable product | The smallest version that really solves the problem, made in order to learn.
+= Pre-sale | Selling before the thing exists, with a clear date and the money back if it fails.
+
+## pr-math | churnmath | The leaking bucket
+A subscription product is a bucket with a hole. New customers flow in and some leave every month. There's a level at which as many leave as arrive, and your income stops growing, however old the firm is.
+That level is simple: __new customers a month, divided by the share that leaves__. Win 30 a month and lose 10 percent: you'll never have more than 300. Halve the leak and the ceiling doubles.
+The real numbers are sobering. Of new subscription apps, 17 percent reach 1,000 dollars a month within two years and fewer than 5 percent reach 10,000. The middle one earns about 72 dollars a month after its first year.
+Those that sell to businesses do better: the best quarter of business apps earned over 4,500 a month after a year, in games it was about 550.
+~ Get more users, and the money will follow. | Fix the leak first. Every customer that you pour into a leaking bucket is paid for twice.
+% strong | Data from 115,000 apps in 2026. It covers phone apps with subscriptions and not all software.
+@ State of subscription apps 2026, summary | https://ppc.land/the-app-middle-class-is-dying-and-revenuecats-data-shows-exactly-how-fast/
+@ Earlier edition, TechCrunch 2024 | https://techcrunch.com/2024/03/12/most-subscription-mobile-apps-dont-make-money-new-report-shows/
+^ ru-units, lu-surface
+? What if my product is bought only once? | Then you need new buyers for ever. Think about what the same person will need next.
+? What if people leave after one month? | Call five of them. The reason is usually in the first ten minutes of use.
+= Churn | The share of customers who leave in a given time.
+= Recurring revenue | Income that comes again every month without a new sale.
+= MRR | Monthly recurring revenue, the sum of all monthly payments.
+
+## pr-dist | channels flip | Being found is half the product
+Most failed products weren't bad. Nobody knew them. So plan the way to the customer __before__ you build, and give it as much time as the building.
+Six ways lead to customers: direct messages, search, a community where they already meet, partners who already have them, advertising, and content that people pass on. At the start, one of them works for you and five don't. Find it in the demo with twelve weeks of effort.
+AI fills search results and inboxes with cheap text. So channels built on __personal trust__ and on being where people really meet are gaining value.
+!! Find your one channel
+1. Ask your first ten customers, "Where did you look before you found me?"
+2. Choose the three likeliest ways.
+3. Give each one two weeks and a small budget, and write down cost and customers.
+4. Keep the best one and drop the rest for six months.
+5. Look again when it stops growing.
+% mixed | That a few channels bring most customers is common experience. The effect of AI on search and mail is still developing.
+^ nw-bridge, sp-write
+? What if I hate marketing? | Then find a partner who loves it, and share the company honestly. A product without it is a diary.
+? What if ads work at once? | Good. Check whether a customer brings in more than they cost, and what happens when the ad price doubles.
+= Distribution | All the ways in which a product reaches its customers.
+= Acquisition cost | What you spend on average to win one new customer.
+= Organic reach | People who find you without paid advertising.
+
+## pr-audience | creator | An audience is a slow asset
+Creating content looks like the easiest route and has some of the worst odds: in a 2026 survey of more than 5,000 creators, 67 percent earned under 10,000 dollars a year from it.
+What pays isn't the size, but trust and a fitting offer. Two thousand people who love one narrow subject can feed you. A million who laughed once can't.
+Set your numbers in the demo and compare three ways to earn: ads, sponsors, and your own offer. Own offers win by far at small sizes.
+| Build it so that | Because |
+| It's about a problem and not about you | Then it can be sold or handed over |
+| People leave their mail address | The platform can close your account tomorrow |
+| You can keep the pace for three years | Most stop after a few months |
+| It feeds your main route | A plumber with a small channel has full books |
+% mixed | A survey by a company that sells to creators. The direction agrees with other data, and the exact share is uncertain.
+@ Creators survey 2026, TheWrap | https://thewrap.com/media-platforms/tv/creators-annual-salary-2026-study
+^ lu-music, sp-write
+? What if I start today, with AI making everything? | Average content is now free and endless. What is still rare: real experience, own data, a point of view, and a person who answers.
+? What if I hate being public? | Write under a project name, or build an audience of fifty people who matter in your trade.
+= Creator | Someone who earns with content for an audience.
+= Conversion rate | The share of people who do what you hoped for, such as buying.
+= Platform risk | The danger that a service you depend on changes its rules or closes your account.

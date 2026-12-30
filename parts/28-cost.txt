@@ -1,0 +1,85 @@
+# cost | The price | What it costs and what it's for | The path | path
+A million costs something, and not only money. Those who know the price beforehand can bargain. Those who don't, pay in health, in friends or in years they can't get back.
+
+## co-happy | happy | Does money make you happy?
+Yes, more than some people like to hear, and less than you hope. In large studies, well-being goes on rising with income, also far above average incomes. But it rises with the percentage and not with the amount. The step from 20,000 to 40,000 feels like the step from 200,000 to 400,000.
+For a fifth of people it's different: those who are very unhappy. Their well-being rises until their basic needs are covered, and after that hardly at all. Money ends worries that money causes. It doesn't end grief or a broken heart.
+Large lottery winners in Sweden were still more satisfied with their lives ten years later. In their daily mood, almost nothing could be found.
+See in the demo what an additional thousand does to different people.
+~ Money doesn't buy happiness. | It buys a good night's sleep, time, choices and distance from people who treat you badly. Those help. It's a poor reason to give up sleep, time and good people on the way.
+% strong | Large samples. Mostly from rich countries, and mostly showing a link and not a cause. The lottery study does show a cause.
+@ Income and well-being, study of 2023 | https://www.eurekalert.org/news-releases/981848
+@ Long-run effects of lottery wealth | https://nber.org/papers/w24667
+^ co-enough, eq-gap
+? What if I'm unhappy now and hope the million will change it? | Take the unhappiness seriously now. Talk to someone you trust, or to a doctor. The road is long, and you need yourself for it.
+? What if more money makes no difference to me any more? | Then you've reached something rare. From now on you may decide by time and people.
+= Life satisfaction | How someone rates their life as a whole. Not the same as today's mood.
+= Diminishing returns | Each further unit brings less than the one before.
+= Hedonic adaptation | We get used to better things quickly, and then want the next.
+
+## co-health | burnout | The body signs too
+Working 55 hours a week or more is linked with a 35 percent higher risk of a stroke and 17 percent higher risk of dying from heart disease, compared with 35 to 40 hours. That comes from the World Health Organization, from data from many countries.
+Founders carry more than others. In one study of 242 founders, 30 percent reported depression at some time in their life, clearly more than in the comparison group.
+And the arithmetic argues for the body as well. The machine that earns your million runs for thirty years. It's you.
+Run it in the demo for ten years: with sprints, without breaks, with holidays.
+- Sleep: seven to nine hours. It isn't laziness, it's repair.
+- Movement: half an hour a day, walking counts
+- Breaks: one full day a week, and one week each quarter without the business
+- People: one conversation a week in which work doesn't come up
+!! When it's getting too much
+1. Tell one person today, in plain words.
+2. Cross three things off next week.
+3. If you haven't slept well or felt any joy for two weeks, see a doctor. That's what they're there for.
+4. If you're having thoughts of ending your life, call your local emergency number or a crisis line now, and don't stay alone.
+!w No goal on this site is worth your health. A company can be founded again.
+% strong | The WHO figures are solid as averages. The study on founders is small.
+@ WHO and ILO on long working hours | https://www.who.int/news/item/17-05-2021-long-working-hours-increasing-deaths-from-heart-disease-and-stroke-who-ilo
+@ Founders and mental health | https://link.springer.com/article/10.1007%2Fs11187-018-0059-8
+^ ln-focus, rk-ruin
+? What if it takes 80 hours at the start? | For some weeks, perhaps. With an end date. After months at that pace, people make more mistakes than progress.
+? What if everyone in my field works like that? | Then your lead is to think clearly when they're exhausted.
+= Burnout | Lasting exhaustion from work, with distance and falling performance. It takes months to recover from.
+
+## co-people | peoplecost | People on the road
+Money is one of the subjects couples argue about most. Usually it isn't about the amount. It's about what it stands for: safety, freedom, love, recognition. Someone who knows only how to earn and not how to talk about it will earn alone in the end.
+Old friends may drift away, and new ones may want something. Family may ask for loans. That's not a reason to hide. It's a reason for clear rules.
+Try the situations in the demo.
+!! Money talk for two, once a month
+1. Thirty minutes, with tea, never during a quarrel.
+2. First, what went well.
+3. Then three figures: came in, went out, set aside.
+4. Then one wish from each.
+5. Everyone gets an amount that needs no explanation.
+| When family asks for money | Say |
+| You want to help | "I'll give you this. You don't have to pay it back." An amount you can lose. |
+| You want to lend | "Let's write it down, with dates." |
+| You can't or won't | "I can't do that. I can help you with the application on Saturday." |
+$ Saying no to a loan | I care about you, and that's why I don't lend money to people I love. // It has gone wrong too often. What I can do: [something real, with a date].
+% judgement | Well-known patterns from couples counselling and research on conflict.
+^ nw-give, co-enough
+? What if my partner doesn't share the goal? | Then the goal isn't finished yet. Ask what a good life looks like to them. You'll probably find the shared part.
+? What if I'm the only one in the family who gets this far? | Help with an amount you fix once a year, and with knowledge. Pulling one person up is a lot. You can't carry everyone.
+= Financial intimacy | Being able to talk about money openly and without shame with someone close.
+
+## co-enough | enough | Your number, and what enough means
+Ask people how much it takes to be rich, and most name far more than they have. Those who get there usually move the mark again. Without a number of your own, you'll run after someone else's.
+The number can be calculated: what a good year costs you, times 25 to 30. For many people in the world that's far below a million dollars. For some it's far above. And there are stages before it, each of which sets something free.
+| Stage | What you have | What it lets you do |
+| Air | One month of spending | Sleep |
+| Courage | Six months | Say no to a bad boss |
+| Choice | Three years | Change your profession, start something |
+| Half free | Half of your number | Work part-time, or for less |
+| Free | 25 to 30 years of spending | Work because you want to |
+Calculate yours in the demo.
+!! The letter from later
+1. Describe an ordinary Tuesday in fifteen years. Where, with whom, doing what?
+2. What does that Tuesday cost?
+3. What of it could you have already, this year?
+4. What on the way there would you never do for any amount?
+% mixed | The calculation comes from American history and has no guarantee. The answer to what's enough comes from you.
+^ m-last, m-where, co-happy
+? What if my number is much smaller than a million? | Congratulations, you've saved yourself years. This site works for that number as well.
+? What if I want more simply because I enjoy it? | Fine. Then play, with rules, and without betting what you need.
+? What if I get there and feel empty? | Many report exactly that. Build the things that carry you, people, work, a task for others, on the way and not afterwards.
+= Enough | The point from which more money changes nothing in the things that matter to you.
+= Financial independence | Living from what you own, without having to work for pay.

@@ -1,0 +1,78 @@
+# roadmap | Roadmap | The whole path | The path | path
+Everything in one place: seven stages from the first digit to the last, what counts in each, and what to do on Monday. Start where you stand and not where you'd like to stand.
+
+## rm-stages | roadmap wide | Seven stages, seven different tasks
+Each zero is a new game. What won the last one often holds you up in the next: thrift gets you to ten thousand, and hinders you at a hundred thousand if you're afraid to pay for help.
+Choose your stage in the demo. Amounts are shown in your currency, adjusted for local prices.
+| Stage | Net worth | Main task | Biggest danger | Leave it when |
+| 1 | Below zero | Stop dear debt | App loans, shame | Nothing above 15% interest is left |
+| 2 | 0 to {1000} | One month of air | Every surprise throws you back | A bill no longer scares you |
+| 3 | {1000} to {10000} | A skill someone pays for, 6 months of buffer | Spending the first raise | You could say no to a bad job |
+| 4 | {10000} to {100000} | More income, first owned things | Comfort, get-rich schemes | You earn from more than your hours |
+| 5 | {100000} to {300000} | Leverage: price, team, product, shares | Doing everything yourself | A week without you goes well |
+| 6 | {300000} to {1000000} | Endurance, spread out | One bet that's too large, divorce, burnout | Your number is reached |
+| 7 | Above it | Keep, enjoy, pass on | Overconfidence, fraudsters, emptiness | Never, but differently |
+% judgement | An order built from everything before. The limits are rough. In poorer countries the early stages take longest.
+^ co-enough, eq-when, rt-mix
+? What if I skip a stage? | Sometimes luck does that for you. Then go back and build what's missing, above all the buffer and the skill of judging.
+? What if I fall back? | Most who get far have fallen back once. You don't begin at zero: skill, people and experience stay with you.
+? What if I'll realistically never reach stage 7? | That's true for most people in the world, and it says nothing about your worth. Each stage makes life noticeably better. The step from 2 to 4 changes more than the one from 6 to 7.
+= Net worth stage | A range of wealth in which the same task counts for nearly everyone.
+
+## rm-ages | agepath | At twenty, thirty-five, fifty
+The path doesn't have one starting line. What changes is what you've got plenty of: time, energy, experience or money.
+| Age | You've got | Best use | Leave out |
+| 15 to 22 | Time, little to lose | Learn, try things, meet people, take no debts for show | Waiting for permission |
+| 22 to 32 | Energy, few duties | Steep learning, move to where the work is, side business | Spending every raise |
+| 32 to 45 | Skill, contacts | Highest pay, own firm, ownership | Doing it all alone |
+| 45 to 60 | Experience, trust, often capital | Buy or build a firm in your trade, protect your health | All-in bets |
+| 60 and over | Judgement | Keep, advise, pass on | Loans, guarantees for others |
+Enter your age and goal in the demo. It calculates honestly.
+% judgement | The founders' ages and the pay curves come from the studies cited earlier. The advice in the table is judgement.
+^ su-who, st-behind
+? What if I'm 45 and have nothing? | You've got perhaps twenty strong working years, and people who know you. Income first, spending second, investing third. A smaller number, reached for certain, is a splendid result.
+? What if I'm 17? | Then money is almost beside the point. Learn something hard, finish things, be reliable, make friends in several worlds. Don't let anyone sell you anything.
+= Catch-up phase | Years late in working life in which you save much more than average, because the children are out of the house or your pay is at its peak.
+
+## rm-90 | ninety | The first ninety days
+Reading this changes nothing. The next ninety days do. Tick off in the demo what you've done. It stays on this device only.
+!! Days 1 to 30: see clearly
+1. Calculate your net worth, on one page.
+2. Write down your spending for thirty days, without changing it.
+3. List your debts and pay the dearest one first from now on.
+4. Take your job apart into tasks and mark what AI does.
+5. Fix your number and your stage.
+!! Days 31 to 60: move something
+1. Set up the standing order, even if it's only 5 percent.
+2. Choose one skill, with a visible result by day 90.
+3. Contact ten people, two a week plus a few.
+4. Ask for something once: more pay, a price, a trial.
+5. Hold ten conversations about a problem that costs someone money.
+!! Days 61 to 90: make it repeatable
+1. Two fixed blocks a week, in the calendar.
+2. Sell something small, or show a finished piece of work.
+3. Write down one stopping rule and one "if, then" rule.
+4. Found or join a circle of four to six people.
+5. Do your first quarterly review. Plan the next ninety days.
+% judgement | A starting order. If you're ill, in debt with loan sharks or in danger, that comes first.
+^ sy-week, ju-kill, nw-mentor
+? What if I only manage half? | Then you've done more than nearly everyone who has ever read a book about money.
+? What if I don't know which skill? | Take the one that people have already asked you for help with.
+= Ninety-day plan | A plan short enough to see and long enough to change something.
+
+## rm-check | finalodds | Your odds, honestly
+At the beginning there was a machine with a thousand lives. Here it stands again, with everything you now know: country, start, income, saving, skill, ownership, risk, time. Set it to yourself and then to the plan you're considering.
+Read the result properly. It isn't a prophecy. It shows how the odds shift when you turn something. And it shows the thing that this whole site is about: you don't control the result, but you do control which of the thousand lives become more likely.
+- What usually moves most: income in the first ten years, ownership after that, not being thrown out always
+- What moves less than people believe: the perfect fund, the perfect idea, getting up early
+- What no plan can do: remove luck. Or guarantee anything.
+!! Before you close this page
+1. Write down one sentence: "For the next 90 days, the main thing is …"
+2. Tell it to one person.
+3. Do the first ten minutes of it. Now.
+~ If you really want it, you'll make it. | Many who really wanted it didn't. They had bad luck, a hard start or no time. Work on your odds and be kind to those for whom it didn't work out, yourself included.
+% forecast | A model with simplified assumptions, explained at the first machine. Useful for comparing, useless as a promise.
+^ od-machine, od-fan, rm-90
+? What if my odds are 3 percent? | Then look at the odds for a tenth of the goal. They're probably ten times as good, and it would change your life.
+? What if my odds are 90 percent? | Then ask what could throw you out, and don't do that.
+= Odds | How likely something is compared with it not happening. On this site also simply: your chance.

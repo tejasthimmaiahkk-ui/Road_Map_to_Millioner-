@@ -1,0 +1,103 @@
+# earn | Earning power | Earning power | Earning and owning | engine
+For the first years, your ability to earn is worth more than everything you own. A 25-year-old with nothing in the bank holds a forty-year stream of income. This part is about making that stream wider.
+
+## ea-paid | paidfor | What you're really paid for
+Pay isn't a reward for effort, need or goodness. Nurses would be rich. Roughly, it follows four things multiplied:
+- Value: How much better off is the buyer because of you?
+- Scarcity: How many others could do it as well?
+- Reach: How many people does one hour of yours serve?
+- Bargaining: Can you say no, and do they know it?
+Set the sliders for your own work. Because they multiply, the __weakest__ one is where a small improvement changes most. A brilliant teacher with 30 pupils has value and little reach. A popular entertainer has enormous reach. A plumber on a Sunday evening has bargaining power.
+~ Work harder and you'll earn more. | Harder work in the same place mostly brings a bit more of the same. A change in scarcity, reach or bargaining changes the scale.
+!! Raise your weakest factor
+1. Give your work 1 to 10 on each of the four.
+2. Take the lowest one.
+3. Value too low: move nearer to where money is made or saved. Scarcity: add a skill that few in your field have. Reach: write it down, record it, build it, teach it. Bargaining: get a second offer or a second customer.
+4. Choose one action that you can finish in thirty days.
+% judgement | A thinking tool that fits how economists explain wages. The numbers on the sliders are yours and not a measurement.
+^ le-four, ne-batna
+? What if my work is valuable but badly paid? | Then you create value that someone else collects, or that nobody can pay for. Look for the place where the buyer feels the value in money.
+? What if I'm easy to replace? | Most people are at the start. Pick the task in your team that everyone avoids and that matters, and become the one who can do it.
+? What if I dislike thinking of myself like this? | It's a description of the market and not of your worth. You need both views, and never mix them up.
+= Scarcity | How few others can offer the same thing.
+= Bargaining power | How well you can say no, compared with the other side.
+= Human capital | What your knowledge, skill and health can earn over your life.
+
+## ea-stack | stack flip | Rare by combination
+To be the best in the world at one thing is nearly impossible. To be good at two or three things that rarely occur together is possible for many. One person in ten writes clearly. One in ten understands numbers. One in ten knows how hospitals work. All three together: one in a thousand, if they were independent.
+They aren't quite independent, so the real number is less dramatic. The idea still holds. Rare pairs are paid well because few can stand in for you.
+Good pairs have one deep skill in the middle and one or two that __multiply__ it: a trade plus selling, medicine plus data, law plus a second language, design plus psychology. And today, almost any trade plus real command of AI tools.
+!! Find your pair
+1. Write down five things that people have already asked you for help with.
+2. Write down five industries that you know from the inside, also from family or jobs.
+3. Cross them, and circle the pairs that somebody pays for.
+4. Look for three people with that pair. None at all may mean no market. Hundreds means not rare.
+5. Choose one pair, and do one small job with it this month.
+~ Follow your passion. | Start from what you're good at __and__ others pay for. Interest often grows with skill, and rent is due every month.
+% judgement | The arithmetic is right, and the independence isn't. That jobs which need both numbers and people skills have grown fastest in pay is well documented.
+@ The growing importance of social skills, Deming 2017 | https://www.nber.org/papers/w21473
+^ am-keep, ln-map
+? What if I have many interests and no depth? | Choose one for two years. The others become the second skill later. Width without depth is hard to sell.
+? What if my deep skill is dying out? | Keep the knowledge of the field and change the tool. An expert in a trade with new tools beats a tool expert without the trade.
+= Skill stack | A useful combination of skills, each good and together rare.
+= T-shaped | Deep in one field and able to work with many others.
+
+## ea-ladder | ladders | Stay, ask or switch
+Raises inside one firm tend to be small, because the firm compares you with last year. A new employer compares you with the market.
+In the United States in September 2026, people who changed jobs saw their pay grow by 4.7 percent, those who stayed by 3.4. That's a smaller advantage than in 2022, when it was over twice as large. Small differences add up over ten years, as the demo shows.
+But switching isn't free. You lose trust, vested benefits and sometimes the best teacher you'll ever have. Early on, the __slope__ of learning matters more than the pay. Later, change when the slope is flat.
+| Stay when | Switch when |
+| You learn something new every month | You've repeated the same year twice |
+| Your boss opens doors for you | Your boss is one |
+| A share or a promotion is near and in writing | It's "next year" for the third time |
+| The firm is growing | The firm is shrinking |
+!! The yearly market check
+1. Once a year, have two real conversations with other employers, also when you're happy.
+2. Write down the pay, the title and the skills they ask for.
+3. Compare with today's job, learning included.
+4. Below the market by 15 percent or more: talk to your boss first, with your record in hand.
+5. No movement within three months: move.
+% mixed | The switching numbers are American, and people who switch differ from those who stay. In a weak market, the advantage shrinks or disappears.
+@ Pay growth of switchers and stayers, Atlanta Fed figures | https://careertipset.com/blog/job-switchers-vs-job-stayers-pay-growth
+^ ne-salary, ea-raise
+? What if I look disloyal? | Two or three years in one place is normal in many fields. Ten jobs in ten years needs an explanation.
+? What if I love my colleagues? | That's worth something. Give it an honest price, and take them for lunch if you go.
+? What if I get a counter-offer? | Ask why it took your notice to get it. Accept only if the reason you wanted to leave wasn't money.
+= Vesting | Earning the right to shares or benefits step by step over the years.
+= Counter-offer | A better offer from your present employer when you want to leave.
+
+## ea-raise | raisecase flip | Build the case for more pay
+Nobody pays you more because time has passed or because your rent went up. They pay when it's easy to defend in front of their own boss. So write that defence for them.
+A case has three sentences: what you did, what it was worth, and what it should cost. The demo turns your notes into one that you can read aloud or send. Nothing leaves this page.
+Keep a __proof file__ all year. Every Friday, one line: what I did, who noticed, what number moved. In a year you'll have fifty lines and need three.
+!! The raise, step by step
+1. Three months before: ask your boss, "What would you need to see from me to raise my pay by twenty percent?" Write down the answer.
+2. Do exactly that and report on it once a month.
+3. Find the market range from three sources.
+4. Ask for a meeting with a clear subject, not between two doors.
+5. Read your three sentences. Name the number. Then be quiet.
+6. If the answer is no, ask, "What would have to change, and when do we look again?" Put a date on it.
+$ Three sentences | In the last year I [did this], which [saved, earned or prevented that much]. // The market pays between [low] and [high] for this work. // I'd like us to move my pay to [number] from [month]. What do we need to do to get there?
+% mixed | Most people never ask, and two thirds of those who asked in one large American survey got at least a part. That's about starting pay, and not proof that asking caused it.
+@ Who asks for more pay, Pew Research 2023 | https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/
+^ ne-salary, sp-clear
+? What if my work can't be measured in money? | Use time, errors, risk or peace of mind: "Since I took over the schedule, nobody has worked a weekend."
+? What if pay is fixed by a table? | Then move up a row: another grade, a title, extra duties, paid training. Or leave for a place without tables.
+? What if I'm afraid of asking? | Practise it aloud three times with a friend who says no. The third time is boring, and that's the goal.
+= Proof file | A running list of your results, kept while they're fresh.
+
+## ea-place | arbitrage | Earn there, live here
+Money earned in a strong currency and spent in a cheaper place has a second salary built in. Someone in a smaller Indian city who earns a quarter of a New York wage can live better than the colleague in New York.
+The demo compares three cases with the same skill. What counts isn't the pay, but what is __left__ after living, and what that buys.
+Three ways to get there: a remote job with a foreign firm, freelance customers abroad, or a product that sells everywhere. All three need proof that a stranger can trust without meeting you: public work, references, clear English and fast answers.
+Two warnings. You compete with the whole world for such work, and simple tasks are now being done by AI for a few cents. So sell judgement and results, not hours of routine.
+>> Services sold to customers abroad count as exports. They can be free of GST, with paperwork, and the income is taxed in India like other income. Ask an accountant before the first large invoice.
+% mixed | Price differences between countries are measured. How long remote pay stays far above local pay is open, because both competition and AI push on it.
+@ Payrolls to prompts, study of firms and freelancers 2026 | https://arxiv.org/html/2602.00139
+^ st-country, sv-first, ak-tasks
+? What if clients ask why I charge "so much" for my country? | Price the result and not the address. "This saves you two weeks" has no nationality.
+? What if the time zones don't match? | Offer two fixed hours of overlap and written updates. Many clients prefer that to meetings.
+? What if the currency moves against me? | Keep some savings in the currency you earn, and three months of costs in your own.
+= Geographic arbitrage | Earning at the prices of one place and living at the prices of another.
+= Remote work | Work done from anywhere for an employer somewhere else.
+= Freelancer | Someone who sells work to several customers without being employed.

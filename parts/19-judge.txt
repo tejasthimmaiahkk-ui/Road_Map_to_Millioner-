@@ -1,0 +1,90 @@
+# judge | Judgement | Good decisions under fog | Judgement | skills
+You'll make perhaps ten decisions in your life that matter more than all the others together: field, place, partner, first business, when to stop. Nobody can make them with certainty. You can learn to make them well.
+
+## ju-calib | calib | How sure are you really?
+Ask people for things they're "90 percent sure" of and many of them turn out wrong far more than one time in ten. Overconfidence starts firms and it also ruins them.
+Good forecasters aren't cleverer in every way. They give numbers rather than "probably", they change them in small steps, and they check afterwards.
+Test yourself in the demo. You don't have to know the answer. You only have to know how sure you are.
+!! Become calibrated
+1. Write ten small forecasts a week: "The customer replies by Friday, 70 percent."
+2. Note what happened.
+3. After a month, count. Of all your 70s, how many came true?
+4. If it's fewer, you're too sure. Take ten points off.
+~ I trust my gut. | Your gut is good where you've had hundreds of tries with quick feedback. Founding a company or choosing a spouse isn't one of those.
+% strong | Overconfidence and the value of keeping score are both well documented.
+^ od-base, od-machine
+? What if I'm always unsure? | Then you may be too careful. Look at your 60s: if eight of ten come true, trust yourself more.
+? What if an AI sounds very sure? | Its tone says nothing about how sure it should be. Ask for the source, or for the strongest reason against.
+= Calibration | How well your certainty fits reality. Of all things you call 80 percent sure, about 80 in 100 should come true.
+= Overconfidence | Being surer than your results allow.
+
+## ju-result | resulting | A good decision can end badly
+Someone drives home drunk and arrives safely. Was it a good decision? Someone wears a belt, drives carefully and is hit by a lorry. Was that a bad one?
+We judge by results, because results are visible. That way you learn the wrong lesson from luck. A gambler who won learns to gamble.
+So write down before the result is known: what you knew, what you expected, why you chose this. Later, judge the page and not the ending.
+| | It went well | It went badly |
+| Good decision | Deserved. Do it again. | Bad luck. Do it again anyway. |
+| Bad decision | Dumb luck. The most dangerous square. | Tuition. Change something. |
+!! A decision page
+1. What am I deciding, and by when?
+2. Which three options are there, "do nothing" included?
+3. What do I expect, with a percentage?
+4. What would change my mind?
+5. How do I feel today: tired, angry, in love, in a hurry?
+6. Look again on [date in six months].
+% strong | That people judge decisions by their results is shown again and again.
+^ lu-talent, su-who
+? What if I don't have time to write it down? | Two lines in a phone note. For decisions that cost more than a month of pay, take the full page.
+? What if I did everything right three times and it failed? | Then check your odds. Perhaps 70 percent was really 30.
+= Resulting | Judging a decision by how it ended and not by how it was made. A word from poker.
+= Decision journal | Notes made at the time of deciding, to be checked later.
+
+## ju-reversible | doors | Doors that open both ways
+Most decisions can be undone: a price, a design, a tool, a market you test. Make them fast, with about two thirds of the information you'd like. Waiting for the rest costs more than a mistake.
+A few can't be undone, or only with a lot of pain: a personal guarantee, quitting without savings, a partner with half the shares, signing for ten years. There you sleep on it three times and ask someone who gains nothing from it.
+Sort the cards in the demo. The common mistake is doing it the other way round: weeks on the logo, ten minutes on the partnership.
+!! Turn a one-way door into a two-way door
+1. Smaller: one shop before ten.
+2. Shorter: a year with an option, not five.
+3. Separate: a company that carries the debt, and not you.
+4. Staged: shares that are earned over four years.
+5. Written: how you part, agreed while you still like each other.
+% judgement | The picture of the two doors comes from company founders. The reasoning is sound.
+^ rk-ruin, rt-mix
+? What if I can't tell which kind it is? | Ask: "If this is wrong in three months, what does it cost me to get back?" A number, not a feeling.
+? What if I regret it anyway? | Over a lifetime people more often regret what they didn't try. That applies to two-way doors.
+= Two-way door | A decision you can undo at a small cost. Make it quickly.
+= One-way door | A decision that's hard to undo. Take your time.
+= Option | The right to do something later without having to. Worth more the less certain the future is.
+
+## ju-kill | killcrit | Knowing when to stop
+"Never give up" is told by those for whom it worked. The others gave ten years to something that didn't. Stopping at the right moment is a skill as valuable as endurance.
+The trouble is that when things go badly you're the wrong person to decide. You're tired, proud and have already put so much in. So decide now, while you're calm: "If X hasn't happened by date Y, I stop or change." It needs a state and a date.
+Set the rule in the demo and see how many years it saves you.
+!! Write your stopping rule
+1. What must be true by when? For example: five paying customers by 30 June.
+2. What's the most money I'll lose? What's the most time?
+3. Who's allowed to remind me? Give them the page.
+4. What will I do instead? Without a second plan nobody stops.
+5. On the date: look, decide, and don't bargain.
+~ I've put in too much to quit now. | What's gone is gone. Only one question counts: starting today, with what I know, would I begin this?
+% mixed | The pull of money already spent is well shown. Rules written in advance help with many habits. For founders there's little direct research.
+^ rt-kill, rk-size
+? What if I stop just before it works? | That happens. Your rule is there to make it rare and not to make it impossible. If there's strong new evidence on the day, set one more date, once.
+? What if others depend on me? | Then tell them the rule early. Surprise hurts more than a clear end.
+= Stopping rule | A state and a date, fixed in advance, at which you'll quit or change.
+= Pivot | Changing the product, customer or model while keeping what you've learned.
+
+## ju-bet | manybets | Small bets, many of them, and then one big one
+If each idea has a chance of one in ten, one attempt leaves you with a 90 percent chance of nothing. Ten attempts bring it down to 35, twenty-two to 10. So make the attempts cheap enough to afford many.
+Then comes the second half that most people miss. When something works, stop scattering. Put your weight on it.
+Play with the number, the price and the chance in the demo.
+- Search phase: ten small tests, two weeks each, tiny budget
+- Sign of life: people pay, return, recommend, complain when it's gone
+- Load phase: one thing, all the time you have, for years
+~ Diversify your efforts. | Diversify your savings. With your working hours: test widely, then go all in on what works.
+% strong | The arithmetic is certain as long as the attempts are independent and you learn from each one.
+^ lu-surface, rk-size
+? What if all my ideas are alike? | Then they fail together. Vary the customer, the problem or the way of selling.
+? What if I'm the type who starts everything and finishes nothing? | Use a stopping rule in both directions: a date before which you may not quit.
+= Asymmetric bet | A bet that can lose little and win a lot.

@@ -1,0 +1,80 @@
+# sell | Selling | Selling with a clean conscience | Selling | skills
+Every route on this site passes through a moment when someone has to say yes: an employer, a customer, a bank, a partner. Selling is finding out whether you can help, and saying so clearly.
+
+## sl-pipeline | funnel | The numbers behind a yes
+Selling feels like luck when you look at one person. Across fifty people it turns into arithmetic: so many contacts, so many talks, so many offers, so many customers.
+Move the dials. The surprise is usually the last step. Improving a weak late step is worth as much as doubling the work at the top, and it costs less sleep.
+!! Your first pipeline
+1. Four columns on paper: contacted, talked, offered, paid.
+2. Every person is one card. Move the cards every Friday.
+3. After thirty cards, look where most of them stop.
+4. Work only on that step for two weeks.
+- Many contacts, no talks: wrong people or a dull first line
+- Many talks, no offers: you're chatting. Ask for the next step.
+- Many offers, no money: too expensive for the result, unclear, or talking to someone who can't decide
+% strong | The multiplication is plain arithmetic. Your rates are your own, and you only learn them by counting.
+^ nw-message, sv-first
+? What if I hate being rejected? | Count the noes. If one in ten buys, each no brings you a tenth of a customer closer. After forty of them, it stops hurting.
+? What if AI writes to thousands for me? | So does everyone else. Inboxes fill up, and answers go to those who are known or recommended.
+= Pipeline | All open sales talks, sorted by stage.
+= Lead | A person or firm that might become a customer.
+
+## sl-questions | askfirst | Ask before you talk
+Bad sellers explain. Good ones ask, and let the customer hear themselves describe the problem. Someone who has just said that the problem costs them two days a month doesn't need persuading.
+Play a talk in the demo. Watch when the customer opens up and when they close.
+| Question | What it brings out |
+| How do you do this today? | The real way, not the official one |
+| What goes wrong with it? | The pain, in their words |
+| What does that cost you in a month? | The size of the budget |
+| What have you tried? | Whether they really want to solve it |
+| What happens if nothing changes? | How urgent it is |
+| Who else has to agree? | Who decides |
+$ When you can't help | From what you describe, I'm not the right person for this. [Name or product] does exactly that. // If [the case you're good at] ever comes up, I'd be glad to hear from you.
+~ A good seller could sell sand in the desert. | Then the customer has sand and a grudge. Sales that last solve a problem the buyer had before you came.
+% mixed | Studies of recorded sales talks find that good sellers ask more and talk less. Many were done by firms that sell training.
+^ sp-listen, pr-test
+? What if they ask for the price at once? | Give a range, and ask what the problem costs them. Refusing to name one makes people suspicious.
+? What if they answer in one word? | Say "Tell me more about that" and wait. Silence feels longer to you than to them.
+= Discovery | The first part of a sale, in which you find out whether you can help at all.
+= Decision maker | The person who can say yes and has the budget.
+
+## sl-offer | offer flip | An offer that's easy to accept
+People buy a result, and they fear four things: that it won't work, that it takes too long, that it's a lot of trouble, and that they'll look foolish. A good offer answers all four on one page.
+Change the parts in the demo. Lowering the fear often sells better than lowering the price.
+| Part | Weak | Strong |
+| Result | Marketing help | Twenty new bookings a month |
+| Proof | We're the best | Three clinics nearby, with phone numbers |
+| Time | Soon | First results in three weeks |
+| Effort | We'll need some input | One hour from you, on Monday |
+| Risk | No refunds | You pay the second half only if it works |
+| Next step | Let me know | Shall we start on Monday? |
+!w Never promise what you can't be sure of. A guarantee is a debt. Invented scarcity and false reviews are illegal in many countries, and people remember them.
+!! Write an offer in half an hour
+1. The result in one sentence with a number.
+2. What you do, in three points.
+3. What they have to do, honestly.
+4. The price, and what happens if it doesn't work.
+5. One question that can be answered with yes.
+% judgement | From practice. That people weigh losses more than gains is well supported.
+^ sv-price, ne-anchor
+? What if I offer three packages? | Usually good: small, middle, large. Many take the middle. More than four confuses.
+? What if I'm new and have no proof? | Offer a small paid trial, or show how you work on their own case.
+= Offer | Everything the customer gets and gives, on one page: result, price, time, risk.
+= Guarantee | A promise about what happens if the result fails. It moves the risk to the seller.
+
+## sl-object | objections | "Too expensive" and other sentences
+An objection is a question in a rude coat. "Too expensive" may mean: I don't see the value, I haven't got the budget, I can't decide this alone, or I don't trust you yet. Your first job is to find out which.
+Try the answers in the demo. Arguing loses even when you're right.
+- First: "I understand. Compared with what?"
+- Then: listen to the end, and one breath longer
+- Then: answer only that point
+- At last: "If we could solve that, would you want to go ahead?"
+$ "I need to think about it" | Of course. So that I can give you the right information: what are you still unsure about, the result, the price or the timing?
+$ After a final no | Thank you for being clear. May I ask what decided it? // I'd like to do better next time, and I won't try to change your mind.
+~ Always be closing. | Pressure wins one signature and loses the next three customers they would have told.
+% judgement | Craft knowledge. It works because it's polite and precise.
+^ ne-batna, sl-questions
+? What if it really is too expensive for them? | Make the job smaller, not the price. If you cut the price without cutting anything else, it was too high before.
+? What if they just disappear? | One friendly last message: "I'll close this for now. If it comes up again, write to me." A surprising number answer that one.
+= Objection | A reason against buying that the customer says aloud. A hidden one is worse.
+= Closing | The moment when you ask for the decision.

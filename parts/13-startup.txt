@@ -1,0 +1,58 @@
+# startup | Startups and investors | Startups and investors | Routes to wealth | routes
+A startup, in the strict sense, is a company built to grow very fast with other people's money. It's the route that newspapers love. It can create enormous wealth, and for the typical founder it creates a hard decade and a good story.
+
+## su-odds | ventureodds | What happens to a hundred funded companies
+Professional investors look at hundreds of firms and choose a few. Even so, almost two thirds of their deals return less than was put in, and fewer than 4 in 100 return ten times the money. Those few pay for all the others.
+An investor owns thirty of these tickets. __You own one.__ That's why advice from investors can be good for them and bad for you: they need you to try for the huge result, even if a quiet, solid company would make you wealthy.
+Draw a hundred companies in the demo, and then see what a founder keeps.
+~ Most startups fail, so failing is normal and harmless. | It's normal. It isn't harmless if you've put in your savings, your home and seven years without pay.
+% strong | Two studies of thousands of financings in the US agree on the shape. Smaller countries have fewer giant exits.
+@ Venture outcomes, Seth Levine | https://sethlevine.com/archives/2019/09/the-markets-are-great-but-venture-outcomes-havent-changed-much.html
+^ ow-power, lu-ergodic
+? What if I still want it? | Then go in with open eyes: pay yourself enough to live, keep your home out of it, set dates at which you check honestly.
+? What if my first one fails? | In one study of founders with investors, those who'd failed before did about as well as first-timers, at 23 and 22 percent. Those who'd already succeeded reached 34.
+= Exit | The moment when owners turn their shares into money, by a sale or on the stock market.
+= Startup | A young company built to grow very fast.
+= Return multiple | How many times the invested money came back.
+
+## su-dilute | dilution flip | The shrinking slice
+Every time investors come in, your share gets smaller and the cake, hopefully, larger. In American data the founders together hold about 56 percent after the first round and 36 after the second.
+Follow the slice through several rounds in the demo. Then change the sale price at the end. A founder with 60 percent of a company sold for 5 million gets more than one with 6 percent of a company sold for 40 million, and without having to pass through five boards.
+So "how much did they raise?" is the wrong question. Raising money is a debt of expectations and no prize.
+% strong | Ownership figures come from thousands of companies on one large platform.
+@ Founder ownership 2026, Carta | https://carta.com/data/founder-ownership-2026/
+^ ow-equity, su-need
+? What if a co-founder leaves after three months? | With vesting for founders, they take little with them. Without it, they own half of your company for ever. Agree on this on day one.
+? What if an investor offers a fantastic price? | Read the rest of the contract. Who gets money first, who can fire you, who can block a sale?
+= Cap table | The list of who owns how much of a company.
+= Funding round | A moment when a company sells new shares to investors for cash.
+= Valuation | The price put on the whole company in a round.
+
+## su-who | founderage | Who builds the fast-growing ones
+The picture of the student genius is wrong. A study of all American firms found that the founders of the one in a thousand fastest growing companies were 45 years old on average when they started. A fifty-year-old founder is 1.8 times as likely to build one as a thirty-year-old.
+What makes the difference is __experience in the same industry__. Three or more years of it double the odds.
+Move age and experience in the demo.
+For someone young that's good news: every year in a good job is part of the preparation. For someone older: it's not too late, it's about time.
+~ If you haven't made it by thirty, it's over. | The odds of a great company rise until about fifty.
+% strong | A very large dataset of American firms. Famous young founders exist. They're rare, and most of their companies peaked when the founders were older, too.
+@ Age of successful founders, Kellogg Insight | https://insight.kellogg.northwestern.edu/article/younger-older-tech-entrepreneurs
+^ rt-mix
+? What if I'm twenty and burning to start? | Start something small. You lose little and learn fast. Just don't bet the family home on beating the average.
+? What if I have experience but no energy for sixty hours a week? | Take a younger partner. Your knowledge and their time are a classic pair.
+= Industry experience | Years of real work in the field in which you start a company.
+
+## su-need | bootstrap flip | Do you need investors at all?
+Outside money makes sense when three things are true: the market is huge, the first to grow keeps it, and growth costs a lot before it pays. That's true for few ideas.
+Compare the two paths in the demo with the same idea. The funded one has a higher peak and a lower chance. The one without investors is slower, and it's yours.
+AI shifts this balance. Building needs fewer people and less money than before, and 36 percent of new American startups now have a single founder, up from 31 the year before.
+| Take money when | Stay alone when |
+| Speed decides who wins | Quality and service decide |
+| You must build something expensive first | You can sell from the first month |
+| A few hundred million is realistic | Five million would change your life |
+% mixed | The share of single founders is measured. Whether AI makes them more successful isn't known yet.
+@ Founder ownership 2026, Carta | https://carta.com/data/founder-ownership-2026/
+^ am-company, le-debt
+? What if I'm alone and doubt myself? | Find two people in the same situation and talk every week. You don't need a co-founder for that.
+? What if customers pay in advance? | That's the best investor. They want nothing but what you promised.
+= Co-founder | Someone who starts a company with you and shares ownership and risk.
+= Angel investor | A private person who puts their own money into young companies.

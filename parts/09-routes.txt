@@ -1,0 +1,67 @@
+# routes | Choosing a route | Choosing a route | Routes to wealth | routes
+There are only about seven ordinary routes to a million, and none is the best. They differ in odds, time, money needed, ceiling and in how they fail. This part puts them side by side, and the next five walk along each one.
+
+## rt-map | routemap wide | Seven routes side by side
+Choose what should be on the two axes. Then press a route to read how it usually fails, because that tells you more than its success stories.
+- Good pay plus steady investing: The highest odds, slow, and with a natural ceiling. Fails through spending, stopping and burnout.
+- A service business: Starts with little money. Fails through too few customers, or by becoming a job that never ends.
+- A product or software: Copies cost nothing. Fails because nobody finds it.
+- A funded startup: An enormous ceiling. Most return little to their founders.
+- An audience: Free to start, and most earn very little. Depends on platforms.
+- Property: Understandable and suitable for loans. Fails through debt, empty months and bad papers.
+- A trade or a bought business: Unfashionable, and often solid. Needs skill and local trust.
+Two things are missing here on purpose. __Trading__ isn't a route: about nine in ten individuals lose money at it. And __inheritance__ is one, but you can't work on it.
+% judgement | Odds, time and ceilings are rounded estimates from the studies in the next parts, and differ by country. The order is more reliable than the numbers.
+^ od-base, rt-mix
+? What if two routes attract me? | Look at what both need first. Selling, writing and one deep skill help on all seven.
+? What if my family wants the safe route? | It has the best odds, so they've got a point. Build the other one beside it, at small scale.
+? What if my route is out of fashion? | Often an advantage. Where everyone runs, prices and competition rise.
+= Route | In this guide, a typical way of earning and owning that has led many people to wealth.
+= Ceiling | How large something can become at best.
+
+## rt-fit | routefit flip | Which route suits you now?
+Answer eight questions about your situation, not your dreams. The demo sorts the routes by how well they fit __today__. In two years the answers will be different.
+Three things decide more than talent. How long can you go without income? How do you react to uncertainty at three in the morning? And do you prefer talking to people, making things, or solving problems alone?
+~ Be brave and jump. | Bravery doesn't pay the rent in month five. A route that you can hold for ten years beats a better one that you leave after one.
+% judgement | A conversation starter and not a psychological test. The weights can be argued with.
+^ rt-map, sv-first
+? What if the result surprises me? | Look at which answer caused it. Change this one and see. If it's a fact that you can change, that's your project.
+? What if I fit none? | Then begin with the skills part. Everything there raises the fit of every route.
+= Runway | How many months you can live or work before the money is gone.
+= Risk tolerance | How much uncertainty you can live with without making bad decisions.
+
+## rt-mix | mixroute | The usual path is a sequence
+Biographies are told as one leap. In reality, most people change routes two or three times, and each stage pays for the next one:
+- Job: Learn a trade and an industry at someone else's cost.
+- Service: Sell the skill directly. Learn what people really pay for.
+- Product or team: Turn the repeated part into something that others or machines can do.
+- Ownership: Put the surplus into broad funds, property or other businesses.
+Build your own sequence in the demo. It shows pay, risk and what you take along to the next stage. The surprise is how much the __early__ stages matter: founders with three or more years in the same industry were twice as likely to build one of the fastest growing firms.
+!! Draw your sequence
+1. Write the last stage first: what do you want to own in fifteen years?
+2. Ask which stage usually comes before it, and before that one, until you reach today.
+3. For each stage, write what you must __take with you__: a skill, savings, ten customers, a partner, a licence.
+4. Put a date on the end of the present stage.
+5. Look at it every January.
+% mixed | The advantage of industry experience is measured in a very large American study. That a staged path is the usual one is a reading of the evidence and not a measured fact.
+@ Age of successful founders, Kellogg Insight | https://insight.kellogg.northwestern.edu/article/younger-older-tech-entrepreneurs
+^ su-who, rm-stages
+? What if I'm impatient? | Shorten the stages, but don't skip what each one gives you. Someone who has never sold anything will learn it with a loan on their back.
+? What if a stage goes really well? | Stay. No law says that you must move on.
+? What if I'm forty-five and at stage one? | You bring twenty years of knowing people and how firms work. That's a stage already done.
+= Bootstrapping | Building a business from its own income, without outside investors.
+
+## rt-kill | failmodes flip | How each route dies
+Ask a pilot what makes them safe. They'll talk about accidents. Match each ending with its cause in the demo.
+The pattern is the same everywhere. Hardly anybody fails for lack of an idea. They run out of money, out of customers, out of energy, or out of trust among partners. All four give signs months ahead.
+!! A funeral in advance
+1. Imagine that it's two years from now and the plan has failed completely.
+2. Write the story of how it happened, in five minutes, without being polite.
+3. Mark the three causes that seem most likely.
+4. For each one, write the first small sign that you'd see.
+5. Decide now what you'll do when you see it.
+% mixed | Imagining the failure in advance is a tested technique that finds more risks. The causes are repeated in surveys of failed founders, where people judge themselves.
+^ ju-kill, ru-cash
+? What if I scare myself out of it? | Then you've saved two years. Usually, though, the list makes the plan smaller and better.
+? What if my partner refuses to do this? | A partner who can't talk about failure is one of the three most likely causes.
+= Pre-mortem | Imagining that a plan has already failed, and working out why.

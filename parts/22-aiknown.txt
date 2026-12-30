@@ -1,0 +1,84 @@
+# aiknown | AI today | What AI has already changed | AI and the future | future
+Before guessing, look at what has been measured. The figures here were read at the end of December 2026. In this field they age within months, so each one has its date.
+
+## ak-now | aistate flip | What can be measured
+Three things are true at once, and most headlines show only one of them.
+First: use is growing fast. About a quarter of American firms used AI in their business in December 2026, against 17 percent a year before. In the information industry it's more than half.
+Second: it does make work faster in many places. In the industries most exposed to AI, output per hour has risen 20 percent since late 2022, against 3 percent in the least exposed.
+Third: the feared wave of unemployment hasn't come so far. American unemployment stood at 4.0 percent, with no clear trace of AI in the total.
+| What | Measured | Date |
+| US firms using AI | about 25% | Dec 2026 |
+| In the information industry | 52.5% | Dec 2026 |
+| Productivity, most exposed industries | up 20% since late 2022 | Dec 2026 |
+| Tasks that users believe AI could do in their job | 44%, up from 36% in April | Dec 2026 |
+| Share of income going to workers | falling since 2025 | Dec 2026 |
+~ AI changes nothing. AI changes everything. | It changes some tasks a lot, already. For whole economies the effect is still small and growing.
+% mixed | Good data, but mostly from the United States, and partly from a company that sells AI. Exposed industries may have grown for other reasons as well.
+@! Anthropic Economic Index, Dec 2026 | https://www.anthropic.com/research/economic-index-december-2026-report
+@! Yale Budget Lab on firms using AI, Dec 2026 | https://budgetlab.yale.edu/research/rapid-adoption-ai-firms
+^ ak-tasks, af-three
+? What if my country isn't in these figures? | Look at your trade, not your country. Work that travels through a screen is affected everywhere at the same time.
+? What if I read this a year from now? | Then look the figures up again. The sources are linked, and the direction matters more than the digit.
+= Generative AI | Programs that produce text, pictures, sound or code from a description.
+= AI agent | An AI system that carries out several steps by itself, uses tools and reports back.
+= Exposure | How much of a job consists of tasks that AI can already do, or could soon do.
+= Productivity | What is produced per hour of work.
+
+## ak-tasks | tasksplit | Jobs are bundles of tasks
+"Will AI replace accountants?" is the wrong question. An accountant enters figures, checks, explains, calms people down, signs and is liable. The machine takes some of these, helps with others and leaves a few alone.
+What happens to your pay depends on which part it takes. If it takes the dull part, your hour is worth more, because you spend it on what's rare. If it takes the rare part, everyone can suddenly do your job, and the price falls.
+Take your own job apart in the demo.
+| The machine takes | Effect on you | Example |
+| The dull part | More valuable | A nurse without paperwork |
+| The rare part | Cheaper | Translating simple texts |
+| Everything | Gone | Typing from recordings |
+| Nothing | Prices rise around you | Electrician, midwife |
+!! Take your job apart
+1. Write down everything you did last week, in ten to fifteen lines.
+2. Mark each: the machine does it alone, does it with me, or can't.
+3. Mark which ones you're really paid for.
+4. If those are in the first group, act this year.
+5. Move two hours a week from the first group to the third.
+% mixed | Experts agree on thinking in tasks. Which task falls next, nobody knows for certain.
+^ ea-stack, am-keep, od-levers
+? What if my whole job can be done by a machine? | Then your experience is your capital, not your keystrokes: you know what goes wrong, what customers mean and which result is right. Look for the job next door that needs exactly that.
+? What if my boss doesn't know yet what's possible? | Then you've found your next project. Be the one who introduces it, with a check at the end.
+= Task | One piece of a job. AI replaces tasks, seldom whole jobs.
+= Augmentation | Technology that makes a person more productive.
+= Substitution | Technology that does a task instead of a person.
+
+## ak-young | youngold | The ladder is losing its lowest rungs
+The clearest trace so far concerns beginners. In American pay data up to June 2026, employment of 22 to 25 year olds in the most exposed jobs was 19 percent below that of their peers in other jobs. A year earlier it had been 15. For older people in the same jobs there was no such fall.
+It happens through hiring and not through dismissals. It shows up where AI does the task alone, and not where it helps. The pay of those who have a job has hardly changed.
+The usual first job was to do simple things under supervision and learn on the side. When the simple things go, the learning goes too. So you have to bring what the first job used to teach.
+!! Build your own first rung
+1. Do three complete pieces of work for real people, however small.
+2. Show how you checked them: what was wrong, what you corrected.
+3. Learn one trade's rules in depth: hospital, building, farming, law.
+4. Use AI openly and say where. Whoever hires you wants to see judgement.
+5. Ask people, not portals. Smaller firms hire beginners without an advert.
+>> The five largest IT service companies together shrank by 7,389 people in the financial year to March 2026, while the industry association still counted 1.35 lakh new jobs in the whole sector. The largest of them hired about 25,000 beginners, against more than 40,000 in earlier years.
+% mixed | Careful data from a large payroll company, still not the whole economy. Interest rates and overhiring in 2021 play a part, and researchers disagree about how large it is.
+@! Stanford: Canaries in the coal mine, Aug 2026 | https://digitaleconomy.stanford.edu/app/uploads/2026/08/Canaries_August2026.pdf
+@! Indian IT headcounts, financial year 2026 | https://www.newkerala.com/news/a/top-it-firms-hiring-turns-negative-as-headcount-532.htm
+^ ea-stack, nw-ask, ln-map
+? What if I'm still studying? | Then the certificate alone is worth less, and the three real pieces of work are worth more. You have time for both.
+? What if I wait until it settles? | Nobody knows when it will. Work that needs hands, trust or a licence bridges the time well.
+? What if I'm fifty? | So far, experience is what's protecting people. Pair it with the new tools before the young ones acquire yours.
+= Entry-level job | A first job for people without experience.
+
+## ak-pace | pace | How fast it's moving
+One way of measuring: how long would a person need for a task that an AI finishes successfully half of the time? In March 2025 it was about one hour. In November 2026 the best public system reached up to 27. Lately the figure has doubled in about three and a half months.
+At the same time, the price is collapsing. For the same quality, it falls by roughly half every quarter.
+Be careful with both. "Half of the time" isn't good enough for bookkeeping. And the test uses clear, checkable tasks. Real work is seldom clear.
+Look in the demo at what happens if the doubling goes on, slows down or stops.
+!w Nobody can draw this line into the future with certainty. Curves like this have often gone on longer than doubters believed, and all of them end at some point.
+% mixed | The measurements are serious. The line to the right of today is a guess.
+@! METR capability update, 20 Nov 2026 | https://metr.org/blog/2026-11-20-q4-2026-capability-update/
+@! Falling AI prices, Epoch figures via The Decoder | https://the-decoder.com/ai-performance-costs-are-falling-faster-than-those-of-any-previous-technology/
+^ af-likely, am-company
+? What if it's all a bubble? | Shares can crash and the technology can stay. That's how it went with railways and the internet.
+? What if it goes faster than I can learn? | Then learn what's slow: a field, people, judgement. The tools are getting easier, not harder.
+= Time horizon | How long a task may be for a person while an AI still completes it, usually at a success rate of one half.
+= Benchmark | A fixed test used to compare systems.
+= Exponential growth | Growth by the same factor in each period. It looks harmless for a long time, and then suddenly it doesn't.

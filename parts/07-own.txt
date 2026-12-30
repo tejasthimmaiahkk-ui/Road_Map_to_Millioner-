@@ -1,0 +1,81 @@
+# own | Ownership | Ownership | Earning and owning | engine
+A salary pays for hours. Ownership pays for results, also when you sleep, are ill or have stopped. Almost everyone who becomes wealthy at some point changes from only selling hours to owning a piece of something.
+
+## ow-hours | hoursown | Hours stop when you stop
+There are about 2,000 working hours in a year. Whatever your rate, that's the ceiling for selling time. A piece of a business, a program, a book, a building or a share has no such ceiling, and no floor either.
+The demo lets two people run side by side. One sells every hour. The other sells most hours and puts the rest into building things that go on earning. For years the second one looks poorer.
+You don't have to choose one of them. The common path is: sell hours to learn a trade and to pay for food, use the savings and evenings to own something small, and shift the weight as it grows.
+~ Real wealth means quitting your job. | A job funds the ownership. Founders who kept theirs at the start were a third less likely to fail.
+% strong | That top incomes come mostly from owning a business, and that time is limited, is well supported. Which owned thing will pay isn't predictable.
+@ Hybrid entrepreneurs, study summarised by Inc. | https://www.inc.com/jessica-stillman/should-you-quit-your-day-job-study-says-no.html
+^ sv-first, ow-build
+? What if I like my job and want no business? | Then own shares of other people's businesses through a broad fund. It's the quietest form of ownership.
+? What if I have no evenings? | One hour on Saturday morning, for fifty weeks, is more than most people ever give it.
+= Equity | A share in the ownership of something.
+= Royalty | A payment each time something you made is used or sold.
+= Residual income | Money that continues after the work is done, usually with some upkeep.
+
+## ow-top | whoown flip | What the wealthy hold
+Guess before you look: how many families in the lower half own a private business, and how many in the top tenth? Then see what is inside the wealth of each group.
+A study that linked 11 million American firms with their owners' tax records found something surprising. The typical top earner isn't an idle heir who lives on shares. It's a working-age owner of a mid-sized, often boring firm: a clinic, a dealership, a consultancy, a wholesaler. When such an owner retires or dies, profits fall by about three quarters. So most of that income was their __skill in a business they owned__.
+That's good news, and a warning. Skill plus ownership is a route that you can learn. And a business that depends on you completely is hard to sell.
+~ The rich live on inherited shares. | At the very top some do. Among the top one percent of earners, working owners of ordinary firms are more typical.
+% strong | Tax data for a whole country. It shows America before 2015. Other countries have more family groups and more inherited wealth.
+@ Capitalists in the twenty-first century, Smith and others | https://www.nber.org/papers/w25442
+@ Survey of Consumer Finances 2025, Federal Reserve | https://www.federalreserve.gov/publications/files/scf26.pdf
+^ pt-buy, ru-delegate
+? What if I have no business idea? | Most of these owners had none either. They worked in a trade for years, saw how it ran, and started or bought one.
+? What if I can't stand business? | High pay plus steady investing also gets many people there. It takes longer and is calmer.
+= Pass-through business | A firm whose profit is taxed as the owner's own income. Most small firms are like that.
+
+## ow-equity | vesting | A piece of the company you work for
+Some employers pay partly in shares or options. It sounds like a lottery ticket, and often is one. Three things decide what it's worth: how much of the company you really own at the end, what the company sells for, and what happens in between.
+Each new round of investors makes your piece smaller. Founders themselves hold about 56 percent together after a first round and 36 percent after the next one. And most young companies never sell for a good price.
+Put an offer into the demo. Then look at the middle case and not the best one.
+| Ask before you sign | Why |
+| How many shares are there in total? | "10,000 options" says nothing without it |
+| What do I pay to use them, and until when? | Some must be bought within weeks after you leave |
+| Who gets paid first in a sale? | Investors often do, before you |
+| When does it vest? | Leaving after eleven months can mean zero |
+~ Take less pay for more equity, that's how people get rich. | It worked for a few early people at a few firms. Count the shares as zero when you compare salaries, and be happy if they aren't.
+% strong | Ownership numbers come from thousands of American startups. The chances of a good sale come from broader studies of venture deals.
+@ Founder ownership 2026, Carta | https://carta.com/data/founder-ownership-2026/
+^ su-dilute, su-odds
+? What if the firm is already on the stock market? | Then the shares are nearly money. Sell a part regularly, so that your job and your savings don't hang on the same company.
+? What if I can choose more pay or more shares? | Take enough pay to live and save. Take shares only with what you could lose without pain.
+= Stock option | The right to buy shares later at a price fixed today.
+= Dilution | Your share gets smaller because new shares are given to others.
+= Cliff | The first date at which any shares become yours, often after one year.
+= Liquidation preference | The right of some investors to get their money back first when a company is sold.
+
+## ow-power | powerlaw flip | A few winners carry everything
+Since 1926, about 29,000 different shares have been traded in America. Only 3.7 percent of them made all the wealth above a safe deposit. Forty-six companies made half of it. The middle share, over its life, __lost__ money.
+Businesses, books, apps, songs and startups look the same: a few enormous results and a long flat tail.
+In the demo, you own some shares out of a hundred. Watch your chance of holding the big winners when you hold 1, 5, 20 or all of them.
+Two different strategies follow, and it's important not to mix them:
+- For your savings: Own everything, cheaply, so that the winners are always inside.
+- For your work: You can't own everything. Try several small things, stop the weak ones early, and give the one that takes off all you have.
+% strong | A complete record of American shares over a hundred years. Similar patterns show up in other countries and in venture capital.
+@ Wealth creation by shares 1926 to 2025, summary | https://www.ifa.com/articles/stock_market_concentration_accelerated_-_here_what_data_shows
+^ iv-index, lu-surface
+? What if I'm sure about one company? | Somebody equally clever is sure of the opposite, and sells it to you. Keep it small.
+? What if I miss the few winners? | With a broad fund you can't miss them. That's its whole point.
+= Skewness | A lopsided distribution in which a few huge results pull the average above the middle.
+= Index fund | A fund that holds a whole market at low cost and doesn't try to pick.
+
+## ow-build | assettest | Small things you can own
+Ownership doesn't begin with a factory. Sort the cards: which of these go on earning, which are only a job in disguise, and which cost you money while you call them an investment?
+The test has three questions. Does it bring in money when I do nothing for a month? Could I sell it to someone else? Does it get better or worse with time?
+A small asset that passes all three is worth more than an impressive one that passes none.
+!! Build your first small asset
+1. List what you explain or do again and again.
+2. Turn one of them into something that works without you: a template, a course, a tool, a guide, a list of customers who agreed to hear from you, a machine that you rent out.
+3. Give it to five people for free and watch them use it.
+4. Fix what confused them. Then ask ten people for money.
+5. Spend one hour a week on it for three months, then decide: stop, keep or grow.
+% judgement | The three questions are practical and not from a study.
+^ pr-choose, le-margin
+? What if it earns only a little? | A tiny thing that sells without you is proof. The next one will be larger, and you know how.
+? What if AI can make the same in a minute? | Then the thing itself isn't the asset. The audience, the trust, the data or the customer relation is.
+= Intellectual property | Something you made with your mind that the law lets you own: a text, a program, a brand, an invention.
+= Mailing list | People who agreed to get messages from you. You own the contact, which you don't on a social platform.

@@ -1,0 +1,85 @@
+# learn | Learning | Learning faster than the world changes | Learning | skills
+Employers in a large survey expect almost four in ten core skills to change by 2030. Nobody knows which. So the safest skill is the one that makes new skills.
+
+## ln-map | skillmap | What's worth learning
+Not everything that's interesting is worth money, and not everything that's worth money lasts. Look for skills with four marks: rare, useful to someone who pays, compatible with what you already know, and slow to age.
+Weigh your list in the demo. Skills that sit on top of others, like selling, writing or judging, gain value from every tool that comes.
+| Layer | Examples | Ages |
+| Tools | A certain program, a certain machine | In 2 to 5 years |
+| Craft | Accounting, wiring, statistics, nursing | In 10 to 20 years |
+| People and judgement | Selling, leading, deciding, writing clearly | Hardly |
+| Ground | Health, attention, reliability, reading | Never |
+!! Choose your next skill
+1. Read twenty job adverts or orders you'd like to have in three years.
+2. Count which skills keep coming up.
+3. Cross out those that a machine already does well for almost nothing.
+4. Of the rest, take the one that makes your present skill worth more.
+5. Give it 90 days and a visible result.
+% forecast | The survey asks over a thousand large employers what they expect. Expectations are not facts.
+@ World Economic Forum: Future of Jobs 2025 | https://weforum.org/publications/the-future-of-jobs-report-2025/digest/
+^ ea-stack, am-keep
+? What if I learn the wrong thing? | Three months and something you can show. Rarely wasted, since skills combine in ways nobody plans.
+? What if I'm too old for this? | You learn a little more slowly and connect a lot more quickly. Founders of the fastest growing firms were 45 on average.
+= Half-life of a skill | The time after which half of what you learned is no longer useful.
+= Meta-skill | A skill that makes other skills easier to learn or more valuable.
+
+## ln-recall | forgetting flip | Close the book
+Reading it again feels like learning, and hardly is. What works is uncomfortable: close the book and pull it out of your head. Then again after a day, a week and a month.
+Researchers have compared study methods across hundreds of experiments. Spreading practice over time and testing yourself come out on top. Underlining and re-reading are near the bottom.
+Watch the curves in the demo. Four short recalls beat one long evening.
+| Method | Effect | In words |
+| Spread over days | 0.85 | Large |
+| Testing yourself | 0.74 | Large |
+| Reading again | 0.47 | Middling |
+| Underlining | 0.44 | Middling |
+!! Learn a chapter so that it stays
+1. Read it once, without a pen.
+2. Close it. Write down what you remember, for five minutes.
+3. Open it and fill the gaps in another colour.
+4. Turn the gaps into questions.
+5. Answer them tomorrow, in a week and in a month.
+~ I have a visual learning style. | Tests of learning styles have found no gain from matching the lesson to the style. Recall and spacing help everyone.
+% strong | Large reviews across ages and subjects.
+@ Donoghue and Hattie: learning techniques compared | https://www.frontiersin.org/articles/10.3389/feduc.2021.581216/full
+^ sp-clear, sy-week
+? What if I let AI sum up everything? | You'll have a good summary and an empty head. Ask it to question you instead.
+? What if I remember nothing at first? | Good. The effort of searching is what makes it stick.
+= Recall practice | Pulling something out of memory without looking. The strongest cheap way to learn.
+= Spacing | Spreading practice over days and weeks.
+
+## ln-practice | practice | Ten thousand hours of what?
+The famous rule says that ten thousand hours make a master. A review of 88 studies asked how much of the difference between people is explained by practice. In games it was 26 percent, in music 21, in sport 18, in education 4, in professions below 1.
+That doesn't mean that practice is useless. It means that in messy fields, hours alone don't count. What counts is whether you get quick and honest feedback, whether you work at the edge of what you can do, and whether you're in the right game.
+!! One hour that counts
+1. Pick one small part you're bad at. Not "selling", but "the first sentence on the phone".
+2. Do it ten times in a row.
+3. After each one: what was off? Record it, or ask someone.
+4. Change one thing.
+5. Stop when you get sloppy.
+- Quick feedback: sales calls, cooking, code, design tests. Practice pays fast.
+- Slow feedback: hiring, investing, strategy. Keep written forecasts, or you'll only practise your mistakes.
+% strong | The review is careful. What counts as practice differs between the studies.
+@ Macnamara and others: practice and performance | https://pubmed.ncbi.nlm.nih.gov/24986855/
+^ ju-calib, lu-talent
+? What if I have no talent? | Then combine two things you're decent at. Being in the best tenth of two fields is easier than being in the best thousandth of one.
+? What if I don't have anyone to give me feedback? | Compare with a model: rebuild something excellent from memory, then look at the differences.
+= Deliberate practice | Working on one weakness, with full attention and feedback, at the edge of what you can do.
+= Feedback loop | The time from an action to learning whether it was right. The shorter, the faster you learn.
+
+## ln-focus | focus | Two hours nobody can take from you
+Your calendar says eight hours. Take out messages, meetings and the time you need to find your way back, and two or three remain. Whoever protects those two hours has a second career's worth of progress in ten years.
+See in the demo what each interruption costs. The interruption itself is short. The way back is long.
+!! Build the block
+1. The same time each day, best in your clearest hours.
+2. The phone in another room. Really in another room.
+3. One task, chosen the evening before, small enough to finish.
+4. When something else comes to mind, write it on paper and go on.
+5. Stop after 90 to 120 minutes. Walk.
+$ To colleagues | From 8 to 10 I'm working without messages. If something is burning, please call. Everything else I'll answer by 11.
+~ I'm good at multitasking. | Almost everyone switches, and pays with time and mistakes. Those who do it most are often the worst at it.
+% mixed | That switching costs time is certain. How many minutes depends on the task. The numbers in the demo are an example.
+^ am-keep, co-health
+? What if I have small children, or two jobs? | Then thirty minutes, four times a week, before the others wake up. It adds up to over a hundred hours a year.
+? What if my job is answering messages? | Then batch them: three fixed times a day, and tell people when.
+= Focus block | A protected stretch of time for one demanding task.
+= Attention residue | The part of your mind that's still with the last task after you've switched.

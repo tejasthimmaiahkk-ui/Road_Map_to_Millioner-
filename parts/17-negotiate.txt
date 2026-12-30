@@ -1,0 +1,78 @@
+# negotiate | Negotiating | Negotiating | Negotiating | skills
+A single talk about pay or price can be worth a year of saving. Few people prepare for it, and even fewer ask. Most of the work is done before anyone sits down.
+
+## ne-batna | batna | Your best alternative
+What do you do if this talk fails? Your answer to that is your power. Someone with a second offer speaks calmly. Someone who needs this deal by Friday doesn't, and the other side can hear it.
+Negotiators call it the best alternative to an agreement. Move both sides' alternatives in the demo and watch the space for a deal open, shrink and vanish.
+!! Prepare in twenty minutes
+1. Write down what you'll do if there's no deal. Make it real: a second offer, another supplier, staying where you are.
+2. From that, set your limit. Below it you leave.
+3. Write down what you'd be delighted with. Start near there.
+4. Do the same for the other side. What will they do without you?
+5. Improve your alternative before the talk. That's worth more than any clever sentence.
+% strong | The logic is certain, and many experiments show that better alternatives bring better results.
+^ ru-cash, ne-anchor
+? What if I have no alternative? | Then don't bluff. Ask for time, for smaller things, or for a review in six months, and spend those months building an alternative.
+? What if they ask for my limit? | "I'd rather find out what works for both of us. What range did you have in mind?"
+= Best alternative | What you'll do if there's no deal. Often shortened to BATNA.
+= Walk-away point | The worst deal that's still better than your alternative.
+= Zone of agreement | The space between both sides' limits. If there's none, no trick will create a deal.
+
+## ne-anchor | anchor | The first number
+The first number in a talk pulls all the others towards it, even when both sides know better. So if you know the market, name yours first, a little higher than you expect and with a reason. If you don't know it, ask first.
+An exact number works better than a round one. 47,500 sounds calculated. 50,000 sounds like a wish.
+And one sentence makes any number stronger: "because".
+- If they start absurdly low: say so kindly and put your own number on the table at once. Don't discuss theirs.
+- After you've named it: stop talking. The next word costs you money.
+- When you give way: in small steps that get smaller, and only for something in return
+~ Never make the first offer. | If you know the market, the first offer usually helps. If you don't, let them start.
+% mixed | Anchoring is one of the best tested effects in psychology. In real deals it's weaker when both sides are well prepared.
+^ sv-price, od-base
+? What if my first number scares them away? | With a reason and a question it rarely does: "I was thinking of 47,500, because of [reason]. How does that compare with your plan?"
+? What if they say "That's our final offer"? | "Thank you. If the number is fixed, let's look at the rest." Then talk about time, title, training, payment dates.
+= Anchor | The first number in a talk, which pulls the later ones towards it.
+
+## ne-salary | salarytalk | The talk about pay
+In an American survey, about one worker in three had asked for more than the first offer in their last job. Of those who asked, 28 percent got what they wanted and 38 percent got something in between. About a third got only the first offer.
+A raise is repeated every month, and every later raise is added on top. Look at what one conversation becomes in twenty years.
+| Moment | Your position |
+| After the offer, before you sign | The strongest there is |
+| After a success others noticed | Strong |
+| When you take on new duties | Strong |
+| At the yearly review | Often too late, the budgets are set. Speak three months before. |
+| When you're angry | Wait a week |
+$ After a job offer | Thank you, I'd really like to join. // Based on [two facts about your value] and what comparable roles pay, I was expecting [number]. Is there room to get closer to that?
+$ Asking for a raise | In the last twelve months I [result with a number] and took over [duty]. // Comparable roles are at [range]. I'd like to move to [number]. What would it take, and by when?
+!! Before the talk
+1. Collect three numbers for comparable roles, from people as well as from websites.
+2. List five results, each with a figure.
+3. Practise your sentence aloud until it sounds boring.
+4. Decide what else you'd take: days at home, training, title, a review date in writing.
+5. Get a second offer if you can.
+% mixed | A survey, not an experiment. People who ask may also be stronger candidates.
+>> Where the offer is a total "cost to company", ask how much arrives in your account each month and which part is only paid if targets are met. A written offer usually comes before a long notice period, so keep talking to both sides politely until you've joined.
+@ Pew Research Center: asking for higher pay, 2023 | https://www.pewresearch.org/short-reads/2023/04/05/when-negotiating-starting-salaries-most-us-women-and-men-dont-ask-for-higher-pay/
+^ ea-ladder, ne-batna
+? What if they ask what I earn now? | "I'd rather talk about what this role is worth." In some countries they aren't allowed to ask.
+? What if they say there's no budget? | "I understand. What would have to happen for it to be there in six months? May we write that down?"
+? What if it's my first job? | Ask for one thing, politely, once. Often there's a little room, and you've practised.
+= Total pay | Salary plus bonus, shares, insurance and everything else, counted for a year.
+
+## ne-trade | trade flip | Make the cake bigger
+If you only talk about price, every coin you win is one they lose. As soon as there are four or five subjects, both can win, because they don't care about the same things equally.
+You need the money this month. They need the work by the fair. So they pay early and you deliver early. Neither gave up anything that mattered.
+Trade points in the demo. Splitting everything down the middle is a lazy deal: both sides lose.
+!! Find the trades
+1. List everything that can be moved: price, amount, dates, payment, risk, credit, exclusivity.
+2. Rank it for you. Guess their ranking.
+3. Ask: "Which of these matters most to you?" People will tell you.
+4. Offer something cheap for you and dear to them, and name what you want in return.
+5. Say "if" before you say "then": "If you can pay half in advance, then I can start on Monday."
+~ Win-win is for weak people. | In a deal you'll repeat, the other side's satisfaction is part of your income.
+% strong | Shown in many experiments with several subjects on the table.
+^ sl-object, nw-give
+? What if they lie? | Ask questions you know the answer to. Put into the contract what happens if a claim turns out false.
+? What if I'm dealing with a giant company? | You won't move their standard contract much. Move the scope, the dates and the payment terms.
+? What if a machine negotiates for the other side? | It will be patient and polite, and will know the averages. Your facts and your alternative count more than charm then.
+= Trade-off | Giving up something that matters little to you for something that matters more.
+= Payment terms | When and how money is paid. Often worth as much as the price.

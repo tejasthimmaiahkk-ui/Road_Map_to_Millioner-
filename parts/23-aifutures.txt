@@ -1,0 +1,71 @@
+# aifutures | Likely futures | The next ten years | AI and the future | future
+Nobody knows the future, and those who sound sure are selling something. What helps is a small number of futures with odds, a look at who gains in each, and signs that tell you which one is arriving.
+
+## af-three | threefut wide | Three futures with odds
+Between October 2025 and February 2026, a research institute asked 69 economists, along with AI specialists and proven forecasters. They were given three futures for 2030 and asked how likely each is. On average, the economists saw the middle one as most likely, at 47 percent.
+Choose one in the demo and look at growth, work and wealth. Two things stand out: even in the fast future, growth doesn't explode. And in all three, the share that belongs to the top tenth rises.
+| | Slow | Middle | Fast |
+| Odds, economists | 39% | 47% | 14% |
+| What AI can do by 2030 | Good helper, needs guidance | Finishes tasks of several days in software, runs parts of a laboratory | Beats people at most mental work, runs companies |
+| What it means for work | Tools change, jobs stay | Many jobs rebuilt, first rungs missing | Pay for mental work comes under pressure |
+| What gains in value | Skill with tools | Judgement, trust, customers, owning | Owning, scarce things, human closeness |
+~ In five years nobody will have a job. | In the economists' forecasts, the share of adults who work or look for work in the US falls from 62.6 to about 61 percent by 2030, and to about 59 in the fast future. That's painful and it isn't the end of work.
+% forecast | Opinions of experts, asked carefully. Economists have often been wrong about technology, in both directions, and most of these figures are about the United States.
+@! Forecasting Research Institute: economic effects of AI | https://forecastingresearch.org/research/economic-effects-of-ai
+@! The same study, summarised by its authors | https://forecastingresearch.substack.com/p/forecasting-the-economic-effects-of-ai
+^ am-robust, rk-ruin
+? What if none of the three comes true? | Very possible. Wars, laws, energy or a discovery could change everything. That's why the plan in the next part is built so that it survives several futures.
+? What if AI becomes dangerous to people in general? | Serious researchers discuss that, and it's beyond a money guide. For your own plan: health, friends, useful skills and low debt are good in every bad case too.
+= Scenario | A possible future, described so that you can plan for it. Not a prediction.
+= Labour participation | The share of adults who work or are looking for work.
+= Artificial general intelligence | A system that can do almost all mental work as well as people. There's no agreed definition and no agreed date.
+
+## af-likely | timeline | The most likely path
+If you had to bet on one story, it would be roughly this, taken from the middle future and from what's already visible. Every line is a guess with a direction.
+| When | Probably | For you |
+| 2027 | Agents do several steps alone in offices. Fewer beginners are hired. | Learn to brief and check them |
+| 2028 to 2029 | Small teams do what departments did. Prices for standard work fall. | Stop selling hours, sell results |
+| 2030 | Most mental work is done with AI. Trust, access and responsibility are scarce. | Own something, know people, answer for something |
+| 2030 to 2035 | Robots become useful outside factories, slowly and unevenly | Trades stay strong for a long time |
+| After that | Nobody can say anything serious | Stay flexible |
+When will machines manage nearly all mental work? A large public forecasting site said September 2030 in the middle, with half of the estimates between 2028 and 2036. Researchers in an earlier survey said 2042. The distance between the two is the honest answer.
+Move the pace in the demo. The order hardly changes, only the dates.
+% forecast | A synthesis of the forecasts above, with judgement added. Treat it as a working assumption and rewrite it every January.
+@! AGI forecasts collected | https://agitracker.io/data/agi-timeline-predictions/
+^ ak-pace, am-work, sy-review
+? What if it comes sooner? | Then owning matters more and wages matter less. The steps are the same, only more urgent.
+? What if it takes twenty years? | Then you've become good at your trade, know people, have savings and own shares in many firms. Hardly a loss.
+= Forecast | A statement about the future with a probability, which can be checked later.
+
+## af-signs | signs | Signs that show which future is coming
+You don't have to believe any prophet. You can watch. Six signs, each of which you can check in ten minutes a quarter.
+| Sign | Slow future | Fast future |
+| Adverts for beginners in your field | Come back | Go on falling |
+| Do firms let AI act without a check? | Rarely | For money and contracts |
+| Prices for standard work | Fall a little | Fall by nine tenths |
+| Unemployment among graduates | Normal | Clearly above the rest |
+| Growth in rich countries | About 2% | Above 3% for several years |
+| Robots in ordinary workplaces | Demonstrations | Rented by small firms |
+!! A quarterly look, one hour
+1. Look up the six signs. Note a date and one sentence for each.
+2. Move your own odds for the three futures by a few points. Not by fifty.
+3. Ask: which step in my plan would be wrong if this goes on?
+4. Change at most one thing.
+% judgement | Which signs matter is a selection, built on the futures described above.
+^ ju-calib, sy-review
+? What if the news shouts something different every week? | That's what it's for. A quarter is the right rhythm for you.
+? What if the signs contradict each other? | Then you're probably in the middle future. It's the likeliest anyway.
+= Leading indicator | A sign that changes before the thing you're interested in.
+
+## af-capital | capshare | Why owning gains weight
+Income has two sources: work, and things that are owned. If machines do more of the work, more of the income flows to whoever owns the machines, the land, the data, the brands. In the US, the workers' share has been falling since 2025.
+The economists asked in the study above expect the richest tenth of Americans to hold 73 percent of wealth in 2030 and 75 in 2050, up from 71. In the fast future it would be 80.
+What follows for you: a part of your income should become ownership, early and regularly, even if it's small. You can own a slice of the winners without knowing who they'll be.
+Move the workers' share in the demo and see what it does to a person who owns nothing, and to one who owns a little.
+!w This isn't a tip to buy AI shares. Those who built railways and airlines changed the world and lost their investors fortunes. Being right about a technology doesn't mean earning money from it.
+% forecast | That the workers' share falls in a world with powerful AI is what most models say. How far depends on politics and on how much new work appears.
+^ ow-hours, iv-index, le-four
+? What if the state shares it out? | Possible: taxes, citizens' dividends, new laws. It would be nice. Don't plan on it.
+? What if I have nothing to invest? | Shares in a small firm of your own, a customer list, a reputation, a course: things you build are owned too.
+= Capital income | Income from things you own: interest, dividends, rent, profits.
+= Labour share | The part of a country's income that goes to workers as pay.

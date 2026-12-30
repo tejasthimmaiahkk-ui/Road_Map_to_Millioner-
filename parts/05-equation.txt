@@ -1,0 +1,77 @@
+# equation | The wealth equation | The wealth equation | How wealth grows | engine
+Every honest route to wealth is a version of one line: earn, keep a part, let it grow, and wait. There are only four dials. The skill lies in knowing which one matters __now__, because it changes on the way.
+
+## eq-four | dials | Four dials and no fifth
+**Wealth = (what you earn − what you spend) × growth × time.** Everything you'll ever read about money turns one of these four.
+- Earn: Has no upper limit, and is hard to change in a month.
+- Spend: Changes at once, and can't go below what a decent life costs.
+- Growth: You choose the kind of thing you own. The result isn't yours to choose.
+- Time: Runs by itself. You can only start and not interrupt.
+Turn the dials and see how they multiply. When one of them stands at zero, the others are worthless: a high income that is spent, savings that never grow, a great investment sold after a year.
+~ There must be a trick that rich people hide. | There's no fifth dial. Leverage, taxes and businesses all work through one of these four.
+% strong | This is arithmetic. What people argue about is how far each dial can really be turned.
+^ od-levers, eq-when
+? What if I hate budgets? | Then automate: the part you keep leaves on payday, and you spend the rest without counting.
+? What if I have irregular income? | Pay yourself a fixed wage from a separate account, and keep a share of each good month.
+? What if inflation eats everything? | It eats cash. Pay rises, businesses, shares and property usually move with prices over the years, though not every year.
+= Saving rate | The share of your income that you don't spend.
+= Compounding | Growth on earlier growth.
+
+## eq-when | dialshift flip | Which dial matters now
+At the start, growth hardly matters. With 1,000 saved, a brilliant ten percent brings you 100. A better job brings thousands. At the end, it's the other way round: with a million, one percent more or less is 10,000 a year, and a pay rise hardly shows.
+So there are three seasons:
+- Season one, earning: Until your savings equal about one year of pay. Put your energy into skill, pay and customers.
+- Season two, keeping: From one to about seven years of pay. Hold spending still while income rises. Own more.
+- Season three, protecting: Above that. Growth does most of the work. Avoid the big mistakes.
+Most people do it backwards. They study shares with 500 in the account, and when they have half a million, they stop thinking about it.
+% strong | Arithmetic. Where exactly one season ends depends on your numbers, and the demo calculates it.
+^ rm-stages
+? What if I'm in season one and love investing? | Learn it with small sums, one evening a month. The other evenings belong to your income.
+? What if I'm in season two and my friends spend more? | They look richer now. In ten years it's the reverse, if you hold on.
+? What if I get stuck between seasons? | Usually spending grew with income. Compare what you spent two years ago.
+= Lifestyle creep | Spending that rises quietly with every pay rise.
+
+## eq-cross | crossover | The day money earns more than you save
+For years you do all the work: each month you add, and growth is a small tip. Then the tip becomes as large as what you add. From this day on, a second person works for you, and gets stronger every year.
+The demo finds that year. Move the savings and watch how little the crossover depends on them: it depends on the __growth rate__ and on __time__. At 5 percent it comes after about 14 years, at 7 after about 10.
+This explains why so many stop too early. The first ten years feel useless. They build the engine, and the last ten years drive.
+~ You need a large sum before it's worth beginning. | The crossover comes after the same number of years for a small saver as for a large one. The clock starts with the first payment.
+% strong | Mathematics with a smooth growth rate. Real growth jumps, so the real day comes earlier or later.
+? What if I can only wait ten years? | Then growth gives you little, and nearly all of it must come from earning and owning a business. Be honest about that.
+? What if I stop paying in at the crossover? | Then growth continues alone, and more slowly. Many people call this "coasting" and take an easier job.
+= Crossover | The point at which growth in a year equals what you add in a year.
+= Doubling time | Divide 72 by the growth rate in percent. At 6 percent, money doubles in about 12 years.
+
+## eq-gap | gap flip | Spending has a floor, earning has no ceiling
+Two people want to widen the gap between income and spending. One cuts, the other earns more. Cutting works at once and has a hard end: you must eat and live somewhere. Earning more is slow to begin, and has no end that you'd ever reach.
+So do both, in this order. Cut once, the big things: rent, car, loans, habits that you don't even enjoy. That's one weekend. Then leave it alone and put your thinking into income.
+The three largest costs of most households are home, transport and food. One good decision about the first two beats a hundred small renunciations.
+!! The one-weekend cut
+1. Print or open the last three months of statements.
+2. Mark home, transport, debt and the ten largest single amounts.
+3. For each, ask: would I buy this again today at this price?
+4. Cancel, move, sell or renegotiate the two biggest that get a no.
+5. Send the freed sum to savings on payday, automatically.
+6. Close the topic for a year.
+~ Rich people get rich by saving on small things. | Small savings help a tight budget. At normal prices, a daily coffee is far less than one step in pay or one room less in rent.
+% judgement | The floor and the ceiling are obvious. How much cutting is still a good life is yours to decide.
+? What if I already live very simply? | Then you're done with this lever. Don't torture it. All your attention can go to income.
+? What if my partner spends differently? | Agree on the share you both keep, and give each person a sum that needs no explanation.
+= Fixed costs | Costs that come every month whatever you do, like rent.
+= Discretionary spending | What you spend because you want to and not because you must.
+
+## eq-real | peel | What is left after inflation, tax and fees
+Someone offers you 8 percent. How much is it really? Peel it: inflation takes its part, then tax, then fees. The core that remains is what makes you richer, and it's often shockingly small.
+A deposit at 6 percent, with 4 percent inflation and 20 percent tax, leaves less than one percent. An expensive fund with 2 percent fees can lose half of its real growth.
+So always ask three questions about any return: before or after inflation? Before or after tax? What does it cost?
+| Layer | What you can do |
+| Inflation | Nothing about the rate. Own things that rise with prices |
+| Tax | Use the allowances and accounts your country offers. Sell rarely |
+| Fees | Choose cheap products. This one is fully in your hands |
+% strong | Simple calculation. The inflation of the future is unknown, so test two or three values.
+@ Long-run returns after inflation, UBS yearbook 2026 | https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf
+^ iv-returns, tx-ideas
+? What if someone quotes a return without these three? | Ask. If the answer is a story, leave.
+? What if the core is negative? | Then you pay to keep the money safe. That can still be right for a buffer, and never for twenty years.
+= Real return | Growth after inflation. The only one that lets you buy more.
+= Fee drag | What yearly costs take from the final sum over a long time.

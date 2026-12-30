@@ -1,0 +1,121 @@
+# risk | Risk | Not getting thrown out | Keeping and growing | keep
+Getting there takes courage. Staying there takes caution. Most fortunes that disappear don't fade. They're lost in one move that was too large.
+
+## rk-ruin | ruin | Never risk zero
+If you double your money four times and lose everything the fifth time, you have nothing. The order doesn't matter: one zero in a multiplication makes the whole result zero. That's why "how much can I win?" comes second. First comes "can this throw me out?"
+In the demo, raise the stake until the winners disappear.
+- Zero can also mean health, your good name, a licence, a marriage, freedom
+- A chance of 3 percent a year is 60 percent over thirty years
+- What can throw you out, you don't do, even at splendid odds
+!! The question before every large step
+1. What's the worst thing that could realistically happen?
+2. Could I still pay for food, home and medicine for a year?
+3. Could I try again afterwards?
+4. If one answer is no: smaller, insured, shared, or not at all.
+% strong | Arithmetic.
+^ lu-ergodic, ju-reversible, ru-cash
+? What if there's no way without a big risk? | There's nearly always a slower one. Take the job, save a year, and start with half.
+? What if I have nothing to lose? | You have years, health and your word. All three can be lost.
+= Risk of ruin | The chance of losing so much that you can't continue.
+= Tail risk | A rare event with an enormous effect.
+
+## rk-size | halving | Losses weigh more than gains
+After a loss of 20 percent you need a gain of 25 to get back. After 50 you need 100. After 90 you need 900. That's why professionals talk about the size of a position before they talk about the idea.
+Move the loss in the demo and look at the climb back.
+| Loss | Gain needed to get back | At 7% a year |
+| 10% | 11% | 1.6 years |
+| 25% | 33% | 4.3 years |
+| 50% | 100% | 10 years |
+| 80% | 400% | 24 years |
+| 95% | 1,900% | 44 years |
+!! How large may a bet be?
+1. Assume it fails completely.
+2. In a year, will you smile about it? Then the size is right.
+3. If it would change your life for the worse, divide by five.
+4. No single thing above a tenth of what you own, except your own firm and your home. Know that those two are concentrated.
+% strong | Arithmetic. The tenth is a rule of thumb.
+^ ju-bet, iv-mix
+? What if my own firm is almost everything I own? | Normal for founders and dangerous all the same. From the moment it earns well, take some money out each year and put it elsewhere.
+? What if I'm completely sure? | Then take twice the normal size and not ten times. Look at your own calibration first.
+= Position size | How much of your money is in one thing.
+
+## rk-debt | debtclock | Debt that eats, debt that carries
+Interest is the same machine as compounding, only pointing at you. A credit card at 40 percent a year doubles a debt in about two years. No investment in the world beats that reliably, so paying it off is the best return you'll find.
+A loan can also carry: for a machine that earns more than it costs, or a training that doubles your pay. The test is always the same. Does it bring in more than it costs, even in a bad year?
+| Order | What | Why |
+| 1 | Loan sharks and app loans | They cost peace and sometimes safety |
+| 2 | Credit cards, overdraft | 20 to 45% a year |
+| 3 | Instalments on phones and holidays | Hidden interest, and used up already |
+| 4 | Education, car for work | Moderate, and useful |
+| 5 | Home | Low, often no hurry |
+!! Get rid of it
+1. List all debts with balance, interest and minimum payment.
+2. Pay the minimum on all of them. Put everything else on the dearest one.
+3. When it's gone, the whole sum moves to the next.
+4. Call the lenders before you miss a payment. Ask for a lower rate or a longer term.
+5. No new instalments until you're through.
+$ To the bank | I'd like to pay my debt back in full, and at this rate I can't manage it. // I can pay [amount] a month from [date]. What rate or term can you offer me for that?
+>> Household debt stood at 45.5 percent of national output in 2026, and more than half of it isn't for homes. About half of the small digital loans go to people under 35. Lenders must be licensed, so check the name in the central bank's list before you give an app access to anything.
+@! India's household debt, Business Today, July 2026 | https://www.businesstoday.in/latest/economy/story/indias-household-debt-rises-to-45-5-of-gdp-non-housing-retail-loans-account-for-58-4-show-data-544604-2026-07-22
+% strong | Arithmetic. The order by interest saves the most money. Some people hold out better if they clear the smallest debt first, and that's fine too.
+^ le-debt, eq-when
+? What if I can't even pay the minimum? | Go to a free, independent debt counsellor before you take another loan. New loans for old ones are how the spiral begins.
+? What if people threaten me or my family? | That's illegal in most countries. Save the messages, report them to the police, and tell someone you trust today.
+= Minimum payment | The smallest sum you must pay each month. If you pay only that, a card debt lasts for decades.
+= Effective interest | The true yearly cost of a loan, with all its fees.
+= Credit score | A number that lenders use to judge whether you pay on time.
+
+## rk-scam | scamfilter | People who live off your dream
+Whoever wants to become rich is the favourite customer of fraudsters. In the United States, people reported losses of 20.9 billion dollars through online crime in 2025, 8.6 billion of them in fake investments.
+It rarely looks like fraud. It looks like a kind person, a professional app with rising figures, a famous face, a small first payout that really arrives. Then comes the large sum, and then a fee to get it back.
+Look at the messages in the demo and decide.
+- High and safe at once: doesn't exist
+- Hurry: "only today"
+- Secrecy: "don't tell your bank"
+- A stranger who writes first and becomes friendly quickly
+- Payment by crypto, gift card or to a private account
+- You must pay in order to be paid
+~ Join my team and earn while you sleep. | When recruiting others is what earns the money, most must lose. The American regulator read the income statements of 70 such companies: in most of them, the majority of participants received a thousand dollars a year or less, before their own costs.
+!! If it has happened
+1. Stop paying. No "release fee" brings anything back.
+2. Call your bank at once, then the police or the national fraud line.
+3. Save everything: numbers, accounts, messages, dates.
+4. Beware of anyone who offers to recover the money for a fee. It's the same people.
+5. Tell someone. Shame is what they count on.
+>> Reported losses came to ₹22,495 crore in 2025, about three quarters of it through fake investments. Call 1930 at once, the first hour counts, or use the national cybercrime portal. No police officer or court ever "arrests" anyone by video call.
+% strong | Police and regulator figures. The true losses are higher, because many people never report it.
+@! FBI figures for 2025, Help Net Security | https://helpnetsecurity.com/2026/04/07/online-crime-financial-losses-fbi-report
+@! Cyber fraud in India 2025, ThePrint | https://theprint.in/india/cybercrime-saw-24-spike-in-2025-indians-lost-rs-22495-crore-mainly-in-investment-scams/2859930
+@ FTC staff report on MLM income statements | https://www.ftc.gov/system/files/ftc_gov/pdf/mlm-ids-report.pdf
+^ am-traps, lu-survive
+? What if a friend recommends it? | Your friend may be a victim who doesn't know it yet. Check the company with the regulator and not with your friend.
+? What if I've already received a payout? | That's the bait. With Ponzi schemes the first ones are always paid, with the money of the next.
+= Ponzi scheme | Early investors are paid with the money of later ones, until no new ones come.
+= Multi-level marketing | Sales in which people earn from recruiting others below them.
+= Phishing | Messages that pretend to come from a bank, an authority or a friend in order to get your data.
+
+## rk-cover | cover | Pay for the disaster, not for the scratch
+Insurance is worthwhile on average only for the insurer. That's fine, because you don't insure the average. You insure what would throw you out: a serious illness, liability for a serious accident, the house, your family's income if you die.
+What you could pay from your savings, you don't insure: the phone, the glasses, the holiday.
+Choose in the demo what your cover has to include, and then let ten years pass.
+| Insure | Don't insure |
+| Hospital and long illness | Phone, laptop |
+| Damage you cause to others | Small repairs |
+| Your death, if others live from your pay | Your death, if nobody does |
+| Being unable to work | Luggage |
+| House against fire and flood | An investment wrapped in insurance |
+!! Once a year, one hour
+1. List what would throw you out.
+2. Check whether it's covered, up to which amount and with which exclusions.
+3. Raise the deductible to what you can pay yourself. The premium falls.
+4. Answer every health question truthfully. Otherwise they won't pay.
+5. Note where the papers are, and tell one person.
+>> Deposits are insured up to ₹5 lakh per person and bank, interest included. If you hold more, spread it over several banks. Policies that mix saving and life cover are usually dear for what they pay out. Compare them with plain cover for the same sum plus separate saving.
+@! Deposit insurance, DICGC | https://www.dicgc.org.in/node/120
+% judgement | The rule itself is standard. What you need depends on your country, family and work.
+^ rk-ruin, iv-mix
+? What if insurance is too expensive for me? | Then the health cover first, with a high deductible, and a term policy only if someone depends on you. Leave out all the rest.
+? What if the agent is a relative? | Ask what they earn from it. The best policy for you often pays the least commission.
+= Premium | What you pay for insurance.
+= Deductible | The part of a loss that you pay yourself.
+= Term cover | Plain life insurance for a fixed number of years, without a savings part. Cheap for the sum it pays.

@@ -1,0 +1,94 @@
+# luck | Luck | Luck, and how to work with it | Wealth and odds | number
+Successful people underrate luck, and unsuccessful people overrate it. Both are wrong in a way that costs money. Luck is real, it's large at the top, and you can change how much of it you meet and how well you survive the bad kind.
+
+## lu-talent | talentluck | A world with talent and luck
+Three Italian scientists built a tiny world. A thousand people with normal talent live for forty years. Lucky and unlucky events drift around. A lucky one doubles your money, but only if you have the talent to use it. An unlucky one halves it.
+The result looks like our world: a few very rich people and many poor ones. And the richest person was almost never the most talented. It was usually someone slightly above the middle who had been very lucky.
+Run the world a few times. Talent helps, because it lets you use luck. But luck decides who stands at the very top.
+It's a toy and not a measurement. In real life you can choose your exposure, learn, and stop a loss. That's what the rest of this guide is about.
+~ The richest must be the best. | In the model, the richest of a thousand has a talent just above average. Look at the top for ideas, not for proof of genius.
+% mixed | A simulation shows that luck __can__ produce such a world. It can't tell how large luck's share is in ours.
+@ Talent versus luck, Pluchino and others 2018 | https://ar5iv.labs.arxiv.org/html/1802.07068
+^ od-fan, ju-result
+? What if I've had bad luck so far? | The next event doesn't remember the last one. Stay in the game, with small bets, long enough for the other kind.
+? What if I've been lucky? | Be grateful, and turn it into something that lasts: skills, ownership, a buffer. Don't increase the stake because "it works".
+? What if talent hardly matters? | It does. In the model, the untalented can't use a single lucky event. Skill is the ticket and luck is the draw.
+= Luck | The part of a result that you'd not get again if you repeated the same actions.
+= Power law | A pattern in which a few cases are enormous and most are small, as with wealth, cities and hit songs.
+
+## lu-music | musiclab flip | The same song in eight worlds
+Researchers opened a music site with unknown songs and split 14,341 visitors into separate worlds. In some, people saw what others had downloaded.
+Where people could see it, hits became bigger and __less predictable__. A song could be first in one world and in the middle in another. The best songs rarely did badly and the worst rarely did well. Everything between was open.
+That's how markets for apps, books, videos and restaurants work. Quality gets you into the draw. Early attention does the rest, and a part of early attention is chance.
+Turn up the influence and compare the worlds.
+- So: Make it good enough that luck can carry it.
+- So: Get the first hundred users by hand and don't wait for the wave.
+- So: Make several things. One attempt tells you little about your quality.
+% strong | A large experiment with a proper comparison and several follow-ups. It's about music, and other markets with visible popularity look alike.
+@ Inequality and unpredictability in a cultural market, Salganik and others 2006 | https://collaborate.princeton.edu/en/publications/experimental-study-of-inequality-and-unpredictability-in-an-artif/
+^ pr-dist, ju-result
+? What if my good work is ignored? | Expected, and no verdict on the work. Change how people meet it before you change the thing.
+? What if something poor of mine takes off? | Take the attention, and improve the thing quickly while people look.
+? What if I copy the current number one? | You're copying a winner of this world. Its success is partly the attention it already has, and that you can't copy.
+= Social proof | People take what others do as a hint of what is good.
+= Cumulative advantage | Small early leads grow, because success itself attracts more success.
+
+## lu-survive | survivors | You only hear from the winners
+A book says: "I studied fifty millionaires. They get up at five, read and take risks." The question nobody asks: how many people get up at five, read, take risks and __aren't__ millionaires?
+In the demo, a thousand founders follow different habits that have no effect at all. Look only at the winners, and the habits appear to be the secret. Then show everyone.
+This error is called survivorship bias. It's behind most advice on wealth, most success stories and most trading courses.
+Protect yourself with one question: __where are those who did the same and failed?__ If nobody can answer, you've heard a story and not evidence.
+~ The average millionaire has seven sources of income. | I found no study behind this line, only pages that quote each other. A large study of American tax records shows that the typical top earner lives mainly from their own work and business, and not from seven small streams.
+!! Test a success story
+1. Write down the claimed cause.
+2. Guess how many people did the same thing.
+3. Ask how many of those you've heard of.
+4. Look for one person who did it and failed, and find out why.
+5. Keep only what is different between the two.
+% strong | The bias itself is basic statistics and well documented. The seven incomes claim couldn't be traced to a source.
+^ od-base, sy-myths
+? What if a rich person gives me advice? | Take it as a clue about what's possible, and ask what they'd do from __your__ place today.
+? What if I want good role models? | Pick someone three years ahead of you rather than the richest person alive. Their path still exists.
+? What if a course shows hundreds of happy customers? | Ask how many people bought it in total and what the middle one earned.
+= Survivorship bias | Drawing conclusions from those who made it, because the others are no longer visible.
+= Anecdote | A single story. It shows that something can happen, not how often.
+
+## lu-ergodic | ergodic flip | The bet that's good on average and ruins nearly everyone
+Here's a coin. Heads, your money grows by 50 percent. Tails, it shrinks by 40 percent. On average you gain 5 percent a throw. Would you play a hundred times with everything you have?
+Try it. The average of all players does rise, carried by a few extremely lucky ones. But the __typical__ player loses nearly everything. After one win and one loss, you have 90 percent of what you had.
+You live one life in a row and not a thousand lives side by side. So the average isn't yours.
+Now lower the share that you bet. Suddenly the typical player gains. The same coin, the same luck, another size. __How much you risk matters as much as what you bet on.__
+- Rule one: Never risk what you can't come back from.
+- Rule two: Keep single bets small compared with what you have.
+- Rule three: Among bets with the same average, choose the one that hurts least when it fails.
+~ High risk, high reward. | High risk means a wide spread. A few get the reward and the typical one gets the risk.
+% strong | Mathematics, no opinion involved. Real chances are never known this exactly, and that's a reason to bet less than the formula says.
+^ rk-ruin, rk-size
+? What if I'm young and can start again? | Losing savings, yes. Losing health, freedom, your good name or ten years, no. Know which of those is on the table.
+? What if I have only one great chance? | Then find a way to take part of it: with partners, beside the job, or for a smaller share.
+? What if someone won by betting everything? | They're one of the few who carry the average. The others don't give interviews.
+= Ruin | A loss from which you can't recover, so that the game is over.
+= Expected value | The average result if you could repeat something endlessly.
+= Kelly criterion | A formula for the share of your money to risk so that it grows fastest over a long time. Sensible people risk half of that or less.
+
+## lu-surface | surface | Catch more luck
+You can't order luck, but you can set out more buckets. Two things decide how much you catch: __how often__ something good could happen, and __how prepared__ you are when it does.
+If one attempt has a chance of 5 percent, twenty attempts give you 64 percent for at least one success. If you improve each chance to 10 percent, it's 88. The demo shows both levers and the third one, which people forget: you must __survive__ all the attempts.
+- More attempts: Offers sent, people met, things published, small products tried.
+- Better attempts: Learn from each. Ten identical tries aren't ten chances.
+- Cheap attempts: So that you can afford the next one.
+- Visible work: So that luck knows where to find you.
+!! A lucky week
+1. Tell five people in one sentence what you're looking for.
+2. Publish one useful thing where your trade can see it.
+3. Ask one question of someone you admire.
+4. Say yes to one invitation that you'd normally refuse.
+5. On Sunday, write down what came back, and from which of the four.
+$ The one-sentence signal | I'm looking for [exactly what]. I can offer [exactly what] in return. If someone comes to mind, would you connect us?
+% mixed | The arithmetic is certain. That sociable, open people report more useful accidents is supported by smaller studies.
+^ nw-ask, sl-pipeline
+? What if I'm an introvert? | Publish and write. A good text meets a thousand people while you sit at home.
+? What if nothing comes back? | Count the attempts. Most people stop at five, where a chance of 5 percent has still failed three times out of four.
+? What if I get too many chances? | A nice problem. Now you need a rule for saying no: only what fits this year's one lever.
+= Luck surface | An informal name for how many useful accidents can happen to you.
+= Independent attempts | Tries whose results don't influence each other. Only then can you multiply the chances.

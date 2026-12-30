@@ -1,0 +1,106 @@
+# aimoves | Your moves | What to do about it | AI and the future | future
+The best answer to an uncertain future isn't a bold guess. It's a set of moves that pay in most futures and don't ruin you in any.
+
+## am-keep | keepvalue | What keeps its value
+Ask of any skill or business: what would be left if good thinking cost almost nothing? Quite a lot would.
+- Trust: someone I know stands behind it
+- Responsibility: a name, a licence, a signature, someone who can be sued
+- Access: people who pick up when you call, customers who stay
+- Hands and places: pipes, bodies, kitchens, building sites
+- Taste and choice: deciding what's worth doing at all
+- Own data: what only you have seen, in one trade, over years
+- Closeness: care, teaching, coaching, a table with friends
+Employers in a large survey still put analytical thinking first among the skills they need. Next to it stand resilience, leadership and working with others.
+Rate your work in the demo. Two strong marks are enough. None is a warning.
+% forecast | Reasoned, partly supported by today's pay data. Robots could make hands cheaper later on.
+@ World Economic Forum: Future of Jobs 2025 | https://weforum.org/publications/the-future-of-jobs-report-2025/digest/
+^ ln-map, ak-tasks, le-moat
+? What if people come to trust machines more? | For many things they will. For birth, money, justice and grief it'll take much longer.
+? What if my work has none of these marks? | Add one this year: a licence, a circle of regular customers, or a place in your trade where you're the one who's responsible.
+= Scarcity value | What something is worth because there's little of it. When answers become cheap, good questions become scarce.
+
+## am-work | aicheck | Working with AI without getting fooled
+In one study, beginners in customer service became 34 percent faster with an assistant, and experts hardly at all. Elsewhere, experienced programmers were slower with it on their own code and believed they'd been faster. So measure it yourself.
+The work changes: less producing, more briefing and checking. Those who can only produce lose. Those who can judge a result gain.
+Play the shift in the demo: ten results from an assistant, some of them wrong. Checking everything costs time, checking nothing costs customers.
+!! A good brief
+1. What is it for, and who will read it?
+2. What does a good result look like? Give one example.
+3. What must it not do?
+4. Which facts are given, and what should it do when it doesn't know?
+5. What should it show, so that I can check it in two minutes?
+| How bad is a mistake? | How to check |
+| Harmless, easy to undo | Sample one in ten |
+| Annoying, visible to customers | Read everything, once |
+| Money, law, health, safety | A person decides, checked against the source |
+$ Asking for doubt | List the three points in your answer that are most likely to be wrong, and how I could check each one.
+!w Don't paste customers' data, passwords or secrets into a tool unless you know what happens to them. It's your name on the mistake and not the tool's.
+% mixed | The studies show large gains, no gains and losses, depending on the task and the person. Tools have improved since most of them were done.
+@ Studies on AI and productivity, collected | https://www.productivitystatistics.com/ai-productivity
+^ ju-calib, ln-recall, ru-delegate
+? What if I forget how to do it myself? | That happens. Do one piece of every kind by hand each month. A pilot also lands without help now and then.
+? What if I must hide that I use AI? | Ask for the rules. Where it's allowed, say so. The trust you'd lose is worth more than the hour you'd save.
+= Prompt | The instruction you give an AI system.
+= Hallucination | A made-up statement by an AI that sounds convincing.
+= Human in the loop | A person who checks or decides before something takes effect.
+
+## am-company | tinyfirm | The small firm with large arms
+What needed ten people in 2015 can partly be done by one or two today: text, design, programs, bookkeeping, first answers to customers. That lowers the price of trying. It does so for everyone, though, so the number of offers explodes and prices fall.
+So what's scarce shifts. It's no longer building. It's knowing whose problem hurts, being believed, and being found.
+Put your firm together in the demo and see where the limit moves.
+!! Test a one-person firm in thirty days
+1. One trade that you know from inside. One problem that costs money.
+2. Ten talks. No product.
+3. Sell the result, by hand, to two customers.
+4. Let AI take over the step that repeats. You check.
+5. Raise the price when you're faster. Don't pass on the whole gain.
+~ AI lets anyone build a million-dollar business alone. | It lets anyone build. A product that anyone can build in a weekend earns what a weekend is worth.
+% forecast | Lower building costs are certain. One-person firms with very high income exist and are rare.
+^ pr-choose, sv-productize, pr-dist
+? What if a big company offers the same for free? | It offers it to everyone, in general. You offer it to twelve dental labs, with their forms, their words and a telephone number.
+? What if my firm depends on one AI provider? | Keep your data and instructions in your own files, and test once a year whether another one works as well.
+= One-person company | A firm that a single person runs with tools and freelancers.
+= Wrapper | A product that only puts a surface on someone else's AI. Easily copied.
+
+## am-robust | robust wide | A plan that works in several futures
+Bet everything on the fast future, and in the slow one you've given up a good career. Bet everything on nothing changing, and the fast one takes your floor away. So look for moves that are fairly good in all three, and add one that's brilliant in one.
+Put your year together in the demo. You've got ten blocks of effort. The three bars show how you'd stand in each future.
+| Move | Slow | Middle | Fast |
+| Deep skill in one trade | Very good | Good | Weaker |
+| Brief and check AI | Good | Very good | Good |
+| Network and reputation | Good | Very good | Very good |
+| Savings and broad ownership | Good | Good | Very good |
+| A small firm of your own | Middling | Good | Good |
+| Work with hands and a licence | Good | Good | Good for years |
+| Betting on one hot trend | Bad | Mostly bad | Rarely brilliant |
+!! Your robust year
+1. Two thirds: moves that are good everywhere.
+2. A quarter: one bet with a big chance and a limited loss.
+3. The rest: slack, for the unexpected.
+4. Write down which sign would make you shift the shares.
+% judgement | A usual method for planning under uncertainty. The marks are estimates, and you can argue with each.
+^ af-signs, ju-bet, rk-ruin
+? What if I can only afford one thing? | Then the skill that pays soonest, and one hour a week for people.
+? What if I regret not going all in? | Someone always wins the lottery too. You're building something that doesn't need a jackpot.
+= Robust plan | A plan that does reasonably well in many futures and not perfectly in only one.
+= Hedge | Something that gains or holds when your main plan fails.
+
+## am-traps | aitraps | Seven expensive mistakes with AI
+Every gold rush sells more shovels than gold. Look at the cards and say: sensible, or a trap?
+- Paying for a course on "making money with AI" that shows screenshots of income
+- Giving up your profession because a video said it's dead
+- Publishing masses of machine text and hoping for search engines
+- Letting a tool trade with your savings
+- Learning ten tools and no trade
+- Doing nothing, because it's "only hype"
+- Believing a voice or a face on a call. Both can be faked cheaply.
+!! When a voice asks for money
+1. Hang up. Politely, even if it's your child's voice.
+2. Call back on the number you've saved.
+3. Agree on a family password today.
+4. Never pay in a hurry. No real authority demands payment on the phone within an hour.
+% strong | Fraud with faked voices and invented trading programs is well documented by police and regulators.
+^ rk-scam, sy-myths
+? What if I've already bought such a course? | Ask for the money back in writing, today. Many countries give you a right to cancel online purchases within days. Then forget it.
+? What if someone really does earn well with it? | Ask what they live on: the method, or the course about the method.
+= Deepfake | A faked voice, picture or video that looks or sounds like a real person.

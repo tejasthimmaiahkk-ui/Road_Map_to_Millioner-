@@ -1,0 +1,61 @@
+# property | Property, trades, buying a firm | Property, trades and buying a business | Routes to wealth | routes
+Three old routes that rarely appear in videos, and that have made a great many quiet millionaires. What they share is something solid, local knowledge, and rivals who find the subject boring.
+
+## pt-prop | property | A flat as an investment
+Over 145 years and 16 rich countries, homes brought about as much as shares, near 7 percent a year after inflation with rent included, and with half the ups and downs. Sounds perfect. But those are thousands of homes. You buy __one__, in one street, with one tenant.
+Three numbers decide. The __rent__ as a share of the price. The __loan rate__. And the __hidden costs__: repairs, empty months, taxes, your Sundays. If the rent after costs is lower than the loan rate, you live on the hope of rising prices.
+Put a real advert into the demo.
+!! Check a flat in one evening
+1. Rent for twelve months, minus one empty month, minus a tenth for repairs, minus society fees and tax.
+2. Divide by the full price with all fees. That's your real yield.
+3. Compare it with a safe deposit and with the loan rate.
+4. Ask three neighbours what goes wrong in the building.
+5. Have a lawyer check the papers __before__ you pay a deposit.
+>> Gross rents in Indian cities were around 3.7 to 6 percent of the price in 2026 and home loans cost clearly more, so most flats there cost money every month and depend on rising prices. After inflation, prices hardly moved in the year to mid-2026.
+% strong | The long record covers rich countries and whole markets. One flat is far riskier than the average.
+@ Returns on everything since 1870, San Francisco Fed | https://www.frbsf.org/research-and-insights/blog/sf-fed-blog/2018/2/5/rate-of-return-housing-equities-safe-assets/
+@! India: prices and rents 2026, Global Property Guide | https://www.globalpropertyguide.com/Asia/India/Price-History
+^ le-debt, rk-size
+? What if I buy to live in it? | Then calculate it as living and not as an investment. Compare the full yearly cost with the rent of a similar home, and add what stability is worth to you.
+? What if prices in my city always rise? | Always means since you've been watching. Test a fall by a third together with half a year without a tenant.
+? What if I have little money? | Listed property companies own hundreds of buildings, and you can buy a small part. That isn't a tip but an existing category.
+= Rental yield | A year's rent divided by the price of the property.
+= REIT | A listed company that owns buildings and passes on most of the rent.
+= Vacancy | Time in which a rented home stands empty.
+= Title | The legal proof of who owns a piece of land or a building.
+
+## pt-trade | tradebiz flip | The quiet strength of a trade
+Electricians, plumbers, welders, lift technicians, repairers of cold rooms: people whose work a program can't do from a data centre. In much of the world there are too few of them, and the building of data centres and power lines needs more.
+In American towns with large data centre projects, pay in the trades was about 6 percent higher than elsewhere after correcting for costs, and for plumbers about 20 percent.
+A single tradesperson hits the hour ceiling, like every service. Wealth comes with the step to a __firm__: a second van, a trained helper, maintenance contracts that pay every month, and finally a company that someone else can run.
+See in the demo how profit changes with each step, and where the dangerous valley lies.
+% mixed | Pay data from one payroll company for small American firms. How long hands stay ahead of robots is a forecast.
+@ Pay in the trades near data centres, Gusto 2026 | https://gusto.com/resources/gusto-insights/ai-data-center-wage-growth
+^ sv-productize, am-keep
+? What if my family looks down on it? | Show them the books in five years. Status follows money, though late.
+? What if I have a degree? | An engineer who can also run crews and read a contract is a rare pair.
+? What if robots learn it? | They'll come first to factories, where everything is the same. An old house with crooked walls is among the last places.
+= Maintenance contract | A regular payment for keeping something in working order.
+= Apprenticeship | Learning a trade by paid work beside someone who masters it.
+
+## pt-buy | buybiz | Buy a business instead of starting one
+Half of new firms are gone after five years. A firm that has made a profit for fifteen years has already survived. Many owners grow old and have no successor. So some people buy.
+Small companies often cost only two to five times their yearly profit. Part of the price can be paid later from the profits, if the seller agrees. In American funds set up for exactly this, 58 percent of the searchers found and bought a company, typically after about 20 months. Investors in the whole group earned very well, though a few great ones carry much of the average.
+The danger sits in what you can't see: one customer who brings in half of the sales, a boss whose friends are the customers, old machines, unpaid tax.
+Test a purchase in the demo.
+!! Look under the bonnet
+1. Three years of bank statements and tax returns, not a glossy summary.
+2. The ten largest customers and how long they've been there.
+3. What the owner does that nobody else can.
+4. What must be replaced in the next three years.
+5. A paid accountant and a lawyer of __your__ choice.
+6. A part of the price that you pay only if the customers stay.
+% mixed | A yearly study by a business school covers one special kind of buyer, with investors and good training.
+@ Search funds 2026, Stanford | https://gsb.stanford.edu/insights/search-funds-keep-offering-proven-path-ownership
+^ ow-top, ru-cash
+? What if I have no capital? | Work in the firm first. Many owners prefer to hand over to someone they trust, in steps, paid from profit.
+? What if the owner wants to stay for a year? | Good, with clear roles and an end date. The customers need to see the handover.
+= Seller financing | The seller lets you pay part of the price later, often from the profits.
+= Due diligence | A careful check of everything before you sign.
+= Profit multiple | The price of a company as a number of its yearly profits.
+= Goodwill | The part of a price that pays for reputation and relations, not for things.

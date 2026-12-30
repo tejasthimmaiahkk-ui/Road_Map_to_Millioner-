@@ -1,0 +1,103 @@
+# start | Your starting line | Your starting line | Wealth and odds | number
+Two people make the same choices with the same effort and end in different places, because they didn't start in the same one. Saying so isn't an excuse. A runner who knows that the track goes uphill chooses other shoes.
+
+## st-country | country | The country is the biggest single factor
+If you had to guess a stranger's income and could ask only one question, ask where they live. An economist who compared 118 countries found that the country alone explains more than two thirds of the differences in income between people in the world.
+It isn't about talent. A crew member in a certain burger chain does the same work with the same machines everywhere. In the comparison, an hour of it bought 2.4 burgers in the United States and a third of a burger in India. Same hands, seven times the pay.
+What does it mean for you? Four moves change this factor:
+- Move: Study or work in a place that pays more for the same skill. Slow and hard, and still one of the largest jumps in income a person can make.
+- Sell across the border: Stay, and serve customers who pay in a stronger currency.
+- Move within the country: From a village or small town to the city where your trade is concentrated.
+- Join a firm that sells abroad: The simplest one.
+~ Anyone can make it anywhere if they work hard enough. | The same work pays up to seven times more in one place than in another. Place is a lever, and hard work on top of it.
+% strong | Several methods and datasets agree that location matters more than nearly anything else. The burger data is from the 2000s, and the gap to India has narrowed since then.
+@ Income inequality and citizenship, Milanovic | https://cepr.org/voxeu/columns/income-inequality-and-citizenship-quantifying-link
+@ Same work, different pay, NYU Marron Institute | https://marroninstitute.nyu.edu/blog/more-evidence-of-the-place-premium
+^ ea-place
+? What if I can't leave because of family? | Then sell across the border or into the next big city. The internet moves your work without moving you.
+? What if I move and it goes wrong? | Set a date and a sum in advance: "one year, and I keep the money for the ticket home". Then it's a test and not a gamble.
+? What if I already live in a rich country? | Then you hold the best card on the table already. Many people there don't notice it.
+= Place premium | The extra pay for the same person and the same work in a richer place.
+= Remittance | Money that workers abroad send home.
+
+## st-family | staircase flip | Parents, neighbours and the long staircase
+Family matters in quiet ways: who paid for school, who knew somebody, who could catch you when you fell. In OECD countries it takes a poor family about four to five generations on average to reach a middle income. In Denmark it takes two and in Colombia eleven.
+In the United States, half of those who are in the poorest fifth in their early thirties are still there in their late fifties. Among those from that group without a degree, fewer than one in ten reach the top fifth.
+And gifts help. Two thirds of the richest tenth received a gift or an inheritance at some point, against four or five in ten in the middle. But it usually arrives late, when the order is already settled. The larger help comes earlier and isn't money: safety, contacts, knowing the rules.
+The most hopeful finding is about __friends__. In a study of 21 billion friendships, poor children who grew up where rich and poor are friends earned about 20 percent more as adults.
+~ Self-made people did it alone. | Nearly everyone had somebody. The useful question is where to find what others got at home.
+!! Borrow what others inherited
+1. Write down what richer friends got at home: contacts, a safety net, how to dress, how to negotiate, how to talk to a bank.
+2. Mark the two that you miss most.
+3. For each one, find a person who has it and ask them one precise question.
+4. Join one place where people one step ahead meet every week.
+5. Later, be that person for somebody else.
+% strong | Large American datasets, and a comparison by the OECD. The generation counts are rough estimates.
+@ Generations to reach the average income, OECD figures | https://www.weforum.org/stories/2018/08/moving-up-the-income-ladder-takes-generations-how-many-depends-on-where-you-live/
+@ Stuck on the ladder, Brookings 2022 | https://www.brookings.edu/wp-content/uploads/2022/06/2022_FMCI_IntragenerationalWealthMobility_FINAL.pdf
+@ Who reaches the top?, Van Langenhove 2026 | https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6844660
+@ Social capital and mobility, Chetty and others 2022 | https://www.nber.org/papers/w30313
+^ nw-ties, nw-bridge
+? What if my family needs my money? | Then your real saving rate is lower than it looks, and that's honourable. Fix a sum, so that both you and they can plan.
+? What if I had all the advantages? | Use them without shame and open a door for someone. Then remember it when you judge others.
+? What if nobody around me understands my plan? | Common. Keep the people, and find a second circle for this subject.
+= Social mobility | How easily people end in a different place from their parents.
+= Social capital | What you can do because of the people you know and who trust you.
+= Inheritance | Property received from someone who has died.
+
+## st-school | schooling | Does education pay?
+On average, yes. Across 139 countries, each extra year of school came with about 9 percent more pay, and a little more for women.
+But the average hides the question that matters: __this course, at this price, for you__. A year costs the fee __and__ the pay that you don't earn. A cheap degree from a place where firms hire can be one of the best investments of your life. An expensive one with an empty name can take decades to come back.
+Put both into the demo.
+| Ask before you pay | Why |
+| What do graduates earn after three years? | Ask for the middle one and not for the best |
+| Which firms hired here last year, and how many people? | A degree is partly a door |
+| Can I learn it cheaper and prove it? | In some trades, work samples count as much |
+| Who will I sit next to? | The people are half of the value |
+~ Degrees are useless now, everything is on the internet. | The knowledge is. The proof, the people and the first door often aren't. Some courses are poor value all the same, so calculate.
+% strong | More than a thousand estimates from 139 countries. They're averages from the past, before AI, and don't prove that school is the only cause.
+@ Education and earnings, World Bank | https://blogs.worldbank.org/en/education/strong-link-between-education-and-earnings
+^ ln-map, ak-young
+? What if I've already chosen the wrong course? | What you paid is gone either way. Compare only the years ahead: finish, change or leave, whichever gives the best next five years.
+? What if I need a loan for it? | Compare the monthly payment with the pay of the __middle__ graduate. If it takes more than about a tenth of it, look for a cheaper way.
+? What if I dropped out? | Then you need other proof: work that people can look at, customers, a certificate that counts in your trade.
+= Opportunity cost | What you give up by choosing this and not the next best thing.
+= Sunk cost | Money or time that is gone whatever you decide now.
+= Return on education | How much more people earn for each extra year of schooling.
+
+## st-control | control wide | What you control, and what you don't
+Sort the cards. Put your effort where it changes something, and make peace with the rest, or plan around it.
+The middle group is the interesting one. You can't decide it, but you can lean on it for years: your health, your reputation, how many chances come your way. Most of the skills in this guide live there.
+!! The two lists
+1. Draw a line down a page. Left "I decide", right "I don't".
+2. Write everything that bothers you about money on one side.
+3. For each thing on the right, write how you'd live with it if it never changed.
+4. For each thing on the left, write one action with a date.
+5. Throw away the right side.
+% judgement | An old idea from the Stoics. That people who feel in control act more is well supported. Which card belongs where can be argued.
+? What if I put something in the wrong group? | Read the reason and argue with it. The line isn't the same for everyone.
+? What if the biggest factor is out of my control? | Then it's a fact like the weather. Dress for it and go out anyway.
+? What if I blame myself for bad luck? | Ask what a sensible person would have done with what you knew then. If it's the same as you did, it was luck.
+= Locus of control | How much a person believes that results come from their own actions.
+
+## st-behind | behind flip | If you start far behind
+With a low income, the usual advice fails in the simulation as in life. Saving 20 percent of too little is still too little. The order has to be different.
+Compare the strategies in the demo from the same low start. Saving harder alone helps toward a modest goal and hardly at all toward a large one, because living already takes most of the pay. A better-paid skill together with a better place does more. Only all of it together brings the large goal within sight.
+- First: Stop the bleeding. No loans at 30 percent, and one month in hand.
+- Second: Put every free hour and coin into one skill that is paid better __near you__ or online.
+- Third: Move to where it's paid: another firm, city or customer.
+- Fourth: Keep your old spending for two years while your income is new.
+- Fifth: Then own something.
+~ The poor stay poor because they spend badly. | At a low income there's little left to spend badly. Small sums saved help against emergencies, but the way up runs through income.
+!! From behind, the first ninety days
+1. Write down every debt with its rate, and stop taking on new ones.
+2. Save one week of spending, then two. It's a shield, not an investment.
+3. Talk to five people who earn twice as much as you do and ask how they got there.
+4. Choose one skill that at least two of them name.
+5. Practise it one hour a day and show the result to someone every Sunday.
+% mixed | That income matters most at the bottom is clear from arithmetic and data. Which skill or move works best differs from place to place.
+^ rk-debt, ea-paid, rm-stages
+? What if I have no free hours? | Then the first step is an hour. Swap, sell, drop or share something that takes one. Half an hour before work beats three on a tired Sunday.
+? What if my family laughs? | Show them the first money, not the plan.
+? What if I fail and lose what little I have? | Then don't bet it. At the start, spend time and pride and keep the cash.
+= Poverty trap | A situation in which being poor itself keeps you from the steps that would lead out.

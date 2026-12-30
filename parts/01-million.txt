@@ -1,0 +1,101 @@
+# million | What a million is | What a million really is | Wealth and odds | number
+Before you walk toward a number, look at it closely. "A million" can mean three very different sums, it shrinks every year, and it isn't the same as a high income. Many people chase the word and never check which million they mean.
+
+## m-three | threemill | Three different millions
+A million rupees is a used car. A million US dollars is several houses. And a million dollars in New York buys far less than the same money in Mysuru.
+So choose which one you mean:
+- The word: One million of your own currency. Easy in some countries, enormous in others.
+- The headline: One million US dollars at today's exchange rate. This is what the wealth reports count.
+- The life: The sum that buys __at home__ what a million dollars buys in the United States. This is the useful one, because you live on what money buys.
+This guide uses the third one as its goal: **{1000000}** in the currency chosen at the top of the page. Change the currency there and every amount changes with it.
+Then there's time. At 4 percent inflation, prices double in about 18 years. A million at the end of a long road is worth half or less in today's things. That's why every simulation here counts in today's prices.
+~ Becoming a millionaire means the same thing everywhere. | The same word covers a gap of nearly a hundred to one between a rupee million and a dollar million.
+% strong | Exchange rates and price comparisons are measured officially. Comparing buying power between countries is still rough, and it's kinder to food and rent than to phones and flights.
+>> At 93.57 rupees to the dollar, a dollar million is about 9.4 crore. But 20 rupees buy in India roughly what one dollar buys in the US, so about 2 crore gives you a comparable life at home. Imported things, foreign study and travel still cost the full 9.4.
+@! Euro reference rates, ECB, 29 Dec 2026 | https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html
+@ PPP conversion factor, World Bank data for 2025 | https://api.agentdatahub.de/datasets/wb.PA.NUS.PPP/in
+? What if I plan to live in another country one day? | Then the exchange rate matters again, and part of your savings should be in assets that don't depend on your own currency alone.
+? What if a million sounds impossibly far? | Then use a nearer line first. One year of spending in hand changes more in your daily life than the step from 900,000 to a million.
+? What if my currency collapses? | The word million then means nothing, and what you own keeps some value: skills, shares in real companies, property, foreign currency. That's the reason to own things and not only notes.
+= Purchasing power parity | The exchange rate at which the same basket of things would cost the same in two countries.
+= Market exchange rate | What a bank gives you for foreign money today.
+= Nominal | Counted in the money of that year, without correcting for prices.
+= Real | Corrected for inflation, so that amounts from different years can be compared.
+= Inflation | The general rise in prices, which is the same thing as money buying less.
+
+## m-where | pyramid flip | Where everybody stands
+Wealth is spread much less evenly than income or height. In the 56 markets that UBS counts, about 41 percent of adults own less than 10,000 dollars, another 41 percent own between 10,000 and 100,000, about 15 percent are between 100,000 and a million, and 1.5 percent are above it.
+That's 57.5 million dollar millionaires. Four in ten of them live in the United States. India has about 944,000, which is near one adult in a thousand.
+Worldwide, the top tenth owns three quarters of everything and the poorer half owns 2 percent.
+Move the slider and see how many people of 100 you'd pass.
+~ Everyone around me is getting rich. | You see the ones who show it. In a room of 100 random adults, one or two are dollar millionaires, and most of those look ordinary.
+% strong | Large surveys and tax data agree on the shape. Counts of single millionaires are estimates and change when the method changes.
+@ Global Wealth Report 2026, UBS figures as summarised by Rotharia | https://www.rotharia.com/wealth-management/cross-border-wealth/ubs-wealth-report-2026/
+@ Millionaires by country, UBS table | https://en.wikipedia.org/wiki/List_of_countries_by_number_of_millionaires
+@ World Inequality Report 2026, Al Jazeera summary | https://aljazeera.com/news/2025/12/10/where-in-the-world-are-wealth-and-income-most-unequal
+? What if I'm in the lowest group? | Then you're with four in ten adults on earth, many of them young. Most people start there. What matters is the direction.
+? What if I already have 10,000 dollars? | You own more than about four in ten adults in the world. It rarely feels like that, because we compare ourselves with neighbours and not with the planet.
+? What if the report is wrong about my country? | It may be. Wealth is often hidden, undervalued or never declared. Use it for the shape, not for the decimals.
+= Median | The middle person's value: half have more, half have less.
+= Average | Everything added up and divided equally. A few very rich people pull it far above the middle.
+= Wealth inequality | How unevenly the things people own are spread. It's nearly always larger than income inequality.
+
+## m-worth | networth | Net worth: what you own minus what you owe
+Income is water flowing in. Wealth is the water that stays. Someone can earn a fortune and own nothing, and a quiet shop owner can be a millionaire.
+Net worth has one formula: everything that you could sell, minus everything you owe. Enter rough numbers in the demo. It keeps them only in this browser.
+Three habits make this number honest:
+- Use the selling price: A two-year-old phone is worth what a stranger would pay for it.
+- Count all debt: Also the one to your uncle, and the card.
+- Split it: Into things that earn (shares, a business, a rented flat) and things that cost (a car, the home you live in, jewellery).
+~ A big house, a new car and holidays abroad show wealth. | They show spending. Spending is money that has left. Wealth is mostly what you don't see.
+!! Your first balance sheet, 20 minutes
+1. List every account, deposit, fund, share and provident fund with today's value.
+2. List things you'd really sell, at the price you'd really get.
+3. List every debt with its interest rate.
+4. Subtract. Write the date next to the result.
+5. Repeat on the same day every three months. The line matters, not the point.
+% judgement | The formula is standard accounting. What to count as wealth is a choice, so keep yours the same each time.
+^ eq-four, ru-cash
+? What if the result is negative? | Then you've found your first goal, zero. Many students and young buyers of homes start below it.
+? What if most of it is the family home? | Count it on its own line. You can't spend a kitchen, and it only becomes money if you move somewhere cheaper.
+? What if I own part of a business? | Value it low: a small company often sells for only two to four times its yearly profit, and some can't be sold at all.
+= Net worth | Everything you own minus everything you owe.
+= Asset | Something you own that has value.
+= Liability | Something you owe.
+= Liquid | Easy to turn into cash quickly and without a loss.
+= Balance sheet | A list of what is owned and owed on one day.
+
+## m-last | lastlong flip | How long does a million last?
+A million sounds like forever. It depends on two things: what you spend, and what happens in the first few years.
+Someone who spends 4 percent of it a year and raises that with prices has mostly been fine for thirty years in past American data. At 7 or 8 percent, it often ran out. Nothing guarantees that the future resembles that past.
+The demo draws many possible futures for the same million. Watch how the early years separate the lucky lives from the unlucky ones, although the average growth is the same. This is called __sequence risk__.
+So a million doesn't make you "rich" in the way films show it. It pays for a modest life without work, or a comfortable one with a little.
+| You spend a year | Roughly |
+| 3 percent | Safe in most past data, even for forty years or more |
+| 4 percent | Fine in most thirty-year periods |
+| 6 percent | A coin toss |
+| 8 percent | Usually gone |
+% mixed | The four percent idea comes from one lucky country, the United States. Studies with other countries give lower safe numbers, nearer 3.
+@ Trinity study and its limits | https://en.wikipedia.org/wiki/Trinity_study
+^ iv-seq
+? What if I stop working at 40? | Then the money must last fifty years. Plan with 3 percent or keep a small income. A little work removes most of the danger.
+? What if markets fall in my first year? | Spend less for two years, or earn something. Being able to bend is worth more than another hundred thousand.
+? What if I just keep it in the bank? | It won't jump, but it shrinks a little nearly every year against prices. Over thirty years that adds up to a large loss.
+= Withdrawal rate | The share of your savings that you spend in a year.
+= Sequence risk | The danger that bad years come first, when you're already taking money out.
+
+## m-who | whomill | Who the millionaires are
+Forget the picture of the young man with the sports car. The best data comes from the American central bank, which asks thousands of families every three years.
+In 2025, the middle family under 35 owned 33,000 dollars. In the 45 to 54 group it was 254,000, and above 75 it was 505,000. Wealth is mostly a matter of __age plus ownership__.
+Two more patterns stand out. The middle home-owner has over forty times the wealth of the middle renter, partly because richer people buy homes and partly because a loan forces them to save. And 40 percent of the top tenth own a private business, against 8 percent of the lower half.
+UBS calls the large group with one to five million "everyday millionaires". They're mostly people with a home, a pension and decades of patience.
+~ Millionaires are young, loud and in tech. | The typical one is over fifty, and the money sits in a home, a pension or a business.
+% strong | This is a careful survey of American families in 2025. Other countries differ in detail, but age and ownership matter in all of them.
+@ Survey of Consumer Finances 2025, Federal Reserve | https://www.federalreserve.gov/publications/files/scf26.pdf
+@ Everyday millionaires, Fortune on UBS 2026 | https://fortune.com/2026/06/30/everyday-millionaire-how-much-to-feel-rich-ubs-wealth-report/
+^ ow-top, od-machine
+? What if I'm young and have nothing? | Then you're normal. The middle American under 35 has less than one year's wages.
+? What if I'm fifty and have nothing? | You have less time for growth, so earning, ownership and spending matter more. Look at the roadmap for a late start.
+? What if I never want to own a home? | You can build wealth without one, if you invest the difference every month as strictly as a bank would collect a loan payment. Few do.
+= Everyday millionaire | Someone with one to five million dollars, usually from a home, a pension and steady saving.
+= Home equity | The value of a home minus what is still owed on it.

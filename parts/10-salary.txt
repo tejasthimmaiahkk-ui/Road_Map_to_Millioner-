@@ -1,0 +1,53 @@
+# salary | High pay, invested | High pay, steadily invested | Routes to wealth | routes
+This is the least exciting route and the one with the best odds. It needs no genius idea and no investor. It needs a skill that pays, the discipline to keep a part, and twenty to thirty years. Most everyday millionaires came this way.
+
+## sa-path | salarypath | How long does it take?
+Two numbers decide: what you earn, and which share stays. The demo draws the year in which each combination reaches the goal.
+Look at the shape. At a low income, no saving share gets you there in a working life. At a middle income, the share decides everything. At a high income, almost any discipline works, and still many high earners never arrive, because the spending grew at the same speed.
+The hard part isn't mathematics. It's year seven, when friends move into bigger homes and your account shows a number that impresses nobody.
+!! Make it run without you
+1. Open a separate account for investing.
+2. On payday, let a fixed share leave automatically, before you see it.
+3. Once a year, raise the share by one or two points, on the day your raise arrives.
+4. Put it into something broad and cheap. The investing part says how.
+5. Look at it twice a year. Otherwise, live.
+% strong | The arithmetic is certain for a given growth rate. Growth isn't certain. The evidence for automatic saving is positive but smaller than people used to think.
+@ How much automatic saving really adds, NBER 2024 | https://www.nber.org/brd/20242/nudges-and-retirement-saving
+^ eq-four, iv-index
+? What if I can keep only 5 percent? | Begin with 5 and spend your energy on pay. The habit is ready when the raise comes.
+? What if I want to be there in ten years? | Then this route alone won't do. You need a high income __and__ half of it saved, or something you own that grows.
+? What if I lose my job? | That's what the buffer is for. Pause, look, and begin again. A gap of six months hardly shows in thirty years.
+= Payday investing | Moving a fixed share into investments on the day the pay arrives.
+
+## sa-field | fieldpick flip | Choose the river before the boat
+The same talent earns three times as much in one industry as in another. Industries differ in how much money each employee brings in. Where that's a lot, there's something to share. Where it's little, even a kind boss can't pay well.
+So ask three questions about a field:
+- Money per person: Does the firm earn a lot with few people?
+- Growth: Are there more jobs each year than people who can do them?
+- Your slope: Will you learn things there that are worth money elsewhere?
+Compare a few invented fields in the demo. Notice how a lower starting pay with a steeper slope overtakes.
+~ Take the job that pays most now. | In the first five years, learning compounds faster than money. Take the steepest slope whose pay you can live on.
+!! Test a field in two weeks
+1. Find five people who've worked in it for three to seven years.
+2. Ask each: what did you earn in year one, three and now? What do you do on a normal Tuesday? What is AI changing?
+3. Ask what they'd do if they started today.
+4. Spend one weekend doing a small piece of the real work.
+5. Decide on what you've seen, not on the brochure.
+% mixed | That pay for the same people differs by industry is well documented. Which field will be good in ten years is a guess.
+^ ak-tasks, ln-map
+? What if the best paid field bores me? | Then look at its edges: a hospital also needs builders, writers, buyers and programmers.
+? What if my field is shrinking? | Carry your knowledge to its customers or suppliers. They know the words and value you more.
+= Revenue per employee | A firm's sales divided by its staff. A rough sign of what it can pay.
+
+## sa-high | highearner | Rich pay, no wealth
+Doctors, pilots, managers and engineers can earn a fortune and have little at fifty. Three leaks do it: a home at the very edge of what the bank allows, spending as a badge of the profession, and all savings in the shares of their own employer.
+The demo follows two people with the same excellent pay. The only difference is what happens to each raise.
+A simple rule works well: __half of every raise belongs to your future self__. You still live better each year, and the gap grows by itself.
+$ A sentence for the shop | It's a good thing, and I could buy it. If I still want it in thirty days, I'll come back.
+% strong | In American data, wealth differs enormously among people with the same income. Self-control explains only a part. Family, health and luck are in it, too.
+@ Survey of Consumer Finances 2025, Federal Reserve | https://www.federalreserve.gov/publications/files/scf26.pdf
+^ eq-gap, co-enough
+? What if colleagues judge me by my car? | Some will. The ones who matter will ask how you managed to work only four days a week at fifty.
+? What if my employer's shares have done brilliantly? | Then you've been lucky twice. Sell a part each year anyway: if the firm fails, you'd lose the job and the savings on the same day.
+= Concentration risk | The danger of having too much in one place.
+= Golden handcuffs | Pay or shares that make it too costly to leave a job you no longer want.

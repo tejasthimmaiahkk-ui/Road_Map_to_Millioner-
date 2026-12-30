@@ -1,0 +1,78 @@
+# odds | The odds | The odds, honestly | Wealth and odds | number
+No honest person can tell you that you'll become a millionaire. What can be said is how the chance changes. Think of your life as a game that you play only once, with dice that you can partly shape. This part shows the dice.
+
+## od-machine | odds wide | The odds machine
+This machine plays one working life 1,200 times. In each life the pay grows unevenly, jobs get lost, markets jump, emergencies arrive, and a business attempt fails, survives or takes off. Then it counts how many of those lives reach the goal, in today's prices.
+Put in your own situation or an invented one. Then change __one__ thing at a time and watch the number.
+What's inside, so that you can judge it:
+- Pay: Grows most in the twenties and thirties and hardly at all after fifty-five, with luck in every year. Four in a hundred workers lose their job each year for a while.
+- Growth of savings: 4.5 percent a year above inflation on average, with real falls. World shares did a little better than that since 1900 and deposits far worse.
+- A business: Of ten attempts, about five close, four become a modest living, and one does well. One in eighty becomes really big. "Edge" (experience in the field, customers, a network) multiplies the good ends.
+- Bad luck: A costly emergency comes about once in twenty years. A buffer and insurance absorb three quarters of it.
+!w The machine is kinder than life in one way: its person never stops saving, never panics and never divorces. In the United States, roughly one family in five has a million dollars today, helped by house prices and age. Read the result as "at best about".
+% judgement | The building blocks come from the studies in this guide. Putting them together is a model made for this guide, so trust the direction and the size of a change, not the exact number.
+^ od-levers, lu-ergodic
+? What if my result is near zero? | That's common for a normal wage and ten percent savings, and it's useful to know early. Look at the next topic for which lever moves it.
+? What if it says 90 in 100? | Then your real enemies are the things the machine leaves out: stopping, a costly divorce, a fraud, one huge bet, bad health.
+? What if I don't want a million? | Set another goal. The machine works just as well for a home, for five years of freedom or for a safe old age.
+= Simulation | Letting a computer play a situation many times to see how often each result appears.
+= Probability | How often something happens when the same situation is repeated many times.
+= Emergency buffer | Money kept aside in cash for bad surprises, usually several months of spending.
+
+## od-levers | tornado wide | Which lever moves the odds most?
+Here the machine takes your settings from above and moves each lever from a weak to a strong but realistic value, while everything else stays the same. The longest bar is the lever that matters most __for you__.
+Try it with a low income and then with a high one. For most people who start low, __income growth__ and __starting income__ win by far. For someone who already earns well, the __share saved__ takes over. For someone with money, __growth and not losing it__ do.
+This is why advice that helped one person is useless for another. "Skip the coffee" is a lever for someone with a good salary and bad habits. It does nothing for a person who earns too little.
+!! Find your one lever
+1. Enter your real numbers in the machine.
+2. Read the two longest bars here.
+3. Ask which of the two you can influence in the next twelve months.
+4. Write one sentence: "This year I work on ... because it moves my odds more than anything else."
+5. Ignore advice about the short bars for now.
+% judgement | The order of the bars holds up when the assumptions change. Their exact length doesn't.
+? What if the longest bar is my age? | You can't pull that one. Take the next, and see it as the reason to begin this month and not next year.
+? What if two levers fight each other? | They often do: a business attempt lowers your savings for a while. Do them in sequence, or keep the job while you test.
+? What if I have no lever at all? | Then a different place, employer or trade is the lever. The part on your starting line is about that.
+= Lever | Something you can change that moves the result.
+= Sensitivity | How much the result changes when one input changes.
+
+## od-base | baserate | Ask for the base rate first
+Before you ask "will __I__ make it?", ask "of 100 people who tried this, how many did?". That number is the base rate. It's the best first guess, and nearly everybody skips it.
+Guess first, then look. The numbers are measured, not felt.
+Then adjust, but only a little and only for facts: ten years in the trade, three paying customers, a skill that others lack. "I really want it" isn't a fact, because the other 99 wanted it too.
+~ If you believe in yourself, statistics don't apply. | Belief helps you to start and to carry on. It doesn't change what customers, markets and luck do.
+!! Take the outside view
+1. Name the group you belong to: "people who open a café in a city", not "people like me".
+2. Find how many of 100 reach your goal and how long it took them.
+3. List at most three facts that make you different, and check that the others didn't have them too.
+4. Move your estimate a little, not a lot.
+5. Decide whether the attempt is worth it __even if__ the base rate is right.
+% strong | The numbers in the demo come from official statistics and large datasets. The habit itself is one of the best tested ways to forecast better.
+@ Survival of new businesses, US Bureau of Labor Statistics 2026 | https://www.bls.gov/bdm/us_age_naics_00_table7.txt
+@ Subscription apps 2026, RevenueCat figures | https://ppc.land/the-app-middle-class-is-dying-and-revenuecats-data-shows-exactly-how-fast/
+@ Creators survey 2026, TheWrap | https://thewrap.com/media-platforms/tv/creators-annual-salary-2026-study
+@ Venture outcomes, Seth Levine | https://sethlevine.com/archives/2019/09/the-markets-are-great-but-venture-outcomes-havent-changed-much.html
+@! Individual traders in futures and options, SEBI 2026 | https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf
+^ ju-calib, lu-survive
+? What if there's no data for my idea? | Use the nearest group. For a new kind of app, use apps. For a new food, use restaurants.
+? What if the base rate is terrible? | Then make the attempt small, cheap and repeatable. A five percent chance is fine if you can afford twenty tries.
+? What if everybody who made it ignored the odds? | So did everybody who didn't. You only hear from the first group.
+= Base rate | How often something happens in the whole group, before you look at a single case.
+= Outside view | Judging a plan by what happened to similar plans.
+= Venture capital | Money that professional investors put into young companies in exchange for a share.
+
+## od-fan | fan flip | One average hides a thousand lives
+A calculator draws one smooth line and says "you'll have so much at sixty". No life runs along that line.
+The demo starts sixty people on the same day, with the same job, the same discipline and the same plan. Some end with five times as much as others. Nobody did anything wrong.
+Press the button to pick out single lives and read what happened to them.
+What follows from it:
+- Plan for a range: Ask "what if I land in the lower part?" and make sure that life is still fine.
+- Don't copy a single life: Neither the best one nor the worst one.
+- Judge decisions, not results: A good choice can end badly, and a stupid one can pay.
+% judgement | A model, with the same assumptions as the machine above. Real lives spread even more.
+^ ju-result, lu-talent
+? What if I land in the lower quarter? | With steady saving you'd still have a good part of the goal, and that's a very different old age from having nothing.
+? What if I'm behind schedule at 35? | The spread is widest in the first years and tells you little. Check whether the habits run, not whether the number is right.
+? What if I want certainty? | Then lower the goal or lengthen the road. Certainty is bought with one of the two.
+= Spread | How far apart the possible results lie.
+= Percentile | Your place in a line of 100. At the 90th percentile, ninety people have less than you.

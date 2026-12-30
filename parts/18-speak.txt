@@ -1,0 +1,80 @@
+# speak | Speaking and writing | Being understood | Speaking and writing | skills
+Two people with the same idea: one explains it in a minute, the other in twenty. One gets the money, the job, the team. When machines produce endless smooth text, being clear and being believed gain in value.
+
+## sp-clear | clearup | One idea, one breath
+The listener doesn't know what you know, and you've forgotten what that feels like. It's called the curse of knowledge. It makes experts hard to follow.
+Say the point first, then the reason, then an example. If you were interrupted after ten seconds, they'd still have the important part.
+!! The one-minute test
+1. Say your idea to someone outside your field in one minute.
+2. Ask them to repeat it in their own words. Don't correct them.
+3. Whatever is missing or wrong is your fault. Mark it.
+4. Replace each technical word with what it does.
+5. Try again with someone else.
+| Instead of | Say |
+| We offer integrated solutions | We fix your air conditioning within four hours |
+| Leveraging AI to optimise workflows | You'll spend ten minutes on invoices, not two hours |
+| I have a passion for people | I ran a team of six for three years and nobody left |
+% strong | The curse of knowledge has been shown in many experiments. The minute is a rule of thumb.
+^ sl-offer, ln-recall
+? What if my work really is complicated? | The work is. The reason someone should care isn't.
+? What if I sound simple? | Clear people are seen as cleverer, not as simpler. Needlessly long words do the opposite.
+= Curse of knowledge | Once you know something, you can't imagine what it's like not to know it.
+= Elevator pitch | Your idea in the time of a ride in a lift.
+
+## sp-story | story | Facts tell, stories carry
+A figure is forgotten by evening. "The baker who threw away forty loaves a day" stays. A story has a person, a problem, a turning point and a result. For business it needs eight sentences at most.
+Put the parts in order in the demo and see what's lost when one is missing.
+- Person: one, with a name or a job, and never "companies"
+- Before: what hurt, with a detail you can see
+- Turn: what they tried, and what finally changed
+- After: the result, with a number
+- So: what this means for the person listening
+$ A story for work | [Name] runs [what]. Every [day/month], [problem you can see]. // They tried [thing] and it [failed how]. // Then we [what you did]. // Now [result with a number]. You told me about [their problem], and it reminded me of that.
+!w A story proves nothing. It makes a true thing easy to remember, and it does the same for a false one. Check stories told to you, above all those about people who got rich.
+% mixed | That stories are remembered and shared better than figures is well shown. That they change what people do, less so.
+^ od-machine, sl-questions
+? What if I have no success stories yet? | Tell the story of the problem: who has it and what it costs. That's enough for a first talk.
+? What if I exaggerate a little? | One found exaggeration costs you every number you've ever given.
+= Case study | The story of one customer with numbers: before, what was done, after.
+
+## sp-listen | listen | Listening is the loud half
+Most people wait for their turn. Someone who really listens is so rare that others remember the talk as brilliant, although you said little.
+A labour economist found that American jobs with much social contact grew from 1980 to 2012, and that pay rose most where people skills and number skills came together. Machines have become good at the numbers since.
+!! Listen for ten minutes
+1. Put the phone out of sight, not face down.
+2. Ask something that starts with "how" or "what".
+3. Repeat the last three words they said, as a question. Then wait.
+4. Say back what you understood: "So the real trouble is the delay, not the price?"
+5. Ask "What else?" once. The important thing often comes now.
+- Signs that you're not listening: you're building your answer, you finish their sentences, you say "Me too" and take over
+% strong | The labour market figures are solid. The steps come from counselling and interview practice.
+@ Deming: social skills in the labour market | https://www.nber.org/papers/w21473
+^ sl-questions, nw-room
+? What if the other person never stops? | "Let me make sure I've got this right," then sum up and lead to the next point.
+? What if AI listens to all talks and writes the notes? | Good, then look at the person. Ask before you record anyone.
+= Active listening | Listening so that the other person can hear that you've understood.
+= Open question | A question that can't be answered with yes or no.
+
+## sp-write | subject | Writing that works while you sleep
+A page you write today can be read next year by someone you've never met. No other skill has such cheap leverage, and it makes your thinking visible to yourself.
+Write as you speak to a clever friend. The first line carries the message. Everything else has to earn its place.
+Shorten a message in the demo and watch what's left.
+| Kind | First line | Length |
+| Request | What you need and by when | 5 lines |
+| Update | Is it on track, yes or no | 3 lines |
+| Offer | The result | 1 page |
+| Decision | What you recommend | 1 page, numbers behind it |
+| Article | What the reader will be able to do | As long as it's useful |
+!! Edit in four passes
+1. Delete the first paragraph. Usually the text begins with the second.
+2. Cut every word that nobody would miss.
+3. Read it aloud. Where you stumble, rewrite.
+4. Ask: what should the reader do now? Put that near the top.
+~ AI writes for me now, so I don't need this. | AI writes average text at once. Knowing what to say, to whom, and what to leave out is still yours, and it shows.
+% judgement | From editors and long practice.
+^ nw-message, le-margin
+? What if I have nothing to say? | Write down what you explained to someone this week. That's an article.
+? What if I publish something wrong? | Correct it openly, with the date. That builds more trust than having been right.
+? What if I use AI for the draft? | Bring the facts, the opinion and the example yourself. Then let it find gaps and long sentences, and check every figure it adds.
+= Call to action | The one thing a reader should do next.
+= Plain language | Writing that the reader understands at the first reading.

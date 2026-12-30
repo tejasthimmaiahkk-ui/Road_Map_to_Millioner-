@@ -1,0 +1,80 @@
+# service | A service business | A service business | Routes to wealth | routes
+You have a skill, someone has a problem, and money changes hands. No route starts faster or cheaper. It's also the best school of business there is, because the customer's face tells you the truth on the first day.
+
+## sv-first | firstcust | The first customer
+You don't need a logo, a website or a company to begin. You need one person who pays. Until then it's a hobby with paperwork.
+The first three customers nearly always come from people who already know you, or from people who know them. Play the first month in the demo and see what brings a customer and what only feels like work.
+While you do this, keep the job if you have one. Founders who started beside their job were a third less likely to fail than those who jumped at once.
+!! From zero to the first paying customer
+1. Finish this sentence: "I help [who] to [result] without [the thing they hate]."
+2. List thirty people who could need it or know someone who does.
+3. Write to five a day, personally, with one question and no attachment.
+4. Offer a small, complete job with a clear price and an end date.
+5. Do it better than promised, and on time.
+6. Ask for one sentence of praise in writing, and for two names.
+$ To someone you know | Hi [name], I've started helping [who] with [result]. I'm looking for two first customers this month, at a starting price. // Do you know anyone who complains about [the problem]?
+% mixed | The advantage of starting beside a job comes from one careful American study. The rest is common practice.
+@ Hybrid entrepreneurs, study summarised by Inc. | https://www.inc.com/jessica-stillman/should-you-quit-your-day-job-study-says-no.html
+^ nw-ask, sl-pipeline
+? What if I'm not good enough yet? | Compare yourself with what the customer has today, which is often nothing. Say honestly what you can and can't do.
+? What if I should work for free first? | Once, for a named person, with an agreed end and a written reference. Free without conditions teaches people that you cost nothing.
+? What if nobody answers? | After thirty messages without a yes, change the offer or the group and not the font.
+= Client | A customer who buys work done for them.
+= Referral | A customer who comes because someone recommended you.
+= Side business | A business run beside a job.
+
+## sv-price | pricing flip | Price is the strongest dial
+Raise your price by 10 percent and lose no customers: with a profit margin of 20 percent, your profit grows by half. No other change does so much with one word.
+Beginners charge for their hours. The buyer pays for a result. If your work saves a shop 50,000 a month, then 20,000 once is cheap, whether it took you a day or a week.
+Move the price in the demo. There's a point where you earn more with fewer customers, and have your evenings back.
+| Way to charge | Good for | Danger |
+| By the hour | Unclear, changing work | You're punished for being fast |
+| Fixed price | Clear results | Extra wishes creep in |
+| Monthly fee | Care and maintenance | Must be delivered every month |
+| Share of the result | When you're sure and can measure it | They stop measuring |
+!! Raise your price
+1. Take the next new customer, not the old ones.
+2. Name a price 20 to 30 percent higher, calmly, and stop talking.
+3. If they say yes at once, add more next time.
+4. When about one in three says no because of the price, you're near the right place.
+5. Tell old customers two months ahead, with thanks and without excuses.
+~ I must be cheap to get customers. | Cheap attracts those who leave for someone cheaper. A clear result with a fair price attracts those who stay.
+% strong | The arithmetic is certain. How many customers leave when prices rise depends on what else they can choose.
+^ ne-anchor, sl-offer
+? What if customers really can't pay more? | Then you've got the wrong customers or a problem that's too small. Look one floor up: who loses more money because of this?
+? What if AI makes my hour cheaper? | Then hourly billing falls. Charge for the result and use the tool yourself.
+= Margin | What is left of the price after the costs, as a share.
+= Value pricing | Setting the price by what the result is worth to the buyer and not by your hours.
+= Scope creep | Work that quietly grows beyond what was agreed.
+
+## sv-niche | niche | Small pond, big fish
+"I do design for everyone" competes with the whole world. "I do menus for restaurants that deliver" has perhaps ten rivals. A narrow offer is easier to find, easier to recommend and easier to do well a second time.
+A good niche has four properties: people in it know each other, the problem costs them real money, they've paid for solutions before, and you can reach a hundred of them this month.
+Score a few ideas in the demo. Watch which weakness kills an otherwise attractive one.
+% judgement | Experience of many small firms, and logic. Too narrow exists as well: a niche must feed you.
+^ le-moat, pr-choose
+? What if I get bored? | You're choosing a door, not a prison. Once inside, neighbours will ask for other things.
+? What if my niche is too small? | A hundred customers are enough for a good business if each pays the price of a phone contract every month, and a very good one if each pays a day of wages.
+= Niche | A small, clearly described group of customers with a common problem.
+= Positioning | What people think of first when they hear your name.
+
+## sv-productize | capacity flip | Out of the hour trap
+At some point every hour is sold, and you earn well and are exhausted. That's the ceiling of a service. There are four ways through it, and most people use them in this order:
+- Charge more: Always first.
+- Standardise: The same offer, the same steps, the same price. The third time takes half as long.
+- Hand over: Give parts to people or AI agents, and check the result.
+- Turn it into a product: Sell the template, the tool or the course to those who can't afford you.
+Move the four levers and see where your month ends up.
+!! Write the recipe
+1. Next time, record every step while you do the job.
+2. Turn it into a checklist that a careful stranger could follow.
+3. Give the easiest third to someone else or to an AI agent.
+4. Check the result against your list, and improve the list instead of the person.
+5. Repeat with the next third.
+% judgement | The levers are arithmetic. Which one works first depends on your trade.
+^ le-margin, ru-delegate, am-work
+? What if nobody can do it as well as I do? | Perhaps nobody does it 100 percent like you. Ask whether 85 percent with your final check is good enough for this customer.
+? What if I like working alone? | Then stop at the second lever, with high prices and a waiting list. It's a fine life and can still make you wealthy.
+= Productised service | A service with fixed content, steps and price, sold like a product.
+= Capacity | How much work can be done in a given time.
+= Standard operating procedure | A written recipe for a job that comes back again and again.

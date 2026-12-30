@@ -1,0 +1,78 @@
+# tax | Tax and form | Tax and legal form | Keeping and growing | keep
+Tax is probably your largest expense in life. There's no trick that the rich keep from you. There are a few ideas that work in most countries, and a paper trail that lets you sleep.
+
+## tx-ideas | taxideas | Six ideas that hold almost everywhere
+Rates differ from country to country and change every year. The ideas hardly change.
+- Pay: is taxed at once, often before you see it, and usually highest
+- Growth: is mostly taxed when you sell. Waiting is a free loan from the state.
+- Costs: whoever runs a business pays tax on the profit. Whoever has a job, mostly on the income.
+- Containers: many states offer accounts for old age in which growth is taxed later or not at all
+- Residence: tax follows where you really live, and not where your bank is
+- Steps: rates rise in steps. A raise never leaves you with less because of a higher bracket, except where a benefit suddenly ends.
+Compare in the demo how the same growth ends up when it's taxed each year or only at the end.
+~ The rich pay no tax, so why should I? | Some pay a small share, because their wealth grows without being sold. That's a matter for politics. For you the same idea works in small: let things grow, and use what the law offers.
+!w Saving tax is legal, hiding income isn't. Anyone who sells you "secret methods" sells you their risk.
+!! A clean year
+1. One account for business, one for private life.
+2. Tax money goes to a third account on the day it arrives.
+3. Photograph every receipt on the day you get it.
+4. Note the five dates that count in your country.
+5. Talk to an adviser once before a large step, not after it.
+% strong | The ideas are in the laws of most countries. The rates and exceptions are not the same anywhere.
+^ eq-real, ow-hours
+? What if I've forgotten to declare something? | Come forward before they ask. In most countries that costs far less.
+? What if an adviser is too expensive? | One hour with prepared questions costs little. Big mistakes are made in the first year.
+= Taxable income | What is left to be taxed after allowed deductions.
+= Marginal rate | The tax on the next unit of money you earn, not on all of it.
+= Capital gain | The profit when you sell something for more than you paid.
+= Tax deferral | Paying later instead of now. The money works for you in the meantime.
+
+## tx-india | taxindia | How it looks in one country: India
+So that the ideas get numbers, here is one country in the tax year from April 2026 to March 2027. If you live elsewhere, look for the same boxes at home: free amount, steps, tax on gains, simple rules for small firms, sales tax.
+| Box | New regime, 2026 to 2027 |
+| Free of tax | The first ₹4 lakh |
+| Steps | 5, 10, 15, 20 and 25% for each further ₹4 lakh, 30% above ₹24 lakh |
+| Rebate | Up to ₹12 lakh of taxable income, no tax. Employees first take off ₹75,000. |
+| On top | 4% cess on the tax, and a surcharge for very high incomes |
+| Shares held over a year | 12.5% on gains above ₹1.25 lakh a year |
+| Small business, simple method | 8% of turnover counts as profit, 6% if paid digitally, up to ₹2 crore, or ₹3 crore with little cash |
+| Certain professions, simple method | 50% of receipts count as profit, up to ₹50 lakh, or ₹75 lakh with little cash |
+| Sales tax, GST | Registration from ₹40 lakh turnover with goods, ₹20 lakh with services, lower in some states |
+Enter an income in the demo and see how much really goes, and why "I'm in the 30 percent bracket" doesn't mean 30 percent.
+!w Budgets change this every February, and a new income tax law with new section numbers has applied since April 2026. Check the official page before you act. This isn't tax advice.
+% strong | Read on 30 December 2026. The GST limits come from a tax service and not from the law itself.
+@! Income tax slabs 2026-27, ClearTax | https://cleartax.in/s/hi/income-tax-slabs
+@! Capital gains unchanged, Business Standard | https://www.business-standard.com/budget/news/budget-2026-ltcg-tax-rates-unchanged-for-fy27-fm-sitharaman-126020100424_1.html
+@! Presumptive taxation, Income Tax Department | https://www.incometaxindia.gov.in/w/small-businessmen-benefits-allowable
+@! GST registration limits, ClearTax | https://cleartax.in/s/gst-registration-limits-increased
+^ tx-form, ru-cash
+? What if I earn from customers abroad? | Then other forms, currency rules and tax treaties come in. That's the moment for an hour with an adviser.
+? What if the old regime is better for me? | It can be, with a home loan and many deductions. Calculate both once a year, there are free official calculators.
+= Rebate | An amount taken off the tax itself, and not off the income.
+= Presumptive taxation | A simple method: a fixed share of turnover counts as profit, without proving each cost.
+= Lakh and crore | Indian units: 1 lakh is 100,000, 1 crore is 10 million.
+
+## tx-form | legalform | Which form for your business?
+Begin as simply as the law allows. A company costs money every year and doesn't bring in a single customer. It's worth it once one of four things comes up: risk that shouldn't touch your home, partners, investors, or profits that you want to leave in the business.
+Answer the questions in the demo.
+| Form | Good | Bad |
+| Just you | Free, at once | You're liable with everything |
+| Partnership | Simple for two | You're often liable for the other person's mistakes |
+| Company with limited liability | Protects private property, shares can be sold | Papers, fees, deadlines every year |
+!! Before two people start together
+1. Who puts in what: money, time, contacts?
+2. Who decides what alone?
+3. How are shares earned over the years?
+4. What happens if someone leaves, falls ill or divorces?
+5. How is a dispute settled?
+Put it on two pages and sign it. Then have it checked.
+!w Limited liability ends where you sign personally. Banks and landlords often ask for exactly that signature.
+>> Common forms are the sole proprietorship, the limited liability partnership, the one person company and the private limited company. Since December 2025, larger firms can count as "small companies" with fewer duties, up to ₹10 crore of capital and ₹100 crore of turnover.
+@! One person companies in 2026, Daily Pioneer | https://dailypioneer.com/news/how-opcs-just-got-more-attractive-in-2026
+% judgement | General rules. The names, costs and duties differ from country to country.
+^ su-need, rk-ruin
+? What if I found a company abroad? | Only if customers or investors are there. For most, it brings two tax offices in place of one.
+? What if I pick the wrong one? | Changing from simple to complex is easy in most countries. The other way is a nuisance. One more reason to begin simply.
+= Sole proprietor | A person who does business in their own name and is liable with everything.
+= Limited liability | The company owes the money, not you, as long as you haven't signed for it personally.
+= Turnover | All sales in a period, before any costs.

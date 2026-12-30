@@ -1,0 +1,98 @@
+# invest | Investing | Letting money work | Keeping and growing | keep
+Investing seldom makes people rich quickly. It keeps what you've earned and lets it grow while you do something else. The good methods are boring, cheap and old. This part explains how they work and names no product to buy.
+
+## iv-returns | century | What a hundred and twenty-five years say
+From 1900 to 2025, American shares brought 6.6 percent a year above inflation. Long government bonds brought 1.6, short ones 0.5, gold 1.3. A difference of five points sounds small. After forty years it's the difference between not quite doubling your money and making it thirteen times as large.
+Now the other side. Shares in the main markets lost more than 70 percent of their real value several times in those years. The United States was also one of the luckiest countries of the century. Elsewhere it was less, and in some countries investors lost everything.
+| | A year, after inflation | 100 becomes in 40 years |
+| Shares, USA | 6.6% | about 1,290 |
+| Long bonds, USA | 1.6% | about 190 |
+| Gold | 1.3% | about 168 |
+| Short-term bonds, USA | 0.5% | about 122 |
+Plan with less than the past. At the end of 2026, American shares cost about 38 times their average profit over ten years. The long-run average is under 18. From such heights, the following ten years were often weak. That isn't a forecast for next year.
+% strong | The figures are among the best long series there are. That the next century will be like the last one is an assumption.
+>> Shares of large Indian companies have done well since the nineties, in rupees and before inflation. Prices also rose faster than in America, so compare real figures only. In rich countries, shares brought 8.5 percent a year before inflation since 1900, in emerging countries 6.9.
+@! UBS Global Investment Returns Yearbook 2026, summary | https://www.ubs.com/content/dam/assets/wm/static/cio/documents/giry2026-summary-public.pdf
+@! Price of US shares against ten years of profit | https://www.gurufocus.com/shiller-PE.php
+^ eq-real, iv-seq
+? What if I miss the best days? | Whoever stays in all the time has them automatically. Nobody knows them in advance.
+? What if prices are too high now? | They may be. That's why you plan with 4 or 5 percent and not with 10, and buy in monthly parts.
+= Share | A piece of a company, with a right to part of the profits.
+= Bond | A loan to a state or a company, with fixed interest.
+= Emerging market | A country on its way to being rich, with higher growth and higher risks.
+= Price to earnings | What a share costs compared with a year's profit. High means that much hope is already paid for.
+
+## iv-index | stockpick flip | Why the haystack beats the needle
+Most shares are bad investments. A few are fabulous and carry everything. If you pick ten, you'll probably miss the few. If you own them all, you have them for certain.
+That's the idea of an index fund: a small slice of every large company, with almost no fees. The professionals hired to do better mostly don't. And those who trade a lot do worst of all: in a study of 66,465 American households, the most active earned 11.4 percent a year while the market brought 17.9.
+Pick for yourself in the demo.
+~ With enough research you can find the winners. | A few people do, over decades, with teams and data. Of those who try, most are behind a simple fund after fees.
+!w "Index fund" isn't a guarantee. The whole haystack also halves now and then. And a fund on one narrow theme is a needle with a nice name.
+% strong | One of the best supported findings about money, from many countries and decades.
+>> Over the ten years to mid-2026, 74 percent of Indian large-company funds did worse than their index. In futures and options, 88 percent of individual traders lost money in the year to March 2026, on average ₹2.48 lakh. In a survey by the regulator, only 9.5 percent of households invested in the market at all.
+@! SPIVA India, mid-year 2026 | https://www.spglobal.com/spdji/en/documents/spiva/spiva-india-mid-year-2026.pdf
+@! Individual traders in futures and options, SEBI 2026 | https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1787233601328.pdf
+@ Trading is hazardous to your wealth | https://ideas.repec.org/a/bla/jfinan/v55y2000i2p773-806.html
+^ ow-power, rk-size
+? What if I enjoy picking shares? | Take 5 percent, write down each reason, and compare with the index after three years. If you love it then, carry on.
+? What if everyone buys index funds? | Then prices would become less accurate and pickers would earn again. We're not there, as far as anyone can measure.
+? What if AI picks my shares? | The others have it too. An advantage that everyone has is none.
+= Index | A list of shares that stands for a market, such as the 50 or 500 largest companies.
+= Expense ratio | What a fund takes each year, as a share of your money.
+= Active fund | A fund whose managers choose what to buy and try to beat the market.
+
+## iv-mix | mix | How much of it should swing?
+The most important decision isn't which fund. It's how much you put into things that can halve. The rest lies in things that hardly move: deposits, short government bonds, cash.
+The answer depends on two questions. When do you need the money? And how would you behave if it were half as much tomorrow? Test yourself in the demo, in money and not in percent.
+| When you need it | Usual place |
+| Within a year | Account, deposit |
+| One to five years | Deposits, short bonds |
+| Five to ten years | A mix |
+| More than ten years | Mostly broad shares, as long as you can bear the falls |
+!! Set your mix in an evening
+1. Write down what the money is for, and in which year.
+2. Six months of spending come first, outside of everything else.
+3. Halve the share part in your head. Write the amount down. Would you sell?
+4. If so, lower the share part until the answer is no.
+5. Once a year, on a fixed day, bring it back to the plan.
+% mixed | The rule about time is well supported. The percentages are judgement.
+^ rk-size, sy-rule
+? What if I'm young? | Then your future work is your largest asset, and you can bear more swings. Provided you don't sell in the crash.
+? What if my income swings already? | Then keep more in the calm part. An owner of a small firm doesn't need a second gamble.
+= Asset allocation | How your money is divided between things that swing and things that don't.
+= Rebalancing | Bringing the mix back to the plan, usually once a year.
+= Diversification | Owning many things that don't all fall together.
+
+## iv-seq | sequence | Bad years at the wrong moment
+Two people get exactly the same yearly results, only in the opposite order. While nothing is paid in or taken out, they end up the same. As soon as one saves or lives from it, the order decides.
+For savers, early bad years are a gift: they buy cheaply. For those who live off their money, early bad years are poison: they sell at the bottom, and what's sold can't recover.
+Turn the order around in the demo.
+!! Soften the landing
+1. In the five years before you need it, move two to three years of spending into the calm part.
+2. In bad years, live from that and don't sell shares.
+3. Be ready to spend a tenth less for a while.
+4. Keep a little income if you can. Even small earnings help enormously in the first years.
+% strong | Pure arithmetic, confirmed with historical data.
+^ m-last, iv-returns
+? What if a crash comes just after I've invested a large sum? | Spread large sums over 6 to 12 months if it lets you sleep. On average investing at once brought a little more. Sleeping counts too.
+? What if I'm saving for forty years? | Then you should almost wish for a bad decade at the start.
+= Drawdown | The fall from the highest point to the lowest that followed.
+
+## iv-behave | crashbehave | The gap between the fund and you
+The largest cost doesn't appear on any statement. It's what you do yourself: buying when everyone's talking about it, selling when the news is dark.
+How big this gap is, is disputed. One well-known yearly study says about 1.2 percent a year. Others calculate it differently and arrive at a tenth of a percent. What isn't disputed: anyone who sold at the bottom and stayed out has lost far more.
+Live through thirty years in the demo without knowing what's coming.
+!! Rules for the bad day, written on a good one
+1. My plan runs for [years]. Falls by half are included in it.
+2. I look at it once a quarter.
+3. In a fall of more than 20 percent I change nothing for three months.
+4. If I want to sell, I tell [name] first and explain why.
+5. The monthly payment goes on, above all then.
+~ I'll get out before the crash and back in at the bottom. | You'd have to be right twice. In between, you sit there with cash while prices climb away.
+% mixed | That trading a lot costs money is certain. The size of the average timing gap is debated.
+@ The debate on investors' timing, CFA Institute | https://rpc.cfainstitute.org/research/financial-analysts-journal/2026/bad-timing-does-not-cost-investors-funds-returns
+^ st-control, sy-rule
+? What if this time really is different? | It always is, in the details. So far, broad markets have recovered, sometimes only after more than ten years. That's why you need the calm part.
+? What if I've already sold at the bottom? | Then go back in according to a plan, in equal monthly steps, without waiting for the price you sold at.
+= Panic selling | Selling out of fear after a fall.
+= Bear market | A fall of more than 20 percent from the peak.
